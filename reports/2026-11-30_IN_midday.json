@@ -1,0 +1,4159 @@
+{
+ "generated": "2026-11-30 09:02 UTC",
+ "market": "IN",
+ "mode": "midday",
+ "date": "2026-11-30",
+ "results": [
+  {
+   "symbol": "RELIANCE.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:08Z",
+   "asof": "2026-11-30",
+   "close": 1383.4,
+   "ret_1d": 0.0006,
+   "move_vs_vol": 0.02,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     1309.0
+    ],
+    [
+     "2026-09-02",
+     1313.1
+    ],
+    [
+     "2026-09-03",
+     1302.5
+    ],
+    [
+     "2026-09-04",
+     1322.0
+    ],
+    [
+     "2026-09-07",
+     1309.5
+    ],
+    [
+     "2026-09-08",
+     1294.9
+    ],
+    [
+     "2026-09-09",
+     1279.0
+    ],
+    [
+     "2026-09-10",
+     1274.0
+    ],
+    [
+     "2026-09-11",
+     1257.5
+    ],
+    [
+     "2026-09-15",
+     1235.3
+    ],
+    [
+     "2026-09-16",
+     1240.0
+    ],
+    [
+     "2026-09-17",
+     1243.9
+    ],
+    [
+     "2026-09-18",
+     1226.4
+    ],
+    [
+     "2026-09-21",
+     1247.4
+    ],
+    [
+     "2026-09-22",
+     1240.4
+    ],
+    [
+     "2026-09-23",
+     1248.0
+    ],
+    [
+     "2026-09-24",
+     1219.2
+    ],
+    [
+     "2026-09-25",
+     1226.0
+    ],
+    [
+     "2026-09-28",
+     1197.6
+    ],
+    [
+     "2026-09-29",
+     1182.0
+    ],
+    [
+     "2026-09-30",
+     1187.0
+    ],
+    [
+     "2026-10-01",
+     1167.7
+    ],
+    [
+     "2026-10-05",
+     1186.4
+    ],
+    [
+     "2026-10-06",
+     1218.0
+    ],
+    [
+     "2026-10-07",
+     1207.7
+    ],
+    [
+     "2026-10-08",
+     1178.0
+    ],
+    [
+     "2026-10-09",
+     1170.3
+    ],
+    [
+     "2026-10-12",
+     1158.9
+    ],
+    [
+     "2026-10-13",
+     1166.7
+    ],
+    [
+     "2026-10-14",
+     1174.6
+    ],
+    [
+     "2026-10-15",
+     1215.0
+    ],
+    [
+     "2026-10-16",
+     1211.2
+    ],
+    [
+     "2026-10-19",
+     1202.0
+    ],
+    [
+     "2026-10-21",
+     1209.0
+    ],
+    [
+     "2026-10-22",
+     1184.5
+    ],
+    [
+     "2026-10-23",
+     1190.0
+    ],
+    [
+     "2026-10-26",
+     1201.8
+    ],
+    [
+     "2026-10-27",
+     1196.2
+    ],
+    [
+     "2026-10-28",
+     1158.0
+    ],
+    [
+     "2026-10-29",
+     1167.4
+    ],
+    [
+     "2026-10-30",
+     1164.9
+    ],
+    [
+     "2026-11-02",
+     1300.0
+    ],
+    [
+     "2026-11-03",
+     1307.9
+    ],
+    [
+     "2026-11-04",
+     1311.0
+    ],
+    [
+     "2026-11-05",
+     1313.4
+    ],
+    [
+     "2026-11-06",
+     1320.0
+    ],
+    [
+     "2026-11-09",
+     1324.4
+    ],
+    [
+     "2026-11-11",
+     1335.4
+    ],
+    [
+     "2026-11-12",
+     1339.7
+    ],
+    [
+     "2026-11-13",
+     1339.7
+    ],
+    [
+     "2026-11-16",
+     1344.8
+    ],
+    [
+     "2026-11-17",
+     1367.0
+    ],
+    [
+     "2026-11-18",
+     1363.0
+    ],
+    [
+     "2026-11-19",
+     1375.6
+    ],
+    [
+     "2026-11-20",
+     1377.5
+    ],
+    [
+     "2026-11-23",
+     1351.0
+    ],
+    [
+     "2026-11-25",
+     1373.9
+    ],
+    [
+     "2026-11-26",
+     1396.2
+    ],
+    [
+     "2026-11-27",
+     1382.6
+    ],
+    [
+     "2026-11-30",
+     1383.4
+    ]
+   ],
+   "volume_ratio_20d": 0.36,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.127,
+   "dividends": {
+    "symbol": "RELIANCE.NS",
+    "trailing_12m": 6.0,
+    "last_amount": 6.0,
+    "last_ex_date": "2026-06-05",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:09Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": null,
+    "pe_trailing": 22.798286,
+    "pe_forward": 18.744894,
+    "price_to_book": 1.9821869,
+    "ev_to_ebitda": 12.311,
+    "profit_margin": 0.06848,
+    "operating_margin": 0.1122,
+    "roe": 0.08759,
+    "revenue_growth": 0.298,
+    "earnings_growth": 0.407,
+    "debt_to_equity": 0.44325000000000003,
+    "current_ratio": 1.135,
+    "free_cashflow": 118661251072.0,
+    "payout_ratio": 0.098900005,
+    "beta_yahoo": 0.183,
+    "yahoo_sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing"
+   },
+   "dividend_record": {
+    "years_paid": 30,
+    "consecutive_increases": 16,
+    "cagr_5y": 0.111,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": 0.1946,
+    "ret_3m": 0.0658,
+    "ret_6m": 0.0291,
+    "ret_12m": -0.1028,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2424,
+    "max_drawdown_1y": -0.2694,
+    "beta_1y": 0.96,
+    "rel_3m": -0.0053,
+    "rel_12m": -0.0927
+   },
+   "sector": {
+    "sector": "Oil Gas & Consumable Fuels",
+    "n_peers": 6,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100",
+    "pe_trailing": {
+     "median": 7.76,
+     "pct_rank": 1.0,
+     "n": 6
+    },
+    "pe_forward": {
+     "median": 7.61,
+     "pct_rank": 1.0,
+     "n": 6
+    },
+    "price_to_book": {
+     "median": 1.28,
+     "pct_rank": 1.0,
+     "n": 6
+    }
+   },
+   "next_earnings": "2027-01-15",
+   "news": [
+    {
+     "title": "NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special?",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWwxQXgxb0FxVjlsaEg2cDhocGJqR19sZjBTMGdtanZUU2ZoOEZCYl9SOHltTWFUU2NhenJ5c2t6a1labEp0UUkyLVZrQk4td0RabUFEUF94c0VEaUpXVm5TWVhhMnIwNXdILXE2NXB0M0tLb0ZIMEdRdFRrQUt4NDhLRnVERnpUYUJSSGVpVVBFMWJ2U3RDSFBta0d4UXNpX0MzNFQxMkwtbFZKeGdsaURCUmdyVVlRS3VxbVM2cUZVLVRIdTAxQmhtY0JHbGtUR0F5Y2hmOGFwb2EwejNKU1RlOA?oc=5",
+     "published": "2026-11-30 07:36 UTC"
+    },
+    {
+     "title": "Godfrey Phillips India shares jump 9%; here is why the stock is buzzing on Monday",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdWNYMjM4MVJ2UUNoZWUzTTlpU0JPWHlaV1ZfakstS002MG8tOXp2Nm1RQXFqZllHRmY0LW9FR3ZTMWU5SnZ6OVdEZ09pNk5SMFkydl9IdUJlbVpzQTF3M0I4RzBiTHdWTGN3ZXRyLWdWVjhqTVZZMl9QYWZ3TXJfdXpLd3hEVlJXVHdTTWNsTTJNSXJQNVdLNEhiSlp4VVFFNnB1d3A0X2tob3A5UkpvaGxabDRRMkNmcEJFck1IRHJzR3hIMzVnOWpucGJCVjJPemlJMFF1YnhvUUVGMEE?oc=5",
+     "published": "2026-11-30 07:13 UTC"
+    },
+    {
+     "title": "5 Large-Cap Mutual Funds With Low Expense Ratios Below 0.55%: Check Returns, Portfolio Allocation and More",
+     "source": "Trade Brains",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONzZWVlMya2FyZlpkNWNCVENJUjdzNnduV2gtSnFMT0NURWhiZ1dmR1F1cGx0SWRsTnI3VHZ6bUdTa3ZmRzlTNEVidlQzNXBxTVdyMVV1ZVlqRmRzeDRWdHhMaG5wOXdKM0VPWGdLYWdsMHRXenQtTzlOWnVmVFVOdVAtbjRCUGx6NnJHclhQZENrR2U2SHJzMDhPQko2X1cyOUdyUDVrSmM2dElzcm55ODVmWHkwUEVsOExaYnVnOVE0U0dTM2RRLXRMODVrY1hEVVlVRWJDSQ?oc=5",
+     "published": "2026-11-30 06:44 UTC"
+    },
+    {
+     "title": "Indian IT firms get smaller slice of tech spending by global banks as insourcing rises",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamRnTmliZmhMQ0tJVFlHWURHUU5neDRZU0wxY1dhdUhudGhYNFZIYmpUcVZwTFh0VkNLV2lYajBycU9PWkhlVG1xYXZ4SDBvWnZJSUgzaUE0VG9XR1VVa1J2MDViYlNnS2liMWstTnhkb1ZoX0R1N2Ixa1dXdjdPX3VpaE1aY2hsWHVTelRWMXVGS1doR2hURGswTDE2Qmk4ZUJrN1lSTjZ6MlRZd1NXdmYyQUh2Z9IBuwFBVV95cUxONUluYm9zVGdNTWtOcm5seVB4WU9QcjJHZXBEdng5eXV4OGIzNExpaWk5QnZVaUMzcU9PVzJ6X0dUMlA5Tml2SzBZbGk4RTRBM3d1YlVXWURQNEhhM0lPZEp3eWtuNmRqbWp5blkwX3liQmlKaDgyOW1tYUV3cHVZMmZrTnd4U3VfUFp4WTkwUlhac0xkQ25ESktJT2x2VnBsa2xOV1FkOExpM1NWa0dJOGNaLS1MbUY2U1Vr?oc=5",
+     "published": "2026-11-30 06:14 UTC"
+    },
+    {
+     "title": "Dee Development Engineers wins Rs 30 crore work order from International EPC company for HRSG projects",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUZZRzFmeUVkVmU5anBxeEJOSzE3aXdoLUlxQjAwamtwWWNKMVBHRzJOM2YwR1U0cWEtTDlVX2FvMzQxNEI5TGNENWRpanVVTU90bUcxQTYwM3pUSEZ1Q2pmR0diUi13eXNqRXhYZVMwdmRsNVFDVXFWbzZmNzY1T25kQkdYRnp1NnFfWUE0dUdaOXRPeFRpdEl2WmNlV3VzajdyRll2ZGVkdTVMT0JwVURITmtTdG9SOGR6SE5iSGw0dw?oc=5",
+     "published": "2026-11-30 04:33 UTC"
+    },
+    {
+     "title": "Weekly Recap: Coal-to-gas investment pledge and positive RELIANCE outlook",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTHllLVhQRldxdU5LeXdJYmJ3SDdQOUFOOEJ3UWlJdzZIQUY5cUxEMlk1QTBIMDhUWVlUVnhPeTZFQVh1SVEySVY5T295Tl9QdWpzYnBrbk5VQkVsMUI4c3J5Z1FpTi0xeHVZTzQ2eTFaUmNKZFlSdm9FY0VpemEwMHVFdTdMZXVOZ3JBcGl5THBFazBmLWxZbldLSlJnMXVpQU9HZmVydGNiUnpkOVA5a2daVUNwblZvalJnMVBOQnZzY0FwbWQxdUNsVm94UUE?oc=5",
+     "published": "2026-11-30 01:00 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.521,
+     "accuracy": 0.502,
+     "brier": 0.2545,
+     "brier_baseline": 0.2496,
+     "z_vs_baseline_optimistic": -0.83,
+     "strategy_mean_per_period": 0.00149,
+     "buyhold_mean_per_period": 0.00178,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.729,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.339,
+    "items": [
+     {
+      "title": "NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special?",
+      "compound": 0.8834
+     },
+     {
+      "title": "Godfrey Phillips India shares jump 9%; here is why the stock is buzzing on Monday",
+      "compound": 0.296
+     },
+     {
+      "title": "5 Large-Cap Mutual Funds With Low Expense Ratios Below 0.55%: Check Returns, Portfolio Allocation and More",
+      "compound": -0.2732
+     },
+     {
+      "title": "Indian IT firms get smaller slice of tech spending by global banks as insourcing rises",
+      "compound": 0.0
+     },
+     {
+      "title": "Dee Development Engineers wins Rs 30 crore work order from International EPC company for HRSG projects",
+      "compound": 0.5719
+     },
+     {
+      "title": "Weekly Recap: Coal-to-gas investment pledge and positive RELIANCE outlook",
+      "compound": 0.5574
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:09Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Reliance Industries"
+  },
+  {
+   "symbol": "TCS.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:09Z",
+   "asof": "2026-11-30",
+   "close": 2622.8,
+   "ret_1d": 0.0196,
+   "move_vs_vol": 1.01,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     2356.4729
+    ],
+    [
+     "2026-09-02",
+     2335.584
+    ],
+    [
+     "2026-09-03",
+     2307.8315
+    ],
+    [
+     "2026-09-04",
+     2291.8167
+    ],
+    [
+     "2026-09-07",
+     2257.9963
+    ],
+    [
+     "2026-09-08",
+     2243.573
+    ],
+    [
+     "2026-09-09",
+     2196.3242
+    ],
+    [
+     "2026-09-10",
+     2192.4448
+    ],
+    [
+     "2026-09-11",
+     2189.1624
+    ],
+    [
+     "2026-09-15",
+     2239.0969
+    ],
+    [
+     "2026-09-16",
+     2177.2258
+    ],
+    [
+     "2026-09-17",
+     2178.4194
+    ],
+    [
+     "2026-09-18",
+     2093.8689
+    ],
+    [
+     "2026-09-21",
+     2117.4436
+    ],
+    [
+     "2026-09-22",
+     2093.8689
+    ],
+    [
+     "2026-09-23",
+     2078.5503
+    ],
+    [
+     "2026-09-24",
+     2075.9641
+    ],
+    [
+     "2026-09-25",
+     2070.9905
+    ],
+    [
+     "2026-09-28",
+     2059.7502
+    ],
+    [
+     "2026-09-29",
+     2021.6528
+    ],
+    [
+     "2026-09-30",
+     2039.7566
+    ],
+    [
+     "2026-10-01",
+     2064.0276
+    ],
+    [
+     "2026-10-05",
+     2103.219
+    ],
+    [
+     "2026-10-06",
+     2088.8953
+    ],
+    [
+     "2026-10-07",
+     2069.2996
+    ],
+    [
+     "2026-10-08",
+     2065.0222
+    ],
+    [
+     "2026-10-09",
+     2144.5991
+    ],
+    [
+     "2026-10-12",
+     2113.7632
+    ],
+    [
+     "2026-10-13",
+     2257.3
+    ],
+    [
+     "2026-10-14",
+     2304.8999
+    ],
+    [
+     "2026-10-15",
+     2350.0
+    ],
+    [
+     "2026-10-16",
+     2465.0
+    ],
+    [
+     "2026-10-19",
+     2460.8999
+    ],
+    [
+     "2026-10-21",
+     2529.0
+    ],
+    [
+     "2026-10-22",
+     2506.8999
+    ],
+    [
+     "2026-10-23",
+     2530.0
+    ],
+    [
+     "2026-10-26",
+     2535.0
+    ],
+    [
+     "2026-10-27",
+     2496.8999
+    ],
+    [
+     "2026-10-28",
+     2460.0
+    ],
+    [
+     "2026-10-29",
+     2478.0
+    ],
+    [
+     "2026-10-30",
+     2502.6001
+    ],
+    [
+     "2026-11-02",
+     2501.7
+    ],
+    [
+     "2026-11-03",
+     2499.1001
+    ],
+    [
+     "2026-11-04",
+     2436.0
+    ],
+    [
+     "2026-11-05",
+     2495.7
+    ],
+    [
+     "2026-11-06",
+     2498.5
+    ],
+    [
+     "2026-11-09",
+     2475.3999
+    ],
+    [
+     "2026-11-11",
+     2472.1001
+    ],
+    [
+     "2026-11-12",
+     2442.3999
+    ],
+    [
+     "2026-11-13",
+     2407.5
+    ],
+    [
+     "2026-11-16",
+     2405.0
+    ],
+    [
+     "2026-11-17",
+     2406.6001
+    ],
+    [
+     "2026-11-18",
+     2379.5
+    ],
+    [
+     "2026-11-19",
+     2342.7
+    ],
+    [
+     "2026-11-20",
+     2376.2
+    ],
+    [
+     "2026-11-23",
+     2460.0
+    ],
+    [
+     "2026-11-25",
+     2517.3
+    ],
+    [
+     "2026-11-26",
+     2640.3
+    ],
+    [
+     "2026-11-27",
+     2572.5
+    ],
+    [
+     "2026-11-30",
+     2622.8
+    ]
+   ],
+   "volume_ratio_20d": 0.96,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.177,
+   "dividends": {
+    "symbol": "TCS.NS",
+    "trailing_12m": 112.0,
+    "last_amount": 12.0,
+    "last_ex_date": "2026-10-14",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:10Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": null,
+    "pe_trailing": 18.384972,
+    "pe_forward": 16.317307,
+    "price_to_book": 7.975333,
+    "ev_to_ebitda": 12.253,
+    "profit_margin": 0.1822,
+    "operating_margin": 0.24588,
+    "roe": 0.45573002,
+    "revenue_growth": 0.112,
+    "earnings_growth": 0.15,
+    "debt_to_equity": 0.0983,
+    "current_ratio": 2.479,
+    "free_cashflow": 394597498880.0,
+    "payout_ratio": 0.4557,
+    "beta_yahoo": 0.075,
+    "yahoo_sector": "Technology",
+    "industry": "Information Technology Services"
+   },
+   "dividend_record": {
+    "years_paid": 22,
+    "consecutive_increases": 1,
+    "cagr_5y": 0.2619,
+    "cut_in_5y": true
+   },
+   "trend": {
+    "ret_1m": 0.0662,
+    "ret_3m": 0.1616,
+    "ret_6m": 0.1607,
+    "ret_12m": -0.13,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.3072,
+    "max_drawdown_1y": -0.3846,
+    "beta_1y": 0.76,
+    "rel_3m": 0.0905,
+    "rel_12m": -0.1199
+   },
+   "sector": {
+    "sector": "Information Technology",
+    "n_peers": 6,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100",
+    "pe_trailing": {
+     "median": 19.55,
+     "pct_rank": 0.5,
+     "n": 6
+    },
+    "pe_forward": {
+     "median": 16.89,
+     "pct_rank": 0.5,
+     "n": 6
+    },
+    "price_to_book": {
+     "median": 5.05,
+     "pct_rank": 1.0,
+     "n": 6
+    }
+   },
+   "next_earnings": "2027-01-11",
+   "news": [
+    {
+     "title": "Nava inches up on resuming commercial operations at 150 MW power plant in Telangana",
+     "source": "Udaipur Kiran",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0Z2MllZSmlTSXdtQnJnN01CcW9TNmFTMUFvQWh5OGNoUk9wN1J6aXh0a3J0b1Z3elFpTjF2TXFLcVFmRFM1LUxJYkxnOTJqNVY1MDJzc2dzZnRZUmtLRzBHYzB5eThBRWxKZzhrQWx0NzlDZUhIRjY1SWwzNUVRM0xFU2prWVZuZ3NPc2Y3UUljZVBFZ3A4cFRzWWREZzJKU19McTNicUFNVnJlYlE?oc=5",
+     "published": "2026-11-30 06:54 UTC"
+    },
+    {
+     "title": "E2E Networks shines on securing order worth Rs 136 crore",
+     "source": "Udaipur Kiran",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWlEwcEVSZjQwYnlOTl93UkJQZTR4QWFzYnV1WWJvNjVYeW5xMkpoWWpEbWNxb1JwV2MxNmZ0UEdja2xEcHU4REZadFV2LVcxNGlQQjVEdjBMWF9faU8xczZSQ2loVUhuZ0puVlNPZ0tvUHV3eEJ6N25SWnNNc0RWQXdpWUpIWTczOWc?oc=5",
+     "published": "2026-11-30 06:53 UTC"
+    },
+    {
+     "title": "Tata Sons Board Meeting Set for November 30 to Discuss Listing and Chairman",
+     "source": "Udaipur Kiran",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzU4RmFnUUNLSENjVThvQ3pYTlByTE4zQ2xVQndGSEpORWFKNm95OF9LR3BId2JzN0JfV3hFUHdVUFNBSzhEbEpnWVp6QkFyZ0lMQlpjQmNQc0x3dUN5ckpCUFhCOTRVc2xJYmdCSFFYOS1EOUd5eUVteG0zOTZHd1h5X2R4MTBnZ2ljV2owY0pZVHV4NUE4eGxEanNXY1RYQ0lr?oc=5",
+     "published": "2026-11-30 05:16 UTC"
+    },
+    {
+     "title": "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares",
+     "source": "The New Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2QzUTVtbmVka0xwSXpDNWljc3h3eHRkYi11X29iSDkzQjhjQmIzX1BZYUFfSjAwanBabmxnakR4dUF6NF9razBVVXhLVUQ3OF9CYjdkV3VmT2lTY3AzQVBLYTJnX2ZaQXd4TFk4ZVRjbTVjTENrazVDZm92OEYxM1piRWs3d2ZfeHo0TTlvbUF1R1JuYTZ0d1VZT0N3aGZ5ajgxTjJRRzZaY2JhQXZZX0h3cDVHZ3hNR1BfV0syZ1M4RmE1bDFZREFQUjNuYXppQUVULXE0R3dZNUnSAegBQVVfeXFMTkNQYmxsVEF2akFPN0ZKUHV0V0RxUVdlR0prcjNqalFXTGhxLUxQcGdlaXRpVVpKZmVFVXJGSUJWQTZvR2JsWm9LVC1YdVZYdktOaUhOVEZKWGZQek9BREpVLV9TdE0xWnZQaXBjYlFLTWZQZVZGdl9xTGJsMGFWVmFZaC1yY0NHN2l2QjRVdFdSZEx4R05kUy1YLWFVV3dyS3FTQnpJZFNfQ0RIalZSMHp4eFhESG9ERWZPQUpEbGdFaFlrNGx5WEkwcUpKNlBWbjlYeHRBekJGbVdxNXhabWJDXy1aekVMSg?oc=5",
+     "published": "2026-11-30 05:02 UTC"
+    },
+    {
+     "title": "Tata Sons IPO: Could listing put the Tata Trusts' philanthropic model and dividend income at risk?",
+     "source": "Firstpost",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1Z0Q2ROV19jbG1DWGNTX3R3QzNudUFDNk1rUXI4TlZaVUItMy1PcExidHp6dkJ1V3kwRHVULVlFZ2xQT0lRVXhTamhGejNIb3FDaTF1LVJCNU9yLTkyMVB6THE3NkVGd1IzQVFINE41bDVib2tDU25fdWgyeUhDekdXNWJrYVR0eDFsQnRBajM2RFNURjZhNDdzSFNwUXp4aUxTNWdXRnBvOXFB0gGyAUFVX3lxTFBfbWNkd3pPZVdGSUIyS0NXcVlfSE9LYWU4OTFZSGRKWXFUQWFmZzRYczVkdzg2amQwUTVvOWQ3ZnVwUk0xeEMxSUZVM3hINldsN3JoN1FyM1M5ck1KVDhwUlE5ZUJtem4xSUxrQXFSRFFhTG54MndRRVdxc1kwQ1l4Sml5S3ctV2U4UTd5eUhVa0ticzV1MDFOcjluV3VLX01hc2dXYVA2UmxLR3U4bGFCbGc?oc=5",
+     "published": "2026-11-30 05:02 UTC"
+    },
+    {
+     "title": "Stock to buy today: TCS (\u20b92,575)",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmxkXy1wZ2NGWXFhZmx3QUZFWE1Sb2p6QXJLVmtMNVdCRm9KS1BPdWdVR01RUVRyQUhyN0JaVzBvWGp3c2ZfdTQtX1hvTlUzQWpOOGVyZ1VpYjF4Q2R2c05oLVRkcHFCNkVJaGZKNWVpU1Q5Q1pyNk1waW5VOFd6dFh1NTFwbVA3YXZJWnJR?oc=5",
+     "published": "2026-11-30 01:33 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.414,
+     "accuracy": 0.471,
+     "brier": 0.2794,
+     "brier_baseline": 0.2426,
+     "z_vs_baseline_optimistic": -5.12,
+     "strategy_mean_per_period": -0.00536,
+     "buyhold_mean_per_period": -0.00358,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.365,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.236,
+    "items": [
+     {
+      "title": "Nava inches up on resuming commercial operations at 150 MW power plant in Telangana",
+      "compound": 0.0
+     },
+     {
+      "title": "E2E Networks shines on securing order worth Rs 136 crore",
+      "compound": 0.4939
+     },
+     {
+      "title": "Tata Sons Board Meeting Set for November 30 to Discuss Listing and Chairman",
+      "compound": 0.0
+     },
+     {
+      "title": "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares",
+      "compound": 0.6705
+     },
+     {
+      "title": "Tata Sons IPO: Could listing put the Tata Trusts' philanthropic model and dividend income at risk?",
+      "compound": 0.25
+     },
+     {
+      "title": "Stock to buy today: TCS (\u20b92,575)",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:11Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Tata Consultancy Services"
+  },
+  {
+   "symbol": "BHARTIARTL.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:11Z",
+   "asof": "2026-11-30",
+   "close": 2092.1001,
+   "ret_1d": 0.0117,
+   "move_vs_vol": 0.81,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     1877.2
+    ],
+    [
+     "2026-09-02",
+     1862.8
+    ],
+    [
+     "2026-09-03",
+     1869.0
+    ],
+    [
+     "2026-09-04",
+     1840.0
+    ],
+    [
+     "2026-09-07",
+     1854.0
+    ],
+    [
+     "2026-09-08",
+     1844.0
+    ],
+    [
+     "2026-09-09",
+     1814.7
+    ],
+    [
+     "2026-09-10",
+     1839.0
+    ],
+    [
+     "2026-09-11",
+     1831.1
+    ],
+    [
+     "2026-09-15",
+     1830.4
+    ],
+    [
+     "2026-09-16",
+     1835.0
+    ],
+    [
+     "2026-09-17",
+     1836.0
+    ],
+    [
+     "2026-09-18",
+     1893.3
+    ],
+    [
+     "2026-09-21",
+     1830.2
+    ],
+    [
+     "2026-09-22",
+     1817.2
+    ],
+    [
+     "2026-09-23",
+     1833.2
+    ],
+    [
+     "2026-09-24",
+     1795.8
+    ],
+    [
+     "2026-09-25",
+     1785.4
+    ],
+    [
+     "2026-09-28",
+     1771.4
+    ],
+    [
+     "2026-09-29",
+     1771.2
+    ],
+    [
+     "2026-09-30",
+     1757.0
+    ],
+    [
+     "2026-10-01",
+     1741.1
+    ],
+    [
+     "2026-10-05",
+     1779.9
+    ],
+    [
+     "2026-10-06",
+     1810.5
+    ],
+    [
+     "2026-10-07",
+     1833.9
+    ],
+    [
+     "2026-10-08",
+     1804.6
+    ],
+    [
+     "2026-10-09",
+     1805.1
+    ],
+    [
+     "2026-10-12",
+     1778.7
+    ],
+    [
+     "2026-10-13",
+     1806.5
+    ],
+    [
+     "2026-10-14",
+     1794.6
+    ],
+    [
+     "2026-10-15",
+     1854.0
+    ],
+    [
+     "2026-10-16",
+     1905.0
+    ],
+    [
+     "2026-10-19",
+     1875.2
+    ],
+    [
+     "2026-10-21",
+     1891.7
+    ],
+    [
+     "2026-10-22",
+     1895.0
+    ],
+    [
+     "2026-10-23",
+     1892.1
+    ],
+    [
+     "2026-10-26",
+     1917.5
+    ],
+    [
+     "2026-10-27",
+     1978.8
+    ],
+    [
+     "2026-10-28",
+     1948.1
+    ],
+    [
+     "2026-10-29",
+     1972.1
+    ],
+    [
+     "2026-10-30",
+     1973.7
+    ],
+    [
+     "2026-11-02",
+     1989.9
+    ],
+    [
+     "2026-11-03",
+     2065.0
+    ],
+    [
+     "2026-11-04",
+     2067.6001
+    ],
+    [
+     "2026-11-05",
+     2056.8999
+    ],
+    [
+     "2026-11-06",
+     2107.2
+    ],
+    [
+     "2026-11-09",
+     2072.1001
+    ],
+    [
+     "2026-11-11",
+     2109.0
+    ],
+    [
+     "2026-11-12",
+     2096.0
+    ],
+    [
+     "2026-11-13",
+     2106.0
+    ],
+    [
+     "2026-11-16",
+     2153.5
+    ],
+    [
+     "2026-11-17",
+     2138.3
+    ],
+    [
+     "2026-11-18",
+     2132.0
+    ],
+    [
+     "2026-11-19",
+     2144.0
+    ],
+    [
+     "2026-11-20",
+     2161.7
+    ],
+    [
+     "2026-11-23",
+     2128.5
+    ],
+    [
+     "2026-11-25",
+     2117.5
+    ],
+    [
+     "2026-11-26",
+     2102.5
+    ],
+    [
+     "2026-11-27",
+     2067.8999
+    ],
+    [
+     "2026-11-30",
+     2092.1001
+    ]
+   ],
+   "volume_ratio_20d": 0.7,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.032,
+   "dividends": {
+    "symbol": "BHARTIARTL.NS",
+    "trailing_12m": 24.0,
+    "last_amount": 24.0,
+    "last_ex_date": "2026-07-24",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:11Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 13053549608960.0,
+    "pe_trailing": 41.19118,
+    "pe_forward": 25.281773,
+    "price_to_book": 8.254944,
+    "ev_to_ebitda": 12.341,
+    "profit_margin": 0.13555,
+    "operating_margin": 0.32741,
+    "roe": 0.21389,
+    "revenue_growth": 0.167,
+    "earnings_growth": 0.26,
+    "debt_to_equity": 1.0002,
+    "current_ratio": 0.52,
+    "free_cashflow": 533515370496.0,
+    "payout_ratio": 0.4725,
+    "beta_yahoo": -0.033,
+    "yahoo_sector": "Communication Services",
+    "industry": "Telecom Services"
+   },
+   "dividend_record": {
+    "years_paid": 15,
+    "consecutive_increases": 4,
+    "cagr_5y": 0.1776,
+    "cut_in_5y": true
+   },
+   "trend": {
+    "ret_1m": 0.0739,
+    "ret_3m": 0.0999,
+    "ret_6m": 0.1437,
+    "ret_12m": -0.0185,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2144,
+    "max_drawdown_1y": -0.1877,
+    "beta_1y": 0.68,
+    "rel_3m": 0.0288,
+    "rel_12m": -0.0084
+   },
+   "sector": {
+    "sector": "Telecommunication",
+    "n_peers": 2,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100"
+   },
+   "next_earnings": "2027-02-03",
+   "news": [
+    {
+     "title": "Indian shares climb, on track for best month since April 2020, Reuters reports",
+     "source": "Digg",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XR2VOQ3hXT2JIM0xOaXdUUXR3dWtycXFQV1pDT2ZvSEU2YXpCM3BjYnB1ai1KQjdVbnd1dVpRbFBsLXJSdU1xWWVGUTI2eDBveHc?oc=5",
+     "published": "2026-11-30 07:25 UTC"
+    },
+    {
+     "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWjFha3RvUGRzNUFKRkJfNmc3OEZJU1FPZ1pVLWJNcnBVN0QzT3kzR2FVX05fNk5tQ0dVbjJDeFZid2g3bWFMa1BGQ1hZM3h2bjJKUXpIbVp0cG9VYlVzcW9teDM3dmZsX1lNYUxSVWpaS2tacW94YndZQm9oS3lEb3I2MTZXbnZkMXA3b0VrRy1lcElNYUhBTnFrZFUzRzNBSC1TU0UxeUtSQlJGTUxZSWdpcVJBblpocENSRlJBaXBKcWNNN3JtcnFuakY2ME1QZXc5cVc0RmQ2QXVha1psNUdRYW1ZRXB3RzNB?oc=5",
+     "published": "2026-11-30 06:30 UTC"
+    },
+    {
+     "title": "News by CNBC TV18 on TradingView, 2026-11-30 \u2014 cnbctv:fe84e7f6f094b:0",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82OS1Tdi1Mb3pzdE16SzBWa1hzRWtsaUg0ZElaclJyOENRczhZNGI2eWk1OWFNSjVTTkhvSl9TbEJKTDktTzAxMmJITzh2QVVGbjBnNUFXcE5fdnJyMDYxWWhOTkF5RWM?oc=5",
+     "published": "2026-11-30 03:05 UTC"
+    },
+    {
+     "title": "Telcos turn to unlimited data and longer-term plans for customer retention",
+     "source": "The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFlCdXVZa1FDUXI0ZFdEZEdnOTdLX1E5RmNLTm5LX2lLYlc5YnFZYXpHS1hYSTlCSWxnbkZKRWVnX1FDeVRpUk4tU2lCWUVLZVNoMTA4ci1VY0pJcEVLMEZ3WTZkSExhdllobDU4NXF6RU03TkxEV1ZLU29URXpsdGJndy0tLW9BU0M0am5NNktrQThfTnhkRFZhZXFFVzBNMTM4a1dha1hSWWJvR0VaN1F4TGNMQjlEZHdLazZ1aWpSenpIWlh1WXZB0gHQAUFVX3lxTFBkbHA1UERQOXdPNmxheWxJZmZwVjZoQUg3MG5SdGtFM3QzSTVjVEs4MlVTOGljRGtDdmhOXzFZVEFQc2tadkw4VXFFZS0wTG9JeW5wNjZ6VWkzaHo5ZVAtb1c1dGtMUFpCNG05N21scEhubWJzdVU1SV9jSWxWOHMyTDBSSXJrZnF4RnF2cGw1OHVUeW1fRVVoLTRPNnAtbnRVVEM3TUVUXzVkaEd4RW56VFZ0RkVxalpISlZSeHFNN1d4US1hQmtMOVBhbU9HOGE?oc=5",
+     "published": "2026-11-29 17:03 UTC"
+    },
+    {
+     "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+     "source": "Hindusthan Samachar English",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW9pYlpvbGhpekprZTJMOEViUHk0TmhvSHJxM0txcTdUMk9BRWxPdkVmM2l0ZGttTEs5S0JvdmYyN1VzZEpRaUdPZnBZcWxVTWs3UGt5MDRMdFVNS3o1OHVsN1pTSWNtS2lkb3VaamxVQ3Y1X211UzVVV1RoVVpNTGRkbnZLU1poNE1ZTF9zWQ?oc=5",
+     "published": "2026-11-29 14:09 UTC"
+    },
+    {
+     "title": "Airtel Had the Fewest Call Drops Overall in TRAI\u2019s Two Highway Drives Between Una and Mandi",
+     "source": "TelecomTalk",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2UjFUZlhiWE5KcnBJQWR1ZjcwQ0t1SUNsOFRHU2pMSFcxT0Y1MUtIeWttYUZ6V1V1SGFGdkRxUWFud1QyQnNuMWptODJ3dGlTSnFHTE5FN2kzN25RNVcyM2ZWdkN5MEYwYkpxY2VBa3M1dWpPR1F1bWtoSy1nZw?oc=5",
+     "published": "2026-11-29 13:05 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.521,
+     "accuracy": 0.489,
+     "brier": 0.2684,
+     "brier_baseline": 0.2496,
+     "z_vs_baseline_optimistic": -1.38,
+     "strategy_mean_per_period": 0.00344,
+     "buyhold_mean_per_period": 0.00343,
+     "beats_buyhold_after_costs": true
+    },
+    "p_up_5d": 0.629,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.207,
+    "items": [
+     {
+      "title": "Indian shares climb, on track for best month since April 2020, Reuters reports",
+      "compound": 0.7506
+     },
+     {
+      "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
+      "compound": 0.0
+     },
+     {
+      "title": "News by CNBC TV18 on TradingView, 2026-11-30 \u2014 cnbctv:fe84e7f6f094b:0",
+      "compound": 0.0
+     },
+     {
+      "title": "Telcos turn to unlimited data and longer-term plans for customer retention",
+      "compound": 0.0
+     },
+     {
+      "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+      "compound": 0.4939
+     },
+     {
+      "title": "Airtel Had the Fewest Call Drops Overall in TRAI\u2019s Two Highway Drives Between Una and Mandi",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:12Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Bharti Airtel"
+  },
+  {
+   "symbol": "HDFCBANK.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:12Z",
+   "asof": "2026-11-30",
+   "close": 870.05,
+   "ret_1d": 0.0149,
+   "move_vs_vol": 0.82,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     711.9
+    ],
+    [
+     "2026-09-02",
+     700.8
+    ],
+    [
+     "2026-09-03",
+     706.65
+    ],
+    [
+     "2026-09-04",
+     712.1
+    ],
+    [
+     "2026-09-07",
+     710.5
+    ],
+    [
+     "2026-09-08",
+     703.0
+    ],
+    [
+     "2026-09-09",
+     687.1
+    ],
+    [
+     "2026-09-10",
+     693.8
+    ],
+    [
+     "2026-09-11",
+     708.25
+    ],
+    [
+     "2026-09-15",
+     716.55
+    ],
+    [
+     "2026-09-16",
+     721.5
+    ],
+    [
+     "2026-09-17",
+     713.0
+    ],
+    [
+     "2026-09-18",
+     731.0
+    ],
+    [
+     "2026-09-21",
+     739.5
+    ],
+    [
+     "2026-09-22",
+     738.6
+    ],
+    [
+     "2026-09-23",
+     737.25
+    ],
+    [
+     "2026-09-24",
+     728.9
+    ],
+    [
+     "2026-09-25",
+     735.6
+    ],
+    [
+     "2026-09-28",
+     719.05
+    ],
+    [
+     "2026-09-29",
+     722.7
+    ],
+    [
+     "2026-09-30",
+     708.7
+    ],
+    [
+     "2026-10-01",
+     721.2
+    ],
+    [
+     "2026-10-05",
+     704.8
+    ],
+    [
+     "2026-10-06",
+     711.45
+    ],
+    [
+     "2026-10-07",
+     702.75
+    ],
+    [
+     "2026-10-08",
+     692.25
+    ],
+    [
+     "2026-10-09",
+     707.25
+    ],
+    [
+     "2026-10-12",
+     704.9
+    ],
+    [
+     "2026-10-13",
+     714.0
+    ],
+    [
+     "2026-10-14",
+     710.7
+    ],
+    [
+     "2026-10-15",
+     726.85
+    ],
+    [
+     "2026-10-16",
+     728.85
+    ],
+    [
+     "2026-10-19",
+     712.0
+    ],
+    [
+     "2026-10-21",
+     706.95
+    ],
+    [
+     "2026-10-22",
+     694.05
+    ],
+    [
+     "2026-10-23",
+     692.8
+    ],
+    [
+     "2026-10-26",
+     688.05
+    ],
+    [
+     "2026-10-27",
+     680.2
+    ],
+    [
+     "2026-10-28",
+     685.3
+    ],
+    [
+     "2026-10-29",
+     683.3
+    ],
+    [
+     "2026-10-30",
+     692.8
+    ],
+    [
+     "2026-11-02",
+     700.0
+    ],
+    [
+     "2026-11-03",
+     725.5
+    ],
+    [
+     "2026-11-04",
+     736.7
+    ],
+    [
+     "2026-11-05",
+     760.0
+    ],
+    [
+     "2026-11-06",
+     788.25
+    ],
+    [
+     "2026-11-09",
+     798.15
+    ],
+    [
+     "2026-11-11",
+     806.6
+    ],
+    [
+     "2026-11-12",
+     812.3
+    ],
+    [
+     "2026-11-13",
+     804.0
+    ],
+    [
+     "2026-11-16",
+     816.5
+    ],
+    [
+     "2026-11-17",
+     814.95
+    ],
+    [
+     "2026-11-18",
+     808.15
+    ],
+    [
+     "2026-11-19",
+     821.8
+    ],
+    [
+     "2026-11-20",
+     846.0
+    ],
+    [
+     "2026-11-23",
+     817.8
+    ],
+    [
+     "2026-11-25",
+     846.2
+    ],
+    [
+     "2026-11-26",
+     862.0
+    ],
+    [
+     "2026-11-27",
+     857.25
+    ],
+    [
+     "2026-11-30",
+     870.05
+    ]
+   ],
+   "volume_ratio_20d": 0.63,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.124,
+   "dividends": {
+    "symbol": "HDFCBANK.NS",
+    "trailing_12m": 13.0,
+    "last_amount": 13.0,
+    "last_ex_date": "2026-06-19",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:13Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 13428095713280.0,
+    "pe_trailing": 19.017487,
+    "pe_forward": 14.198122,
+    "price_to_book": 2.2035563,
+    "ev_to_ebitda": null,
+    "profit_margin": 0.26532,
+    "operating_margin": 0.36597002,
+    "roe": 0.11005,
+    "revenue_growth": 0.808,
+    "earnings_growth": 0.213,
+    "debt_to_equity": null,
+    "current_ratio": null,
+    "free_cashflow": null,
+    "payout_ratio": 0.24040002,
+    "beta_yahoo": 0.394,
+    "yahoo_sector": "Financial Services",
+    "industry": "Banks - Regional"
+   },
+   "dividend_record": {
+    "years_paid": 28,
+    "consecutive_increases": 4,
+    "cagr_5y": 0.2198,
+    "cut_in_5y": true
+   },
+   "trend": {
+    "ret_1m": 0.2696,
+    "ret_3m": 0.1964,
+    "ret_6m": 0.1658,
+    "ret_12m": -0.1233,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2398,
+    "max_drawdown_1y": -0.3151,
+    "beta_1y": 1.28,
+    "rel_3m": 0.1253,
+    "rel_12m": -0.1132
+   },
+   "sector": {
+    "sector": "Financial Services",
+    "n_peers": 23,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100",
+    "pe_trailing": {
+     "median": 18.74,
+     "pct_rank": 0.52,
+     "n": 23
+    },
+    "pe_forward": {
+     "median": 15.0,
+     "pct_rank": 0.5,
+     "n": 22
+    },
+    "price_to_book": {
+     "median": 2.17,
+     "pct_rank": 0.52,
+     "n": 23
+    }
+   },
+   "next_earnings": "2027-01-16",
+   "news": [
+    {
+     "title": "HDFC Bank shares: Buy or sell? Up 26% in one month; Bank Nifty major jumps 1.5% ahead of RBI MPC meeting",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU0ZDOTJVTHpQdGVHYVFtUFlBUkVmdU9Db1ZkTGZxVk5wMmRMbmJHTEptMDBLdUt2dGFFaS1VRG85bkJlWUZUeTFBend1RGVFMDhqV01MVnd2WmxpQ1RCRFVWVTRBSEtCb0tBdmQwc1ctcy15aWVEWkdJOUg3cnd3Tjc0UG1HdDV6R0pxdlRoQjFEaWxLdnpoMkc3YlRJT0V2aDVza2ZOblUwMUJmdjlXVzNzMngyZC0wbm9paklPWHM3cU1CU0NldGRxVjllMHZxbEFjQW1aYUg1YVFsaFZRZ0FqSVRFaUw3ZUxhalkwNTVSeXJIYlRtbkEza0lNQdIBgwJBVV95cUxPZ0FIdUkxZWZJU2JuLVpaamZCaHBVbjZmTVBFRjdsRnFaMDhNRy00NWI2dXlIWDVRbFR4YkRoLUJKcmxrS1Z3bkp2RkY4cUlRRTJscnB5Ukxnb2pZeGYzUVZVUlVWQkVXM0syNEVTUC1oc2VtME1Fc05Uc2tYN1hKa2JzWXB4M3pMdXk0b2ZhUnFoVUsyUXVYM2tpTnIyMU1ybGlxZnFqenMxQ1ZGdDRmTG5ka3h2bzJTaE4wYjZkU3BGdTNVOGt4bGdpZnJra0hWN1d3UGNwOW56S2ZudHpBd2t5R2ZWVVhkMlFPUjd0RnRtRG1IUGgwZEFaUUU3bHJaeFpn?oc=5",
+     "published": "2026-11-30 08:27 UTC"
+    },
+    {
+     "title": "HDFC Bank Allots 11.95 Lakh Shares Under ESOP/RSU | Paid-up Capital Rises",
+     "source": "PSU Connect",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWNzcmxidnhIbjktcjY4cmd1X0pCZkJhbVZabWIyWVQ5eUdQajROQkgzQkxha3NEUHczLUFXVjJ1ODdsU0duRHozS3UxampNUmM2Tk1EbmxGRElRYmNqLWtsenllUjgyUldiWjV1SFR0QWxvTHkySVVMdUpqa3N2SUM2VUNtUks5SzViR2xB?oc=5",
+     "published": "2026-11-30 07:52 UTC"
+    },
+    {
+     "title": "HDFC Bank shares down 12% YTD despite sharp monthly rebound; what should investors do?",
+     "source": "Business Today",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMTRtN3lCblpyY0g3d1dSQjRSbnN4a0x1NTlPeF9Nd2Q3VFM3TjFfNHUxOFJrQ05CaDJ3TnZJNkNzaFU3LXBQZk15cVlmZG5WSnpUckY2RElXcnlZMll4R1pUUzkwbkYtLTlrX18yODNaNElGWHJhdGZ6WklwOEZNWTlLNFJrcTQ3c2RvUnQ5d3NrOUVwTFVuX2xTbDEzcklIRmRMcER4aGFRTzhCZzgwRHJVZm1DNkJMWkNiemk0NVVLNjN1VkVtVkVMTkhrT3I2akxNWU5VaHFSS2I0XzM3cFM3UHYxQdIB6wFBVV95cUxOV0RvVlo4Mmk1SVBUZ3h1dVFJdWFySDNaWWFLczBCUEFVR0RKR013RTVDNkdUbmhLb2ZKTnNuS1V4MnVsakpjQmVCNE1HUW9rMDh2QU8yNnFBT2FwX1lWaUNDYVRSZlppZWg0eHROX0x6RGdZVEk0Snh6cjJ1LXNORjZPelloYjBOR2s1LUNsX193OW9MY2J5UEh6VDBqRlliTTR2RWk0R3JTMk1RbGJQZXAtT0NNdE5yQVBRcUxVRmM0enJTMHFTZFg3UFV2QmJYVlVCOGVSenFZenlYcmlTREZEVmRoS1pyWlZJ?oc=5",
+     "published": "2026-11-30 06:49 UTC"
+    },
+    {
+     "title": "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy",
+     "source": "BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWd2TmdjM3gyQjlwNmlDd1kxbzlJWTJBZGo0UDBjVzZnSHE3WHJYbmlSdk1fcEVrbXNKOXZKS0ZScjlLeVByT01RRWI3U0ZVcC1KOEtycjM3a2hPMTdCWnlueU04blB3NjJyZnQ5d09Fb2VIdi1naldGT3F3Y0YzTzRjQ1VOeEgxaWlERDNsTnJEdnVCWHkwTFozRl9rZXJRSGgzUzMybFdwcFZCXzk2SE1NSFRFaVpmNnFLNVRlUzY2M09NNmJHWC1ObTZwM0FQdnRuNlBDbGp4ejFsQ1h6LW9B0gHoAUFVX3lxTE8xNXVxSVNDX2dKQXNqTk5jaXplY3NpRV9SRnYweXBUU2VDaFkzRmhjTkt3OUx3R0ZER1g1bUNJTUtZQmJLUlp0aG9yZzhxaFljNGZiWWRGTGhiOHhWWFhwazItWnhIQmVJb1lyS2hOMlQ1T3h3R2xrYjI1UUxTa2ZGNndyTTZwWGQ1bTRKaDIzc0NNT1FFNUItR0o1Ri1xc3dudDRXdmI1OXl2X3Z0MnAxdFBRNTY5Xy1qeno5Z1VrOUVKb2dqdzhrSFIyQVNBMU5qNFF2czNET04xbjJyTzZMMTUxMkd0M1I?oc=5",
+     "published": "2026-11-30 05:10 UTC"
+    },
+    {
+     "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+     "source": "Hindusthan Samachar English",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW9pYlpvbGhpekprZTJMOEViUHk0TmhvSHJxM0txcTdUMk9BRWxPdkVmM2l0ZGttTEs5S0JvdmYyN1VzZEpRaUdPZnBZcWxVTWs3UGt5MDRMdFVNS3o1OHVsN1pTSWNtS2lkb3VaamxVQ3Y1X211UzVVV1RoVVpNTGRkbnZLU1poNE1ZTF9zWQ?oc=5",
+     "published": "2026-11-29 14:09 UTC"
+    },
+    {
+     "title": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5",
+     "published": "2026-11-29 13:51 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.489,
+     "accuracy": 0.506,
+     "brier": 0.2812,
+     "brier_baseline": 0.2499,
+     "z_vs_baseline_optimistic": -0.18,
+     "strategy_mean_per_period": 0.00053,
+     "buyhold_mean_per_period": 0.00037,
+     "beats_buyhold_after_costs": true
+    },
+    "p_up_5d": 0.674,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.43,
+    "items": [
+     {
+      "title": "HDFC Bank shares: Buy or sell? Up 26% in one month; Bank Nifty major jumps 1.5% ahead of RBI MPC meeting",
+      "compound": 0.5994
+     },
+     {
+      "title": "HDFC Bank Allots 11.95 Lakh Shares Under ESOP/RSU | Paid-up Capital Rises",
+      "compound": 0.296
+     },
+     {
+      "title": "HDFC Bank shares down 12% YTD despite sharp monthly rebound; what should investors do?",
+      "compound": 0.296
+     },
+     {
+      "title": "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy",
+      "compound": 0.5994
+     },
+     {
+      "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+      "compound": 0.4939
+     },
+     {
+      "title": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart",
+      "compound": 0.296
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:13Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "HDFC Bank"
+  },
+  {
+   "symbol": "ICICIBANK.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far",
+    "at/near 52-week high"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:13Z",
+   "asof": "2026-11-30",
+   "close": 1626.1,
+   "ret_1d": 0.0205,
+   "move_vs_vol": 0.97,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     1438.0
+    ],
+    [
+     "2026-09-02",
+     1426.5
+    ],
+    [
+     "2026-09-03",
+     1430.0
+    ],
+    [
+     "2026-09-04",
+     1423.2
+    ],
+    [
+     "2026-09-07",
+     1427.5
+    ],
+    [
+     "2026-09-08",
+     1399.4
+    ],
+    [
+     "2026-09-09",
+     1389.1
+    ],
+    [
+     "2026-09-10",
+     1384.5
+    ],
+    [
+     "2026-09-11",
+     1379.3
+    ],
+    [
+     "2026-09-15",
+     1350.4
+    ],
+    [
+     "2026-09-16",
+     1358.8
+    ],
+    [
+     "2026-09-17",
+     1347.6
+    ],
+    [
+     "2026-09-18",
+     1338.9
+    ],
+    [
+     "2026-09-21",
+     1345.0
+    ],
+    [
+     "2026-09-22",
+     1339.6
+    ],
+    [
+     "2026-09-23",
+     1340.0
+    ],
+    [
+     "2026-09-24",
+     1334.5
+    ],
+    [
+     "2026-09-25",
+     1326.8
+    ],
+    [
+     "2026-09-28",
+     1302.0
+    ],
+    [
+     "2026-09-29",
+     1292.2
+    ],
+    [
+     "2026-09-30",
+     1321.7
+    ],
+    [
+     "2026-10-01",
+     1310.6
+    ],
+    [
+     "2026-10-05",
+     1332.0
+    ],
+    [
+     "2026-10-06",
+     1342.8
+    ],
+    [
+     "2026-10-07",
+     1357.5
+    ],
+    [
+     "2026-10-08",
+     1349.0
+    ],
+    [
+     "2026-10-09",
+     1355.0
+    ],
+    [
+     "2026-10-12",
+     1340.0
+    ],
+    [
+     "2026-10-13",
+     1360.2
+    ],
+    [
+     "2026-10-14",
+     1338.6
+    ],
+    [
+     "2026-10-15",
+     1389.4
+    ],
+    [
+     "2026-10-16",
+     1397.0
+    ],
+    [
+     "2026-10-19",
+     1381.0
+    ],
+    [
+     "2026-10-21",
+     1385.0
+    ],
+    [
+     "2026-10-22",
+     1398.5
+    ],
+    [
+     "2026-10-23",
+     1394.2
+    ],
+    [
+     "2026-10-26",
+     1403.0
+    ],
+    [
+     "2026-10-27",
+     1386.9
+    ],
+    [
+     "2026-10-28",
+     1377.6
+    ],
+    [
+     "2026-10-29",
+     1386.6
+    ],
+    [
+     "2026-10-30",
+     1398.0
+    ],
+    [
+     "2026-11-02",
+     1387.4
+    ],
+    [
+     "2026-11-03",
+     1424.5
+    ],
+    [
+     "2026-11-04",
+     1424.1
+    ],
+    [
+     "2026-11-05",
+     1500.0
+    ],
+    [
+     "2026-11-06",
+     1571.2
+    ],
+    [
+     "2026-11-09",
+     1589.0
+    ],
+    [
+     "2026-11-11",
+     1571.6
+    ],
+    [
+     "2026-11-12",
+     1590.0
+    ],
+    [
+     "2026-11-13",
+     1583.6
+    ],
+    [
+     "2026-11-16",
+     1585.0
+    ],
+    [
+     "2026-11-17",
+     1598.7
+    ],
+    [
+     "2026-11-18",
+     1601.3
+    ],
+    [
+     "2026-11-19",
+     1608.9
+    ],
+    [
+     "2026-11-20",
+     1640.0
+    ],
+    [
+     "2026-11-23",
+     1585.5
+    ],
+    [
+     "2026-11-25",
+     1640.0
+    ],
+    [
+     "2026-11-26",
+     1611.0
+    ],
+    [
+     "2026-11-27",
+     1593.4
+    ],
+    [
+     "2026-11-30",
+     1626.1
+    ]
+   ],
+   "volume_ratio_20d": 0.64,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.008,
+   "dividends": {
+    "symbol": "ICICIBANK.NS",
+    "trailing_12m": 12.0,
+    "last_amount": 12.0,
+    "last_ex_date": "2026-08-03",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:14Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 11684392468480.0,
+    "pe_trailing": 19.9693,
+    "pe_forward": 16.556133,
+    "price_to_book": 2.988116,
+    "ev_to_ebitda": null,
+    "profit_margin": 0.27844998,
+    "operating_margin": 0.29953,
+    "roe": 0.1649,
+    "revenue_growth": 0.158,
+    "earnings_growth": 0.221,
+    "debt_to_equity": null,
+    "current_ratio": null,
+    "free_cashflow": null,
+    "payout_ratio": 0.14739999,
+    "beta_yahoo": 0.193,
+    "yahoo_sector": "Financial Services",
+    "industry": "Banks - Regional"
+   },
+   "dividend_record": {
+    "years_paid": 22,
+    "consecutive_increases": 5,
+    "cagr_5y": 0.6154,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": 0.1804,
+    "ret_3m": 0.1371,
+    "ret_6m": 0.2884,
+    "ret_12m": 0.1857,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.217,
+    "max_drawdown_1y": -0.1608,
+    "beta_1y": 1.01,
+    "rel_3m": 0.066,
+    "rel_12m": 0.1958
+   },
+   "sector": {
+    "sector": "Financial Services",
+    "n_peers": 23,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100",
+    "pe_trailing": {
+     "median": 18.74,
+     "pct_rank": 0.57,
+     "n": 23
+    },
+    "pe_forward": {
+     "median": 15.0,
+     "pct_rank": 0.59,
+     "n": 22
+    },
+    "price_to_book": {
+     "median": 2.17,
+     "pct_rank": 0.7,
+     "n": 23
+    }
+   },
+   "next_earnings": "2027-01-14",
+   "news": [
+    {
+     "title": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTkNuemVGU195bmtLLWR4Y25HSG4zbjdnMUdnVFp3UjR2d0RzWG9TTlRmRjN4NFNqenRLMmtUMTdtRGRwWUxMQ21aQUluelFYcHB6SjlYcHFPaldqSVppS1RyYzdNQm5KdXpzMHpLRjNIMXI5bWtCRXRPRERPM1BJYVJLZVBvYnl1UEVzamluNVhOZXZCcFJ1MzR5NFExNGdlMlNwNE1WeXJPd2EwdmhxZ0p2VjlfZHh3S29iMF9MWnBVYlNX0gHKAUFVX3lxTE9jVDRzMXNNOF96SkdjSWk2WEVmWUNkZE41bnUxSzQ4ZldDREVGbnRYMWJINHlQWjFUOFUtdFl5NXpZaVBNakJhZFFGbVNsdlFXZm8zMjhXeWlhTE9mV09jVThTdlY5cmQ4cEtBR1h6aVo4TEZpbmd3bmt0X0lLUHQwR1JjZHF3aEx6NklpV1hPV2dkWlU1WGhOMG1NLWpsNzZwZWMyc2JadEdJbzA4LVlJQ1lzMHBDNG5DejcwRy0zaVBpb1RZS2xTLUE?oc=5",
+     "published": "2026-11-30 06:14 UTC"
+    },
+    {
+     "title": "Stock Markets Today: Sensex, Nifty Rally on Record FII Inflows; Bank Shares Lead Gains",
+     "source": "Rediff.com",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWlBNUlVMeGJQSEVjYnVlLUEwanBrUVFzUWxfUXg0OFI2ZDE3d0FzUXByYS1jQW5uakF5Y2wzd1VGNE9KQ0dUQlk3TjBua2lVY1JNeV80dDVDenhfb2JaaHdBak1WUTFTTjU1Z0FkZFJrOEdoY3pCakZWNTREbWNZVERZMDd6REZXX1FFRERUQVd4eF9pcEVuZHM2X2F3LU9oQnpvVnBMU0hvRnNwblVJMno1bndsUWZVNnJsc2NfMHdnNkJiVFVJTWZPVHpWdTd3Zy1WTnJYcWxLd9IB3AFBVV95cUxOQktqVmhqenltQ0RJTTBOT3JrR2VwSVpPbS01TGFWdEZfcE42Yl8teHB2Z1BtQUhzT29zdWZraDNQZUE5WUZOblBjWGxZUDc3SjVVak9iSHhGSEM1YTUyYXN6aThiMVhNWXNxX1JBOVp6cEoyN1RzMkpDOHFPalFfYS0wSWI3VDBPelhkSDY2TFp2ckZYT3c3NEdvWFZqZmk2QVQtQXJ0SVN1SWIzc0UzYnVKYjVDcUJlYWFkdWhxRUhubE1Bb0JKZllPRU1peFlIbVNBemdENDliMUEw?oc=5",
+     "published": "2026-11-30 05:30 UTC"
+    },
+    {
+     "title": "ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings",
+     "source": "BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ0ZxTUhWVXVWN3A1c0JjY2tMaWY1R1Zxc0RvSkFJU2Vya09rY29RS216T00zYmNYNjdwWjRMYkg0ZXEyeXRYRDhickZKZWZwX2hqbGxwdy1PQTJWQnQ2UnN3M19tb0lLOGQ3TkRRZUdLSjM1OE0xTDdPMnRKeGE1cFlIY3RlbTk3NEtKMXVNNUs3RDg1Y0NkN1V6a1E5UUtrdGU1clVfTnJRYk00alRSQWNxWGFjYU5BOUpCekVpcmlYWmp5UFVsNHBRaFJZdHkzcFdTTm0yTVFldXJkRGNQT1o0Vm5VdVpOX3l30gHyAUFVX3lxTE9QMERkeGNHVzc1OXdhZXhXbjhBRTVQSmk0ZlhPQzJpZVhSUkl6RFItMkpyUzBzaUM3TzM2QmZGT1hpRzFubndIWC1McEllWVluOThqdW92WjA0ckk0QnQ4QmVkUEdvdE5TM0hvU1dRdVNkZi1UaV8zY1JtcEE0UW5XcmVJdFhHZHpYbXVlRjltSGhJRU5KSVVOZEN0emlKV3dOUTFSOVlwZkhyY09fQzBDb0VWNHQ5dnEtTW1TeUZLbFNEWEhaaENVc2tOTUZLUzVINWdzUDFiZDVjMS1NVmtkREVNMGJhSHhoa3FXQXpUYUpn?oc=5",
+     "published": "2026-11-30 04:53 UTC"
+    },
+    {
+     "title": "ICICI Bank to Physicswallah: JM Financial names 15 stocks with 50%\u2013100% 3-year upside",
+     "source": "The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3k0RC1oWDR1ejdDSHJjNmFMVGMxdWF1V0pGUHRWX3oyWV95TnZrNmJxNXZFem1KWTVUdWxqVURDNmw3Z0xPVUwzZWRBYURkdzMxX0hlQ0h1c00zcHZvTXdXVlZRNXNTSjdKN0h3QWxoTWZDekJEbnRsbjgzR2RTOHVRN2dIbWJIY1UxTno3TmVrdmhKbEZuWHloQWZLa0lKM1pRUmtGNFQ0ZWpiUDJjT3RMamp2RkJBSEF6YUhiMDhXOWVhbFM5Ni1R0gHQAUFVX3lxTFBGellrU3RSUURmT3NUTlBjS0liQjF6T0kxdXFXTmFYeW9mTnV2SXVzT2oxWFI0NTdCWmZpQWtCeFN1Und6Z05CS3duSlMxR1VGdGpYZE5iQmsyNlJTVkZjdW5DcU9JdkRKc1RsakNhYWtzTXI4anNKNHJVUkN2MERjMXY0SU1vYzk0dVdPOEdZSk40czNfbUtoZ3RJY2pONXdEd01QQkdMdkRERVdiS1VxUE9takFNWHhNVXhKMmZ3UzRiZmdibkVvcUFkRTNXVzA?oc=5",
+     "published": "2026-11-30 03:33 UTC"
+    },
+    {
+     "title": "ICICI Bank, Axis Bank, Havells, Shree Cement: Citi Picks 10 Stocks With Attractive Risk-Reward",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQNlVjc01NcUhlLWZJMk92djhqU25mNDRzQllXTjVoeDVaX0RsMTFhdDc4UEFUbV9uck1HRGVuWlhWczhaRG95c2hTUnBVT2V0RVliT05oTS1fbzJFYk5yam5hWHowcUVzZldTTFVrVHJOWmZMQV85Q0dOV1RxZXZZQkl4ZTExVDVBaUVfUDFrd19udlZBck5nd1dndXk3RFNfVW5mWjhwd1ZjS2ZtT29JVEJpZklBWWRRcEVOUktKZWUza3RLa2pCSlg4VnhiYUEyWDBkakZrSlZQSThBWGU0d3hUSWdvSHVwQm9GczZsaGEyTFNCcFktTzJYRVNmTnMzUXp6em1lbThPV2VBSnZBbEdzUGd4RkF0SUZHd01B0gGmAkFVX3lxTE92MHE3YzhZWGRjZXk1NVF4dnZiWXJxNzFPemFzdnpDWE5FQkpPbFFLS0tPR29oYk12cVUwU2VQdmFISVEtUkJkc3V5YmFVWVZaQXZmaGplanRVLTdBU2VRVU9yRUNRWmd1a3hqUlhBOTFNRXU2VURIQ0ZRTUNWUzI5OTYzbE5BcWxGMXJhZWZUSWlVckJQVjhDelpkOXdsOGtrTjdYamFVVTBvbGRUd2VlbUhSWUludmFiZTdEUm1scTRYZlpkOWtQOG95MVVqV3ExRElySUNmZTFDczBkNHNMQjJGRzRORHB6UmRONjlnWnNrcGZNeTBZblpBRDFGOUd1NEU1dnlBT0x2MWFVczNPeHhQRldfNUQ1NlktTmJ6MXBjT3d1QQ?oc=5",
+     "published": "2026-11-30 03:29 UTC"
+    },
+    {
+     "title": "ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZjIzdTlBNERoeGFUOTdubC12em9TSkpjQWJQOWlVcjdkYldLc3lIM1htRXREVmNGWDZQSGJCWDhxQmxPZEcxaURFUzNwelYzc3NwQm1XZ2psSkF4NURyX3VJOXlCUU9rRXlZeUZWcmZmbUZtOVNRZkYwN0ktNWN3U3pNc0ItSlJWU25CY1NOUlBILTBjaVB6aERnSTkxdmJVOWptVU5nRHh5Y2FPWkRjYXhDZElYeXVTQTVxUk15V2NaUHU2TVhDZlBBYmV0dnhscHJpcV84Z0puTnNCRnfSAeYBQVVfeXFMTVpaZXMxYlR2VEtjSlhMdnA0YTJXYTlwc0Nmd0djOGY1WUx4Rk1udGRHckVDWTVMbjBYQ1hYNGFHM1RlRWJaX2MtZkpGSjlCbWFlTkFnbjY5VVViUjFRU0pFZlBkaGgtSDRpcXV3YXU1aWhjOWt6TUVwYnZzcmdMd3dIUC1pRkpMa2dJZ2JzLURiQ2VTcmpubFdQOTk5R3hJNFRZTzdnTGlwRlFhX1JQNXVTR0Q2RFFVOC1HcE9xcEpwWXJvWElScnpzWVBSeTJhdDloanV5VTlBLVJlTDlYMGpMWmswSXc?oc=5",
+     "published": "2026-11-30 02:30 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.502,
+     "accuracy": 0.525,
+     "brier": 0.2608,
+     "brier_baseline": 0.25,
+     "z_vs_baseline_optimistic": 1.01,
+     "strategy_mean_per_period": 0.00131,
+     "buyhold_mean_per_period": 0.00302,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.42,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.29,
+    "items": [
+     {
+      "title": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook",
+      "compound": 0.0
+     },
+     {
+      "title": "Stock Markets Today: Sensex, Nifty Rally on Record FII Inflows; Bank Shares Lead Gains",
+      "compound": 0.743
+     },
+     {
+      "title": "ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings",
+      "compound": 0.4019
+     },
+     {
+      "title": "ICICI Bank to Physicswallah: JM Financial names 15 stocks with 50%\u2013100% 3-year upside",
+      "compound": 0.0
+     },
+     {
+      "title": "ICICI Bank, Axis Bank, Havells, Shree Cement: Citi Picks 10 Stocks With Attractive Risk-Reward",
+      "compound": 0.4404
+     },
+     {
+      "title": "ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices",
+      "compound": 0.1531
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:14Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "ICICI Bank"
+  },
+  {
+   "symbol": "SBIN.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:15Z",
+   "asof": "2026-11-30",
+   "close": 1136.35,
+   "ret_1d": 0.0111,
+   "move_vs_vol": 0.7,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     1034.5
+    ],
+    [
+     "2026-09-02",
+     1020.9
+    ],
+    [
+     "2026-09-03",
+     1023.4
+    ],
+    [
+     "2026-09-04",
+     1016.1
+    ],
+    [
+     "2026-09-07",
+     1005.9
+    ],
+    [
+     "2026-09-08",
+     1008.0
+    ],
+    [
+     "2026-09-09",
+     1000.5
+    ],
+    [
+     "2026-09-10",
+     1009.7
+    ],
+    [
+     "2026-09-11",
+     995.7
+    ],
+    [
+     "2026-09-15",
+     968.0
+    ],
+    [
+     "2026-09-16",
+     991.4
+    ],
+    [
+     "2026-09-17",
+     988.7
+    ],
+    [
+     "2026-09-18",
+     996.2
+    ],
+    [
+     "2026-09-21",
+     996.0
+    ],
+    [
+     "2026-09-22",
+     987.0
+    ],
+    [
+     "2026-09-23",
+     994.1
+    ],
+    [
+     "2026-09-24",
+     978.5
+    ],
+    [
+     "2026-09-25",
+     983.0
+    ],
+    [
+     "2026-09-28",
+     962.0
+    ],
+    [
+     "2026-09-29",
+     964.7
+    ],
+    [
+     "2026-09-30",
+     959.5
+    ],
+    [
+     "2026-10-01",
+     954.1
+    ],
+    [
+     "2026-10-05",
+     958.0
+    ],
+    [
+     "2026-10-06",
+     958.75
+    ],
+    [
+     "2026-10-07",
+     954.0
+    ],
+    [
+     "2026-10-08",
+     940.0
+    ],
+    [
+     "2026-10-09",
+     959.1
+    ],
+    [
+     "2026-10-12",
+     941.0
+    ],
+    [
+     "2026-10-13",
+     957.0
+    ],
+    [
+     "2026-10-14",
+     954.9
+    ],
+    [
+     "2026-10-15",
+     960.0
+    ],
+    [
+     "2026-10-16",
+     962.6
+    ],
+    [
+     "2026-10-19",
+     973.7
+    ],
+    [
+     "2026-10-21",
+     963.0
+    ],
+    [
+     "2026-10-22",
+     970.0
+    ],
+    [
+     "2026-10-23",
+     958.6
+    ],
+    [
+     "2026-10-26",
+     960.8
+    ],
+    [
+     "2026-10-27",
+     945.1
+    ],
+    [
+     "2026-10-28",
+     956.8
+    ],
+    [
+     "2026-10-29",
+     971.9
+    ],
+    [
+     "2026-10-30",
+     961.85
+    ],
+    [
+     "2026-11-02",
+     987.0
+    ],
+    [
+     "2026-11-03",
+     970.25
+    ],
+    [
+     "2026-11-04",
+     979.0
+    ],
+    [
+     "2026-11-05",
+     1006.4
+    ],
+    [
+     "2026-11-06",
+     1018.5
+    ],
+    [
+     "2026-11-09",
+     1042.0
+    ],
+    [
+     "2026-11-11",
+     1061.2
+    ],
+    [
+     "2026-11-12",
+     1086.5
+    ],
+    [
+     "2026-11-13",
+     1080.0
+    ],
+    [
+     "2026-11-16",
+     1090.5
+    ],
+    [
+     "2026-11-17",
+     1108.6
+    ],
+    [
+     "2026-11-18",
+     1135.0
+    ],
+    [
+     "2026-11-19",
+     1156.0
+    ],
+    [
+     "2026-11-20",
+     1165.1
+    ],
+    [
+     "2026-11-23",
+     1132.65
+    ],
+    [
+     "2026-11-25",
+     1138.15
+    ],
+    [
+     "2026-11-26",
+     1136.65
+    ],
+    [
+     "2026-11-27",
+     1123.9
+    ],
+    [
+     "2026-11-30",
+     1136.35
+    ]
+   ],
+   "volume_ratio_20d": 0.49,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.058,
+   "dividends": {
+    "symbol": "SBIN.NS",
+    "trailing_12m": 17.35,
+    "last_amount": 17.35,
+    "last_ex_date": "2026-05-15",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:15Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 10489211912192.0,
+    "pe_trailing": 11.598958,
+    "pe_forward": 10.683852,
+    "price_to_book": 1.5618687,
+    "ev_to_ebitda": null,
+    "profit_margin": 0.23044,
+    "operating_margin": 0.30254,
+    "roe": 0.14671999,
+    "revenue_growth": 0.078,
+    "earnings_growth": 0.204,
+    "debt_to_equity": null,
+    "current_ratio": null,
+    "free_cashflow": null,
+    "payout_ratio": 0.17709999,
+    "beta_yahoo": 0.379,
+    "yahoo_sector": "Financial Services",
+    "industry": "Banks - Regional"
+   },
+   "dividend_record": {
+    "years_paid": 27,
+    "consecutive_increases": 5,
+    "cagr_5y": 0.4364,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": 0.1877,
+    "ret_3m": 0.0802,
+    "ret_6m": 0.1742,
+    "ret_12m": 0.1786,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2453,
+    "max_drawdown_1y": -0.2211,
+    "beta_1y": 1.03,
+    "rel_3m": 0.0091,
+    "rel_12m": 0.1887
+   },
+   "sector": {
+    "sector": "Financial Services",
+    "n_peers": 23,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100",
+    "pe_trailing": {
+     "median": 18.74,
+     "pct_rank": 0.3,
+     "n": 23
+    },
+    "pe_forward": {
+     "median": 15.0,
+     "pct_rank": 0.32,
+     "n": 22
+    },
+    "price_to_book": {
+     "median": 2.17,
+     "pct_rank": 0.3,
+     "n": 23
+    }
+   },
+   "next_earnings": "2027-02-04",
+   "news": [
+    {
+     "title": "Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday\u2019s Rally",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPendpQmhkd2ZzV0s3a1JxSXJfSFpNVVRqQUFqaWU3UlZOcDFvalFrdHIxVFcxZmhsNzZ6OUw1MGJMdFBFUEZaa19XSzZPT0lMRWZsRkF4c2tYZlFoTFFyRUJxUzdvT0xuakZaR0dkSmwxWTdteUpEdnJFZEZtbDh4WmlfbTlsMXNTb1U5UDlkeDdub1dIX3JqTDlPM2lVX2JjSW9ZWjBNTDBiVHRXRFdfUnZhckQxeWFKSC1nTg?oc=5",
+     "published": "2026-11-30 08:02 UTC"
+    },
+    {
+     "title": "Godfrey Phillips India shares jump 9%; here is why the stock is buzzing on Monday",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdWNYMjM4MVJ2UUNoZWUzTTlpU0JPWHlaV1ZfakstS002MG8tOXp2Nm1RQXFqZllHRmY0LW9FR3ZTMWU5SnZ6OVdEZ09pNk5SMFkydl9IdUJlbVpzQTF3M0I4RzBiTHdWTGN3ZXRyLWdWVjhqTVZZMl9QYWZ3TXJfdXpLd3hEVlJXVHdTTWNsTTJNSXJQNVdLNEhiSlp4VVFFNnB1d3A0X2tob3A5UkpvaGxabDRRMkNmcEJFck1IRHJzR3hIMzVnOWpucGJCVjJPemlJMFF1YnhvUUVGMEE?oc=5",
+     "published": "2026-11-30 07:13 UTC"
+    },
+    {
+     "title": "Bank shares snap 2-day fall to rise up to 3%, Bank Nifty reclaims 64,000: 3 key reasons behind rebound",
+     "source": "Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3kxN25fYi1TQXVzczNOSzgtLVRoaldESzNWQkxiTVhMZTFIWklRMGtNa2xVcDZuX2szUzdhdDNJTDduYm02TW9PRmxqZHhCSU5haFVvRURmY0FSQWVfaWV6M3JOOUwzakU0azhxX2x5bzlmWXZHc3E0M1VETXZEaE5NODBUQ0JaVC1WeDRQWmZUay13c0lyZU15emk5OFB6VmY4Ylhqc2xQdXh0TzZzNkV4YmRkaHRfQlYwU21ob25oZmlUVm05WHktWU5MOVEzRkpB?oc=5",
+     "published": "2026-11-30 06:00 UTC"
+    },
+    {
+     "title": "Weekly Recap: Quarterly earnings and loan growth and higher MSME loan cap",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMHFVbmxqcW5pci1zRjl6a3F0dFJhSmJnd1NTRkwxRW1wSnZQRkpwTzdNZ0taYXUwSlRpUHdIVzdRc1QzeDBKVTBxRVg3TmV6bGZKMFBqUmVEMGhtVmp1aThINzU2dXIzeTRzSkFVcTctZko4eFhSVkxfdnNZbk9tQkNzSzczaVdFRnM1Y25uRngxdmdFbkh6dWlzMFhvaHpISlZpUGVlWlBTZWFLbHpoWmt1dGFqQ1NIbTQ4OWZsWl9vUmN1Y3VNTE9jZ2FJXzA?oc=5",
+     "published": "2026-11-30 01:00 UTC"
+    },
+    {
+     "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+     "source": "Hindusthan Samachar English",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW9pYlpvbGhpekprZTJMOEViUHk0TmhvSHJxM0txcTdUMk9BRWxPdkVmM2l0ZGttTEs5S0JvdmYyN1VzZEpRaUdPZnBZcWxVTWs3UGt5MDRMdFVNS3o1OHVsN1pTSWNtS2lkb3VaamxVQ3Y1X211UzVVV1RoVVpNTGRkbnZLU1poNE1ZTF9zWQ?oc=5",
+     "published": "2026-11-29 14:09 UTC"
+    },
+    {
+     "title": "Buy, Sell Or Hold: BEL, HAL, SBI, Hindustan Petroleum, PC Jeweller, Garden Reach \u2014 Ask Profit",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbG1HRlI1aXBDX0dGOFVWV20taTloTXpOaE5HWkh1UGlrMFFRanBEdF9PaldYeFpHSUpBX1kwQ0xfdHI1THl5NGZTVE5pak04Z0xVb0x4RHdJa01XZzlfVE9vT3JPMm1vajd3cFAtc3JYOVdNSjVray1UZ3J1eGM2Z010UUtaaGptbnExNWt5aW8tTEZtaEZSVk5pVjBoUVBaV01fOE5OcE9IN2hHS1ZYLUhKcDdTREt3M0lVc2F0Xy1OYnM2b3BV0gHPAUFVX3lxTE14WElOU3pINlJSSE9XRm1Sejk4QU9EUmVBVGdtY0dYV0NadzBaV1dFXzNwNVlRbnFxY3FfSnRLX1UwLTlFdHJQU2Uxb0ZNVXJTR29aZkNqLW9YWUNkbE80ZWp4MDRlN0J5VFVWdzllRlZJaUtPRDZmR2dBWThEalBuZzlmdUtSQmstZ3pCNWlXbER0UmlGZW05LVN6UjgtZEpJTGRLMnFYamt4aEZqeUZvRjdoa1RfU3RFaWZVWWlhN3p6enEzQkgwVkhrVEo0dw?oc=5",
+     "published": "2026-11-29 11:30 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.569,
+     "accuracy": 0.487,
+     "brier": 0.2729,
+     "brier_baseline": 0.2452,
+     "z_vs_baseline_optimistic": -3.61,
+     "strategy_mean_per_period": 0.00296,
+     "buyhold_mean_per_period": 0.00416,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.476,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.472,
+    "items": [
+     {
+      "title": "Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday\u2019s Rally",
+      "compound": 0.5994
+     },
+     {
+      "title": "Godfrey Phillips India shares jump 9%; here is why the stock is buzzing on Monday",
+      "compound": 0.296
+     },
+     {
+      "title": "Bank shares snap 2-day fall to rise up to 3%, Bank Nifty reclaims 64,000: 3 key reasons behind rebound",
+      "compound": 0.5994
+     },
+     {
+      "title": "Weekly Recap: Quarterly earnings and loan growth and higher MSME loan cap",
+      "compound": 0.3818
+     },
+     {
+      "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+      "compound": 0.4939
+     },
+     {
+      "title": "Buy, Sell Or Hold: BEL, HAL, SBI, Hindustan Petroleum, PC Jeweller, Garden Reach \u2014 Ask Profit",
+      "compound": 0.4588
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:16Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "State Bank of India"
+  },
+  {
+   "symbol": "BAJFINANCE.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:16Z",
+   "asof": "2026-11-30",
+   "close": 1088.7,
+   "ret_1d": 0.0081,
+   "move_vs_vol": 0.32,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     1053.9
+    ],
+    [
+     "2026-09-02",
+     1055.9
+    ],
+    [
+     "2026-09-03",
+     1049.0
+    ],
+    [
+     "2026-09-04",
+     1060.5
+    ],
+    [
+     "2026-09-07",
+     1060.0
+    ],
+    [
+     "2026-09-08",
+     1054.1
+    ],
+    [
+     "2026-09-09",
+     1039.3
+    ],
+    [
+     "2026-09-10",
+     1043.5
+    ],
+    [
+     "2026-09-11",
+     1034.5
+    ],
+    [
+     "2026-09-15",
+     1009.2
+    ],
+    [
+     "2026-09-16",
+     1006.2
+    ],
+    [
+     "2026-09-17",
+     1015.0
+    ],
+    [
+     "2026-09-18",
+     1040.3
+    ],
+    [
+     "2026-09-21",
+     1021.3
+    ],
+    [
+     "2026-09-22",
+     1008.8
+    ],
+    [
+     "2026-09-23",
+     1043.2
+    ],
+    [
+     "2026-09-24",
+     982.0
+    ],
+    [
+     "2026-09-25",
+     996.9
+    ],
+    [
+     "2026-09-28",
+     985.0
+    ],
+    [
+     "2026-09-29",
+     973.8
+    ],
+    [
+     "2026-09-30",
+     959.4
+    ],
+    [
+     "2026-10-01",
+     948.3
+    ],
+    [
+     "2026-10-05",
+     970.0
+    ],
+    [
+     "2026-10-06",
+     963.1
+    ],
+    [
+     "2026-10-07",
+     963.85
+    ],
+    [
+     "2026-10-08",
+     955.95
+    ],
+    [
+     "2026-10-09",
+     960.0
+    ],
+    [
+     "2026-10-12",
+     957.25
+    ],
+    [
+     "2026-10-13",
+     982.75
+    ],
+    [
+     "2026-10-14",
+     957.0
+    ],
+    [
+     "2026-10-15",
+     965.25
+    ],
+    [
+     "2026-10-16",
+     982.1
+    ],
+    [
+     "2026-10-19",
+     957.35
+    ],
+    [
+     "2026-10-21",
+     926.0
+    ],
+    [
+     "2026-10-22",
+     942.1
+    ],
+    [
+     "2026-10-23",
+     928.95
+    ],
+    [
+     "2026-10-26",
+     918.7
+    ],
+    [
+     "2026-10-27",
+     912.0
+    ],
+    [
+     "2026-10-28",
+     917.25
+    ],
+    [
+     "2026-10-29",
+     938.9
+    ],
+    [
+     "2026-10-30",
+     939.1
+    ],
+    [
+     "2026-11-02",
+     959.4
+    ],
+    [
+     "2026-11-03",
+     970.0
+    ],
+    [
+     "2026-11-04",
+     994.0
+    ],
+    [
+     "2026-11-05",
+     1070.0
+    ],
+    [
+     "2026-11-06",
+     1087.75
+    ],
+    [
+     "2026-11-09",
+     1064.85
+    ],
+    [
+     "2026-11-11",
+     1078.8
+    ],
+    [
+     "2026-11-12",
+     1115.0
+    ],
+    [
+     "2026-11-13",
+     1117.0
+    ],
+    [
+     "2026-11-16",
+     1110.0
+    ],
+    [
+     "2026-11-17",
+     1121.1
+    ],
+    [
+     "2026-11-18",
+     1093.85
+    ],
+    [
+     "2026-11-19",
+     1092.85
+    ],
+    [
+     "2026-11-20",
+     1122.0
+    ],
+    [
+     "2026-11-23",
+     1095.5
+    ],
+    [
+     "2026-11-25",
+     1131.35
+    ],
+    [
+     "2026-11-26",
+     1097.85
+    ],
+    [
+     "2026-11-27",
+     1080.0
+    ],
+    [
+     "2026-11-30",
+     1088.7
+    ]
+   ],
+   "volume_ratio_20d": 0.66,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.06,
+   "dividends": {
+    "symbol": "BAJFINANCE.NS",
+    "trailing_12m": 6.0,
+    "last_amount": 6.0,
+    "last_ex_date": "2026-06-30",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:16Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 6900551778304.0,
+    "pe_trailing": 31.303911,
+    "pe_forward": 21.625177,
+    "price_to_book": 5.5000153,
+    "ev_to_ebitda": null,
+    "profit_margin": 0.4375,
+    "operating_margin": 0.6007,
+    "roe": 0.19026,
+    "revenue_growth": 0.267,
+    "earnings_growth": 0.284,
+    "debt_to_equity": 3.42416,
+    "current_ratio": 8.003,
+    "free_cashflow": null,
+    "payout_ratio": 0.15529999,
+    "beta_yahoo": 0.312,
+    "yahoo_sector": "Financial Services",
+    "industry": "Credit Services"
+   },
+   "dividend_record": {
+    "years_paid": 23,
+    "consecutive_increases": 4,
+    "cagr_5y": 0.4114,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": 0.1869,
+    "ret_3m": 0.0034,
+    "ret_6m": 0.1764,
+    "ret_12m": 0.0649,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.318,
+    "max_drawdown_1y": -0.2352,
+    "beta_1y": 1.55,
+    "rel_3m": -0.0677,
+    "rel_12m": 0.075
+   },
+   "sector": {
+    "sector": "Financial Services",
+    "n_peers": 23,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100",
+    "pe_trailing": {
+     "median": 18.74,
+     "pct_rank": 0.78,
+     "n": 23
+    },
+    "pe_forward": {
+     "median": 15.0,
+     "pct_rank": 0.77,
+     "n": 22
+    },
+    "price_to_book": {
+     "median": 2.17,
+     "pct_rank": 0.83,
+     "n": 23
+    }
+   },
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Top Gainers & Losers Today, November 30, 2026 at 12:00 PM IST",
+     "source": "HDFC Sky",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PS3huLW94b0pRUHRmU2F0NHlpXzdyYk8xUHpXaW9kMENIV0FzZVNMRktHOGprblNjNUd4Y0ZHMXdZVEZzbFk1WmFqcGJkanJGMFU3RW5GTzJ1cEhXWV8wZEdFRDVoOHAtTUZvRV9tUWF4Ny1XakgxTw?oc=5",
+     "published": "2026-11-30 06:29 UTC"
+    },
+    {
+     "title": "Non-Banking Financial Companies\u2019 Lending Against Shares and Bonds Grows 47.4% in FY26 to Reach \u20b939,136 Crore",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYXVnaDhMSVROUjg0dGpkMVZ4RHBFdnpUdDRxZHltSnkxaTM1bVB5VlBVT2tvSDAtQUs5eDVVUlY0d05JbFBXdUpHcURrbTZDYTZLYzdPLXlNdlpxby16LWx0YlFDNEFfZjhXZjFiczV2Uzd2UjF3N2p6UTBrNFBNSFlEZi1pUzNLV3BXdk1UdlplR0VUMFJoQ1ZVTERaeXNhWUxRQWhIUGFYalU?oc=5",
+     "published": "2026-11-30 04:43 UTC"
+    },
+    {
+     "title": "Stock Of The Day Buy ITC Hotels: - BAT will sell full 6.28% stake in company Floor price 175/sh Buy Tilaknagar Industries: SL 525 Tgt 545, 550, 555 - Motilal Oswal initiated coverage with target of 775 Buy Allied Blenders: SL 814 Tgt 845, 855, 865 Motilal Osw",
+     "source": "Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY3N3WEN0SUpFbW4wVWRiZ2J6cG9NSnFQc3ktakJicmgxaHdlUGtGUjZoeXNxR3h5TEdRU3E5QmhVVU1YTjV2cWh3Q3FoWEttVGs1anhvMmhuV2ZlZFdZVDF0VEdjZ1ZFNU9MT1lSRlNSQk9yU0VGbUFoOFdXUWFncU11WE15QTFsaHpOTEFEWWZxYUdLX050VW96Q3VpSmFzN1U1dWt2ZUY0MnJuR1JWWjdBTWcyOFN0T18xdktjZW5INENYSDdIQXNKNHpDTzFzaTR5VGktV3h3TktkbTB2M3hn?oc=5",
+     "published": "2026-11-30 04:00 UTC"
+    },
+    {
+     "title": "Top stocks to buy: Stock recommendations for November 30, 2026 week - check list",
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNS043NDZCQWZHcmRmUWloVWlWeDEzUXlxMUhSc194SkYyN3VJbHVaWFg1ZEc3RVdvS2ZEVE9HVlFpMDZhSFlkSkQya0R0RVVpbnZOekl0WXNkN0FCQjBWM1BkSXJiYWVWY1ZDSlZNNzlIVkFpVEIyWWRHX3p3SDlKUTZCNkc4OVZUYW9QZkEzQkNqUXJqMDdlQzNFTFpveGMyLWo5bU9WOU9UYlNLRUowUFZNMVVrODVwTGRTOE1hVm43N2hqRzA0dFJpbVdNZ0hHS3l5c3N1WGZEMTlvS1BpSkJ3S2hDX3I2U3RCbXY2STZXSXFYVm8xaHJWRThYT1E5d2R4WlVWMHMwelJNUE1F0gGUAkFVX3lxTE5ldDVCLTFHLWo4dDN5dk9FVElxQ2pfU3dYemdrOW10ZWlGTGppbUdnOHdGX0VxMHdOVWdQS1cxYWlSaGpFbkZkWDlwa1YwbWNyT2xrb0xacjZrSHZQdUhQR00wUTN5N2QzNmRYNjh3OHA1T25yWVcySHZyUHh2N3pHeE4wS0FtdzJkQlhSeFlZaW94VzhDcU85bE91N1U4TlA1dUQ4dGwwYlo2UTg5ck81MVptM3dVcGtfOGZuazE2NWtKVTV4SlNyUTFRa0VKcVhUd1R5aEpHdmp4b0R5S3BUZ0RrRzk4MllFWkQ0OUJqZmxNR3NWdU5ZSWRVLXRZZUNEOG85NGRiejIyMmZMeDlvVXJBRw?oc=5",
+     "published": "2026-11-30 03:58 UTC"
+    },
+    {
+     "title": "ICICI Bank, Axis Bank, Havells, Shree Cement: Citi Picks 10 Stocks With Attractive Risk-Reward",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQNlVjc01NcUhlLWZJMk92djhqU25mNDRzQllXTjVoeDVaX0RsMTFhdDc4UEFUbV9uck1HRGVuWlhWczhaRG95c2hTUnBVT2V0RVliT05oTS1fbzJFYk5yam5hWHowcUVzZldTTFVrVHJOWmZMQV85Q0dOV1RxZXZZQkl4ZTExVDVBaUVfUDFrd19udlZBck5nd1dndXk3RFNfVW5mWjhwd1ZjS2ZtT29JVEJpZklBWWRRcEVOUktKZWUza3RLa2pCSlg4VnhiYUEyWDBkakZrSlZQSThBWGU0d3hUSWdvSHVwQm9GczZsaGEyTFNCcFktTzJYRVNmTnMzUXp6em1lbThPV2VBSnZBbEdzUGd4RkF0SUZHd01B0gGmAkFVX3lxTE92MHE3YzhZWGRjZXk1NVF4dnZiWXJxNzFPemFzdnpDWE5FQkpPbFFLS0tPR29oYk12cVUwU2VQdmFISVEtUkJkc3V5YmFVWVZaQXZmaGplanRVLTdBU2VRVU9yRUNRWmd1a3hqUlhBOTFNRXU2VURIQ0ZRTUNWUzI5OTYzbE5BcWxGMXJhZWZUSWlVckJQVjhDelpkOXdsOGtrTjdYamFVVTBvbGRUd2VlbUhSWUludmFiZTdEUm1scTRYZlpkOWtQOG95MVVqV3ExRElySUNmZTFDczBkNHNMQjJGRzRORHB6UmRONjlnWnNrcGZNeTBZblpBRDFGOUd1NEU1dnlBT0x2MWFVczNPeHhQRldfNUQ1NlktTmJ6MXBjT3d1QQ?oc=5",
+     "published": "2026-11-30 03:29 UTC"
+    },
+    {
+     "title": "NBFC loans against shares, bonds surge 47% to Rs 39,136 crore in FY26",
+     "source": "IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFhkdDY2N285VjJOSkJvbDZ6X3lrYjZsNHVVUkxnTER1eTNJOEJMdUc0TE55dlVxTmhYdWxCdTQ4aFlxbDZOSnhnSl9FV29ycWdVdnVFWGN4NzJRSGgxekxIZXZHSDBjUHJtSlV2ZWhDeGdsek81QTVKdkEwZVM2dUhxcFQ2aGNQdTM4em5MekZLZ1RNNmpaZ3AtZFVPaTRMQXdfMg?oc=5",
+     "published": "2026-11-30 02:34 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.513,
+     "accuracy": 0.445,
+     "brier": 0.2721,
+     "brier_baseline": 0.2498,
+     "z_vs_baseline_optimistic": -2.93,
+     "strategy_mean_per_period": -0.00151,
+     "buyhold_mean_per_period": 0.00558,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.377,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.146,
+    "items": [
+     {
+      "title": "Top Gainers & Losers Today, November 30, 2026 at 12:00 PM IST",
+      "compound": -0.3818
+     },
+     {
+      "title": "Non-Banking Financial Companies\u2019 Lending Against Shares and Bonds Grows 47.4% in FY26 to Reach \u20b939,136 Crore",
+      "compound": 0.3182
+     },
+     {
+      "title": "Stock Of The Day Buy ITC Hotels: - BAT will sell full 6.28% stake in company Floor price 175/sh Buy Tilaknagar Industries: SL 525 Tgt 545, 550, 555 - Motilal Oswal initiated coverage with target of 775 Buy Allied Blenders: SL 814 Tgt 845, 855, 865 Motilal Osw",
+      "compound": 0.0
+     },
+     {
+      "title": "Top stocks to buy: Stock recommendations for November 30, 2026 week - check list",
+      "compound": 0.2023
+     },
+     {
+      "title": "ICICI Bank, Axis Bank, Havells, Shree Cement: Citi Picks 10 Stocks With Attractive Risk-Reward",
+      "compound": 0.4404
+     },
+     {
+      "title": "NBFC loans against shares, bonds surge 47% to Rs 39,136 crore in FY26",
+      "compound": 0.296
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:17Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Bajaj Finance"
+  },
+  {
+   "symbol": "LT.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:17Z",
+   "asof": "2026-11-30",
+   "close": 4154.2002,
+   "ret_1d": 0.0111,
+   "move_vs_vol": 0.93,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     3980.1001
+    ],
+    [
+     "2026-09-02",
+     3981.0
+    ],
+    [
+     "2026-09-03",
+     3975.0
+    ],
+    [
+     "2026-09-04",
+     3964.1001
+    ],
+    [
+     "2026-09-07",
+     3999.0
+    ],
+    [
+     "2026-09-08",
+     3946.1001
+    ],
+    [
+     "2026-09-09",
+     3922.6001
+    ],
+    [
+     "2026-09-10",
+     3955.0
+    ],
+    [
+     "2026-09-11",
+     3930.7
+    ],
+    [
+     "2026-09-15",
+     3850.7
+    ],
+    [
+     "2026-09-16",
+     3807.7
+    ],
+    [
+     "2026-09-17",
+     3836.2
+    ],
+    [
+     "2026-09-18",
+     3885.0
+    ],
+    [
+     "2026-09-21",
+     3904.8
+    ],
+    [
+     "2026-09-22",
+     3866.3999
+    ],
+    [
+     "2026-09-23",
+     3929.8999
+    ],
+    [
+     "2026-09-24",
+     3858.3999
+    ],
+    [
+     "2026-09-25",
+     3876.2
+    ],
+    [
+     "2026-09-28",
+     3766.3999
+    ],
+    [
+     "2026-09-29",
+     3749.1001
+    ],
+    [
+     "2026-09-30",
+     3760.0
+    ],
+    [
+     "2026-10-01",
+     3693.3999
+    ],
+    [
+     "2026-10-05",
+     3750.0
+    ],
+    [
+     "2026-10-06",
+     3770.0
+    ],
+    [
+     "2026-10-07",
+     3701.5
+    ],
+    [
+     "2026-10-08",
+     3625.1001
+    ],
+    [
+     "2026-10-09",
+     3703.3
+    ],
+    [
+     "2026-10-12",
+     3627.5
+    ],
+    [
+     "2026-10-13",
+     3675.0
+    ],
+    [
+     "2026-10-14",
+     3642.0
+    ],
+    [
+     "2026-10-15",
+     3632.0
+    ],
+    [
+     "2026-10-16",
+     3627.1001
+    ],
+    [
+     "2026-10-19",
+     3661.8999
+    ],
+    [
+     "2026-10-21",
+     3636.0
+    ],
+    [
+     "2026-10-22",
+     3638.3
+    ],
+    [
+     "2026-10-23",
+     3647.0
+    ],
+    [
+     "2026-10-26",
+     3680.0
+    ],
+    [
+     "2026-10-27",
+     3665.1001
+    ],
+    [
+     "2026-10-28",
+     3801.3
+    ],
+    [
+     "2026-10-29",
+     3837.1001
+    ],
+    [
+     "2026-10-30",
+     3871.7
+    ],
+    [
+     "2026-11-02",
+     3939.8999
+    ],
+    [
+     "2026-11-03",
+     3948.2
+    ],
+    [
+     "2026-11-04",
+     3944.3999
+    ],
+    [
+     "2026-11-05",
+     4050.0
+    ],
+    [
+     "2026-11-06",
+     4117.7002
+    ],
+    [
+     "2026-11-09",
+     4185.0
+    ],
+    [
+     "2026-11-11",
+     4212.0
+    ],
+    [
+     "2026-11-12",
+     4159.2002
+    ],
+    [
+     "2026-11-13",
+     4143.7998
+    ],
+    [
+     "2026-11-16",
+     4140.0
+    ],
+    [
+     "2026-11-17",
+     4155.5
+    ],
+    [
+     "2026-11-18",
+     4159.0
+    ],
+    [
+     "2026-11-19",
+     4211.0
+    ],
+    [
+     "2026-11-20",
+     4209.1001
+    ],
+    [
+     "2026-11-23",
+     4099.8999
+    ],
+    [
+     "2026-11-25",
+     4156.0
+    ],
+    [
+     "2026-11-26",
+     4132.1001
+    ],
+    [
+     "2026-11-27",
+     4108.5
+    ],
+    [
+     "2026-11-30",
+     4154.2002
+    ]
+   ],
+   "volume_ratio_20d": 0.7,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.051,
+   "dividends": {
+    "symbol": "LT.NS",
+    "trailing_12m": 38.0,
+    "last_amount": 38.0,
+    "last_ex_date": "2026-05-22",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:18Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 5715435454464.0,
+    "pe_trailing": 31.99815,
+    "pe_forward": 23.035732,
+    "price_to_book": 5.056493,
+    "ev_to_ebitda": 17.603,
+    "profit_margin": 0.05789,
+    "operating_margin": 0.10496,
+    "roe": 0.17875,
+    "revenue_growth": 0.169,
+    "earnings_growth": 0.325,
+    "debt_to_equity": 1.05287,
+    "current_ratio": 1.235,
+    "free_cashflow": 354946973696.0,
+    "payout_ratio": 0.2927,
+    "beta_yahoo": 0.495,
+    "yahoo_sector": "Industrials",
+    "industry": "Engineering & Construction"
+   },
+   "dividend_record": {
+    "years_paid": 22,
+    "consecutive_increases": 1,
+    "cagr_5y": -0.0114,
+    "cut_in_5y": true
+   },
+   "trend": {
+    "ret_1m": 0.0928,
+    "ret_3m": 0.0288,
+    "ret_6m": 0.0264,
+    "ret_12m": 0.039,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2583,
+    "max_drawdown_1y": -0.2435,
+    "beta_1y": 1.34,
+    "rel_3m": -0.0423,
+    "rel_12m": 0.0491
+   },
+   "sector": {
+    "sector": "Construction",
+    "n_peers": 1,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100"
+   },
+   "next_earnings": "2027-01-28",
+   "news": [
+    {
+     "title": "3 \u2018Buy\u2019 stock recommendations by Motilal Oswal with 14% to 43% upside potential",
+     "source": "The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaDVZMFpqNno3bHI5NWpval9fYnZBR2h2czA5UnNSOEtWal9RYkpRNkFFWGdnZjdSR2xXM0VCWjBjc1B2Rl9GdFdZMGJXYV9Ma1JpTzJjNU1qbjgtUEJyeGVqbjdDNkpvSzNwTUt6Z0htYVdVcGFCNEdPdW85c3M0Y0pxdUUtUWVSVXFFVlBiWmM5a3l6eTVKQnNqSHZtNnJrcDhOQ2xKcEpJRExUaW5QTVV1U21OUGVuSVNZUWRhZlI3d9IByAFBVV95cUxObmxTZVI2eTlZQ1E0OGdWLUlmRjlZMEQ0cjJ1bHFIQlBreE9BUzBzekxUUFJfWG95ZVhvcTZpVjZTRTAzbWkwYTB1QlZvMXhZMXUyZmw1ZzFHOXhQREhmbXdxbXl0OE5UMmVhWU1iM19sZkYtYjJicVZiZ19hT1pHSll1clJKSk5rVVo3aGFrZmFHbVQ3SmNCYWxHTU4zTGlqak84UHo1SE81YkxVaTRNajIxcFN3QWNWazk4MnN6ZkM1VWdmdmVhbA?oc=5",
+     "published": "2026-11-30 08:20 UTC"
+    },
+    {
+     "title": "Buy Larsen and Toubro; target of Rs 4700: Motilal Oswal",
+     "source": "Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUZKd2xsS1FwOWlDWGhjU2FsaC1WUG9yX2VXLVFoOWo3R3Y1NUFaVC1tMmJCT1ZTc3ZFSldLdTZERUJ6U1JxazNQRkJVTHdkTFBKbGc3WEdjamt4V0FYbDRtYnlUTFBGU19NTXNtZVlESXVqTDFHVFJxSUViZVVIZVBIQno2WkNGZnR4d2I4eHpxRlVBWkU1WkxCSjZDd3oxWkZVZEVlQVQ5SWJrY1hMejcyNHAySnVy?oc=5",
+     "published": "2026-11-30 04:09 UTC"
+    },
+    {
+     "title": "L&T Shares In Focus: Rs 10 Lakh Crore Pipeline, Strong Order Book Keep Motilal Oswal Bullish; Check Revised Target Price",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLVJ6Zzh3U3lsZ0pSOU1LaXBMaDhZbWJKdTY1OUs5TkN4eG8zem9NRmRCWGJQUGZ3X0xucnFSVXdSV0RWd2ZWZjVsck05R2xYbnVycFI2Yl9ZV3JHdXlRR0JBbktKYkJMNjJnQU9MTS1HZmkwenQ1bDg4c3c3MEg1Q0NoMmlfelZQRDRtZTJ6VUFxd0h3UW1DMU9FT3NSX1hnZzdCX1BsRlc1VVB3YkVsS2wtaGU0OE92MTJCOGtTdk9fMFBYN3VOWEJHNnRRV2VjaTdPdEhyYnFYUU54Q2dhckxRU2ZiOF8yQVhjQ05seW9nV0RWUWJCU3RsTHhsS3FXZmc?oc=5",
+     "published": "2026-11-30 03:15 UTC"
+    },
+    {
+     "title": "Larsen & Toubro shares: Motilal Oswal stays Buy with half the year's order target already booked",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmpXUG9XbDhEOS0xdmFkZVNGdmlrRU1RdWZUd19uNS1Fb2xqZngxNVlOVHJyQnlqQldYX245NC1RNnEtNDV0Z1V5N3ZuYzV4UG05Mml2NkNQbTVJWW56eGRQcEo1djZ3dmhRRTNzVmtYdGE5cW1HVkMzbXQ2M3NoOVB5eTFScXlvZFg4X1h6a1hwOEl5SVlrajUteHBvYkpJZDhhZlNvNlpBc2RhVFExQjIzV3JlZjdDSFV3?oc=5",
+     "published": "2026-11-30 02:59 UTC"
+    },
+    {
+     "title": "BPCL shares: Citi keeps Buy after the board clears its largest ever project",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnBHTTQ0UlpXb0poZFhIU0Z3eGFqbkE2OWlmeWZyNHhZaENBLXdfSUgybUQwd1cyd3FPMXRjMTNHODdLYUEyeFd2M0JjRXhrNHpMQ3lDZU5MbTdDYnZha3BtTmJGUERlUlNNOV81RDEtZGRDTGhGSkZiU055ZkZXX3Z6RWdYSHpJMjJEVHdRWXJpTzV0Qk44SElON2ZEaERkZU1BNG5ud3RDQ2xGVk1kd1FLdllRc3hPZi1xWm1FalV5SnpTaWNlUHBn?oc=5",
+     "published": "2026-11-30 02:59 UTC"
+    },
+    {
+     "title": "Weekly Recap: NVIDIA GPU order and Khavda battery storage",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEpmSTYxQkVxd2JiZDJpa1lyMS1ZLTJnVHh5OG5jTDZfV1pUN0RmM0VrdmhocVBYbk9JSVh2ZkVicHVtLXVoMUdmRTYxMHR2aHNVWE5mXzZIVG1hR0MyRDRYLTg4LTNGZUx3Mkp0RVptU2JKbVhEVFpNanUwQlJjZHRCWmg2V1BERzNhUnFObnltejFjOGJOdGxMTFV4azQ3UnRXZXN5SjFqQXZsOFV5b2xaVzhySHRSQWc?oc=5",
+     "published": "2026-11-30 01:00 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.515,
+     "accuracy": 0.481,
+     "brier": 0.2776,
+     "brier_baseline": 0.2498,
+     "z_vs_baseline_optimistic": -1.47,
+     "strategy_mean_per_period": 0.00138,
+     "buyhold_mean_per_period": 0.00194,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.505,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.221,
+    "items": [
+     {
+      "title": "3 \u2018Buy\u2019 stock recommendations by Motilal Oswal with 14% to 43% upside potential",
+      "compound": 0.0
+     },
+     {
+      "title": "Buy Larsen and Toubro; target of Rs 4700: Motilal Oswal",
+      "compound": 0.0
+     },
+     {
+      "title": "L&T Shares In Focus: Rs 10 Lakh Crore Pipeline, Strong Order Book Keep Motilal Oswal Bullish; Check Revised Target Price",
+      "compound": 0.6705
+     },
+     {
+      "title": "Larsen & Toubro shares: Motilal Oswal stays Buy with half the year's order target already booked",
+      "compound": 0.296
+     },
+     {
+      "title": "BPCL shares: Citi keeps Buy after the board clears its largest ever project",
+      "compound": 0.3612
+     },
+     {
+      "title": "Weekly Recap: NVIDIA GPU order and Khavda battery storage",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:18Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Larsen & Toubro"
+  },
+  {
+   "symbol": "HINDUNILVR.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:18Z",
+   "asof": "2026-11-30",
+   "close": 2168.6001,
+   "ret_1d": 0.0243,
+   "move_vs_vol": 1.24,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     1976.0593
+    ],
+    [
+     "2026-09-02",
+     1956.4453
+    ],
+    [
+     "2026-09-03",
+     1943.5675
+    ],
+    [
+     "2026-09-04",
+     1954.8604
+    ],
+    [
+     "2026-09-07",
+     1941.5863
+    ],
+    [
+     "2026-09-08",
+     1961.3983
+    ],
+    [
+     "2026-09-09",
+     1926.7272
+    ],
+    [
+     "2026-09-10",
+     1924.0526
+    ],
+    [
+     "2026-09-11",
+     1908.8962
+    ],
+    [
+     "2026-09-15",
+     1919.892
+    ],
+    [
+     "2026-09-16",
+     1943.5675
+    ],
+    [
+     "2026-09-17",
+     1923.9535
+    ],
+    [
+     "2026-09-18",
+     1913.8494
+    ],
+    [
+     "2026-09-21",
+     1928.7084
+    ],
+    [
+     "2026-09-22",
+     1915.6324
+    ],
+    [
+     "2026-09-23",
+     1931.6802
+    ],
+    [
+     "2026-09-24",
+     1915.3352
+    ],
+    [
+     "2026-09-25",
+     1924.647
+    ],
+    [
+     "2026-09-28",
+     1878.1875
+    ],
+    [
+     "2026-09-29",
+     1846.29
+    ],
+    [
+     "2026-09-30",
+     1861.4463
+    ],
+    [
+     "2026-10-01",
+     1818.7512
+    ],
+    [
+     "2026-10-05",
+     1821.1287
+    ],
+    [
+     "2026-10-06",
+     1877.395
+    ],
+    [
+     "2026-10-07",
+     1847.875
+    ],
+    [
+     "2026-10-08",
+     1827.1714
+    ],
+    [
+     "2026-10-09",
+     1839.2567
+    ],
+    [
+     "2026-10-12",
+     1803.5948
+    ],
+    [
+     "2026-10-13",
+     1857.8801
+    ],
+    [
+     "2026-10-14",
+     1877.6923
+    ],
+    [
+     "2026-10-15",
+     1879.2772
+    ],
+    [
+     "2026-10-16",
+     1876.0083
+    ],
+    [
+     "2026-10-19",
+     1835.7896
+    ],
+    [
+     "2026-10-21",
+     1832.8177
+    ],
+    [
+     "2026-10-22",
+     1811.1237
+    ],
+    [
+     "2026-10-23",
+     1797.6512
+    ],
+    [
+     "2026-10-26",
+     1801.5146
+    ],
+    [
+     "2026-10-27",
+     1800.9203
+    ],
+    [
+     "2026-10-28",
+     1798.7411
+    ],
+    [
+     "2026-10-29",
+     1840.7426
+    ],
+    [
+     "2026-10-30",
+     1847.0825
+    ],
+    [
+     "2026-11-02",
+     1880.4659
+    ],
+    [
+     "2026-11-03",
+     1944.36
+    ],
+    [
+     "2026-11-04",
+     1958.5256
+    ],
+    [
+     "2026-11-05",
+     1963.3795
+    ],
+    [
+     "2026-11-06",
+     1979.6255
+    ],
+    [
+     "2026-11-09",
+     1971.6017
+    ],
+    [
+     "2026-11-11",
+     2003.4
+    ],
+    [
+     "2026-11-12",
+     1974.0
+    ],
+    [
+     "2026-11-13",
+     1992.9
+    ],
+    [
+     "2026-11-16",
+     2000.3
+    ],
+    [
+     "2026-11-17",
+     2009.9
+    ],
+    [
+     "2026-11-18",
+     1993.0
+    ],
+    [
+     "2026-11-19",
+     2074.2
+    ],
+    [
+     "2026-11-20",
+     2052.5
+    ],
+    [
+     "2026-11-23",
+     2019.1
+    ],
+    [
+     "2026-11-25",
+     2141.8
+    ],
+    [
+     "2026-11-26",
+     2130.8
+    ],
+    [
+     "2026-11-27",
+     2117.2
+    ],
+    [
+     "2026-11-30",
+     2168.6001
+    ]
+   ],
+   "volume_ratio_20d": 1.89,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.108,
+   "dividends": {
+    "symbol": "HINDUNILVR.NS",
+    "trailing_12m": 41.0,
+    "last_amount": 19.0,
+    "last_ex_date": "2026-11-12",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:19Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 5096263385088.0,
+    "pe_trailing": 48.157192,
+    "pe_forward": 40.654736,
+    "price_to_book": 10.440634,
+    "ev_to_ebitda": 32.466,
+    "profit_margin": 0.22034,
+    "operating_margin": 0.20812,
+    "roe": 0.21564,
+    "revenue_growth": 0.122,
+    "earnings_growth": 0.039,
+    "debt_to_equity": 0.03405,
+    "current_ratio": 1.147,
+    "free_cashflow": 92607496192.0,
+    "payout_ratio": 0.9103,
+    "beta_yahoo": 0.314,
+    "yahoo_sector": "Consumer Defensive",
+    "industry": "Household & Personal Products"
+   },
+   "dividend_record": {
+    "years_paid": 28,
+    "consecutive_increases": 0,
+    "cagr_5y": 0.0277,
+    "cut_in_5y": true
+   },
+   "trend": {
+    "ret_1m": 0.2056,
+    "ret_3m": 0.0832,
+    "ret_6m": 0.0059,
+    "ret_12m": -0.0893,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2384,
+    "max_drawdown_1y": -0.2602,
+    "beta_1y": 0.84,
+    "rel_3m": 0.0121,
+    "rel_12m": -0.0792
+   },
+   "sector": {
+    "sector": "Fast Moving Consumer Goods",
+    "n_peers": 7,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100",
+    "pe_trailing": {
+     "median": 47.54,
+     "pct_rank": 0.57,
+     "n": 7
+    },
+    "pe_forward": {
+     "median": 39.64,
+     "pct_rank": 0.71,
+     "n": 7
+    },
+    "price_to_book": {
+     "median": 7.45,
+     "pct_rank": 0.71,
+     "n": 7
+    }
+   },
+   "next_earnings": "2027-02-18",
+   "news": [
+    {
+     "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+     "published": "2026-11-30 06:32 UTC"
+    },
+    {
+     "title": "Sensex surges above 900 points. What's driving the market rally?",
+     "source": "India Today",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTi16OUdaYXQ3eWJUbnhGdDMzZkdOLXhHNHlRbGtFT1ZBRWtib2dGYmRLeU5JVVZjNjVGQWpLMzZySnUxV0plV3Vab2xZTDQwTmVYOUJUdUpQX3o5ckdLbXRkTTNOaW10bkVSMV9CNGtENWhmaklkNGpFcEpCVV9reFdHMUpsTVpYOFdsSzB5UUtnNWlTZi1hd1JTMnlfRDNfV3ZpaHNuOHFycGhFYkhGX3pjR0xGTjFHSFpyTFpUbkVBR1U1VjBv0gHMAUFVX3lxTE1SdjR0dmNzcjEtb2FpNjFUZTBldlNOdi1sYmhNUHJDbGdrVnk2Z09ETGxPQ1JEWThvdFVRRmZRUXMxODlzbVBTWlptS2RfdkVWWlJwLW42RktHWHJpNldEdHNhRnNKM0R1OUlmQlQ1SThOMm1MdVlYQm1iVXhPeExscUlZWHVBaUhYZTZjR2xrYlg1NXFyUnlDRDFNMVFtd0haWDhiR1NvTktBZTUtbnV6b0ZfMDlnWnUxNHVYUmVFaFd5ajEwSDlOczRiSA?oc=5",
+     "published": "2026-11-30 06:23 UTC"
+    },
+    {
+     "title": "Stock markets fall in early trade amid profit-taking, weak global trends",
+     "source": "DD News",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSXh2aTc1Y1YycTRDVTlfdWVYQXh0RDByVkI4dE90VHMxbzgwTTBsTzFhU0lTajFUUE1aeEVZdk05bnNDaXNTc0ZFTEt2OFdsdkhZWU1xN3ZuLThwY1NaMktuakVrMDlhazRORDBFMzBNWU1vN2ZESTNzMnRKNkZDaFREVEtMV3YwREN4RTZfbUI5cjNja0RFQ1gxOFhUZw?oc=5",
+     "published": "2026-11-30 02:57 UTC"
+    },
+    {
+     "title": "Stock markets climb in early trade led by foreign fund inflows, lower crude oil prices",
+     "source": "DD News",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGVSOVI4VlNMdFVobUwxNHV4alZqdU5YWFlCV3EzZHhWS1RwSEtQN2pkTnA5MndITXN5QzF1RHhyLUFEU3Q2SHBOV0h5UjlaaHlrdHJLcnpLSGc1Z1JjaGN4UE1RN0Q2MlY1Mm5jMmF5VWZBTjZ0dDV2cDVHNEQ3UWNtVWkzOG9NWnVRMkQzT2YwT3lNcnJuVHd5anZ1WEdsRURaZTFfXzI4SzRybWJCcg?oc=5",
+     "published": "2026-11-30 02:56 UTC"
+    },
+    {
+     "title": "Hindustan Unilever makes Capital Markets Day 2026 video available online",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYW1fbUVNODVnMEVUMjB5TGhORFNVbTk2RHhCd3hNdXRzYkdDNHJRUmVEelNlUGVlTWgwOHE1YzFTeFNKZFJUeVZEX0tjczRiT21rTEhJTG12d1cwR1djUlU2bDRjZG5EYXg2RFVVU2ExQnNod1JodTU4RTZISlB1ay0td1dxU3RiaXh4UDNEWDR0QThSUXNtMXZnajNLdFpZLXcyWVlGNmhtSHZZaUhJUFFyZ0UxaWtIVjY4Qjhybw?oc=5",
+     "published": "2026-11-29 13:21 UTC"
+    },
+    {
+     "title": "Smarter sourcing, cost efficiencies in focus as ITC eyes inflation before fresh price moves",
+     "source": "Daily Excelsior",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkdHNzhRQ3dlRGM0YWVPb01JU1RBUVNnUS1fMG1IQzhHaVBDclFDcTNVdm1KSk5weGF6dlJvdVZxOVNjRDlUcU5qc3NYX05PWkdCMnNZVkRLVjVhdElBcjBORjFRdnozOWxmUjl0dDFFRE1MT0doUEFFdjdRdjZ0azlBT2tsRDVRdVNRd0g3akpyOWxxdkt4TmdYSnZIdTRLXzhlelIzUXJQSW1CaVFlN3RkOWtXVWhNemR5Z2RpQdIBwwFBVV95cUxPS2pTcG9IczV0VjMtUDZKSnhiblViVEtOU25rOE4yVFMyOVpPWHlmbHdqM1JVeGlvajBldGVmSzQyX3dsU255V2V5TE4wZGdsNG9OUS1mSTZwYTYyU3lhU0NkX2VleWVwcGFHUklyRXdfZUZ6WmZvZDZRVksxQzRwN3ZaeG4ySzhnWUtvQ25zVi1TbkgzUDdDbW5yREJhRnN1ZDhDUmFaTno4N01aa0U3YWhfQ21EQ25iWDQ4ZWI3TDZiVHc?oc=5",
+     "published": "2026-11-29 09:30 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.443,
+     "accuracy": 0.511,
+     "brier": 0.2597,
+     "brier_baseline": 0.2468,
+     "z_vs_baseline_optimistic": -2.03,
+     "strategy_mean_per_period": -0.0016,
+     "buyhold_mean_per_period": -0.00011,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.194,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.006,
+    "items": [
+     {
+      "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800",
+      "compound": 0.4019
+     },
+     {
+      "title": "Sensex surges above 900 points. What's driving the market rally?",
+      "compound": 0.0
+     },
+     {
+      "title": "Stock markets fall in early trade amid profit-taking, weak global trends",
+      "compound": -0.4404
+     },
+     {
+      "title": "Stock markets climb in early trade led by foreign fund inflows, lower crude oil prices",
+      "compound": -0.7096
+     },
+     {
+      "title": "Hindustan Unilever makes Capital Markets Day 2026 video available online",
+      "compound": 0.0
+     },
+     {
+      "title": "Smarter sourcing, cost efficiencies in focus as ITC eyes inflation before fresh price moves",
+      "compound": 0.7845
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:20Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Hindustan Unilever"
+  },
+  {
+   "symbol": "TITAN.NS",
+   "flags": [
+    "intraday: day 85% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-11-30T09:02:20Z",
+   "asof": "2026-11-30",
+   "close": 4738.6001,
+   "ret_1d": 0.0135,
+   "move_vs_vol": 0.66,
+   "closes_60d": [
+    [
+     "2026-09-01",
+     5050.0
+    ],
+    [
+     "2026-09-02",
+     5074.0
+    ],
+    [
+     "2026-09-03",
+     5027.0
+    ],
+    [
+     "2026-09-04",
+     5020.0
+    ],
+    [
+     "2026-09-07",
+     4995.0
+    ],
+    [
+     "2026-09-08",
+     4987.0
+    ],
+    [
+     "2026-09-09",
+     5005.0
+    ],
+    [
+     "2026-09-10",
+     5021.0
+    ],
+    [
+     "2026-09-11",
+     5009.5
+    ],
+    [
+     "2026-09-15",
+     4856.0
+    ],
+    [
+     "2026-09-16",
+     4908.5
+    ],
+    [
+     "2026-09-17",
+     4841.0
+    ],
+    [
+     "2026-09-18",
+     4798.5
+    ],
+    [
+     "2026-09-21",
+     4875.0
+    ],
+    [
+     "2026-09-22",
+     4928.5
+    ],
+    [
+     "2026-09-23",
+     4880.0
+    ],
+    [
+     "2026-09-24",
+     4832.5
+    ],
+    [
+     "2026-09-25",
+     4884.0
+    ],
+    [
+     "2026-09-28",
+     4819.5
+    ],
+    [
+     "2026-09-29",
+     4675.0
+    ],
+    [
+     "2026-09-30",
+     4587.0
+    ],
+    [
+     "2026-10-01",
+     4515.7002
+    ],
+    [
+     "2026-10-05",
+     4580.0
+    ],
+    [
+     "2026-10-06",
+     4550.0
+    ],
+    [
+     "2026-10-07",
+     4377.0
+    ],
+    [
+     "2026-10-08",
+     4359.5
+    ],
+    [
+     "2026-10-09",
+     4410.0
+    ],
+    [
+     "2026-10-12",
+     4400.0
+    ],
+    [
+     "2026-10-13",
+     4487.0
+    ],
+    [
+     "2026-10-14",
+     4444.0
+    ],
+    [
+     "2026-10-15",
+     4455.7998
+    ],
+    [
+     "2026-10-16",
+     4444.7998
+    ],
+    [
+     "2026-10-19",
+     4424.2002
+    ],
+    [
+     "2026-10-21",
+     4380.8999
+    ],
+    [
+     "2026-10-22",
+     4350.0
+    ],
+    [
+     "2026-10-23",
+     4299.7002
+    ],
+    [
+     "2026-10-26",
+     4323.0
+    ],
+    [
+     "2026-10-27",
+     4365.8999
+    ],
+    [
+     "2026-10-28",
+     4337.8999
+    ],
+    [
+     "2026-10-29",
+     4434.0
+    ],
+    [
+     "2026-10-30",
+     4436.5
+    ],
+    [
+     "2026-11-02",
+     4476.2998
+    ],
+    [
+     "2026-11-03",
+     4562.0
+    ],
+    [
+     "2026-11-04",
+     4754.3999
+    ],
+    [
+     "2026-11-05",
+     4834.6001
+    ],
+    [
+     "2026-11-06",
+     5000.0
+    ],
+    [
+     "2026-11-09",
+     5005.0
+    ],
+    [
+     "2026-11-11",
+     4970.0
+    ],
+    [
+     "2026-11-12",
+     4921.8999
+    ],
+    [
+     "2026-11-13",
+     4844.8999
+    ],
+    [
+     "2026-11-16",
+     4910.0
+    ],
+    [
+     "2026-11-17",
+     4908.0
+    ],
+    [
+     "2026-11-18",
+     4648.1001
+    ],
+    [
+     "2026-11-19",
+     4700.0
+    ],
+    [
+     "2026-11-20",
+     4620.0
+    ],
+    [
+     "2026-11-23",
+     4680.0
+    ],
+    [
+     "2026-11-25",
+     4686.6001
+    ],
+    [
+     "2026-11-26",
+     4631.1001
+    ],
+    [
+     "2026-11-27",
+     4675.2998
+    ],
+    [
+     "2026-11-30",
+     4738.6001
+    ]
+   ],
+   "volume_ratio_20d": 0.62,
+   "bar": "partial (85% of session)",
+   "dist_52w_high": -0.083,
+   "dividends": {
+    "symbol": "TITAN.NS",
+    "trailing_12m": 15.0,
+    "last_amount": 15.0,
+    "last_ex_date": "2026-07-09",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-11-30T09:02:20Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 4204618317824.0,
+    "pe_trailing": 59.80815,
+    "pe_forward": 53.484596,
+    "price_to_book": 23.030416,
+    "ev_to_ebitda": 44.978,
+    "profit_margin": 0.07457,
+    "operating_margin": 0.1015,
+    "roe": 0.45271,
+    "revenue_growth": 0.101,
+    "earnings_growth": 1.136,
+    "debt_to_equity": 2.18562,
+    "current_ratio": 1.261,
+    "free_cashflow": -107911249920.0,
+    "payout_ratio": 0.1893,
+    "beta_yahoo": 0.238,
+    "yahoo_sector": "Consumer Cyclical",
+    "industry": "Luxury Goods"
+   },
+   "dividend_record": {
+    "years_paid": 21,
+    "consecutive_increases": 0,
+    "cagr_5y": 0.2242,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": 0.0924,
+    "ret_3m": -0.0709,
+    "ret_6m": 0.1489,
+    "ret_12m": 0.2183,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2475,
+    "max_drawdown_1y": -0.1682,
+    "beta_1y": 0.99,
+    "rel_3m": -0.142,
+    "rel_12m": 0.2284
+   },
+   "sector": {
+    "sector": "Consumer Durables",
+    "n_peers": 2,
+    "scan_date": "2026-11-27",
+    "universe": "Nifty 100"
+   },
+   "next_earnings": "2027-02-10",
+   "news": [
+    {
+     "title": "Weekly Recap: Tamil Nadu investment pact and Motilal Oswal's preferred pick",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVmh6QWd4YXRyN1hoaHAxaGZ4akxrTVpxM05abjJwdDdLZGhzOUVuRmRZRF9HTWx1NUZOd1Z0UDhvOVFJem83eElBLVNRVGE2NFhyMHdfZDNIV2lhSnU5eGR4QmdfelRPSEd1X1VtSG1pbzRrX2N4NGw3c2IzS0JxMlRFelEtTjJVRkVlWFdSLXFwWmQzNVIxVUhYMUUxVE12d2drUkRCbER5UTVqNzY4a0s5QjBTVnhyZzU0QWNFSWlROVpiMTlBdVU3N2puUzdheFE?oc=5",
+     "published": "2026-11-30 01:00 UTC"
+    },
+    {
+     "title": "Morgan Stanley Raises Titan Target to \u20b95,102 as Q4 Revenue Growth Hits 46%",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRUkzOVhGRnR0R2p4Z3VoVTQxVWE3QXE3YUo4bXVsMUdIbnRodkJTOEN5VG50MkItVllVLVFWcjRrR3ZMRHRUV210M0hXbEJpc0R4bmd1YWJOTkVreExhUXctOTBVT3p3OGNXMXVTRU1teDhuWDhnOFh2RzJNMkhJTFpMX3ZpMVM2Qi01emxiUUZmclRFOENnQzlGWW84NWxtSy1ESGtZVUdmV0pfVUhLWnhzMnBiUFlybXBKOWx3MjY2UDVkVXdBTWRWQ1Ita051NmRrLXllTThfSGYyZk1NMU5jZjluYkNGamZINFJGaDNDbTQ?oc=5",
+     "published": "2026-11-29 11:58 UTC"
+    },
+    {
+     "title": "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZTNzMHlIUDBYX0lXejhNbG5kWWNjY3JnenJCblB2a1lxdXZuV29KSFNNX3Z2X3paUlZ0Q2JkQXBzSExsNVp5TkxJdGpnT2tpRjY3UzcwdzRTR0RMbjk3Xy1BNGdKdEp0R096ckZWQ0FxRTdjNVlLalQ1czRvX1o2aEZEbnZrV0txT2NFRjlsOVJub1ZZZ3liZ3VLNkE1UGtkR3NDNW5hdmFvMkYzemxNSDBmdmRMRXJOOG1HaGNYNTRaTWZBVkVKWGNiZENqNVpSY09CSUFuZTdzaUxaZkFPZERkd05GNkJjMkJOLUctN203SEdtNFZ5MDh2WHNPMXp2aHBFU2FPNFhVNEtTZFhNWk5xQdIBmAJBVV95cUxNV2NvX0FGd0RsSW85MTdPeGVKaHZ2cENKNjliUVdMMGphdy1IM0dZLWZ2TF9VenRpU25JMjlSMnRESDRzMWU4V3BEQXM1a1c4Ml9pMlZ5ZzVuTlBjdWhjdy02UEU0d3d4SlMzUTBsQ2lBWXFSZkF3Y0t2R1ZfUTRndjFZMTRlb1kyMXl2X1A5a1pCOWwwSU1lN3NIYmRoZEhMbUM4eGpwU0FZYlBwUFhPZHUwLVhpVExWMzA5MUlVYjEwTGM3WVVIN3ZzdXEzd0MtYXNaZ25NTkZCY3daSDhuM0thMVZKekplLWUwenpHM0tMNVdTdkJLTzRXcElYMDYzNGdLMkpjYUdYRHZzSTVLOE83YXRoYUlq?oc=5",
+     "published": "2026-11-29 09:00 UTC"
+    },
+    {
+     "title": "TBZ, PC Jewellers, Kalyan, Titan: Gold price down 30% from peak but these jewellery stocks soar up to 244% in 2026 YTD",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUElMcUc2RzlEZllVQnVJTEg3Y3dPV1E1YUMyWWdpOUhUVUYzd3BoOUJqNkN0S3Ywc2tfQ1Rmd0NsSU1PWDFtRmtLWThzSmZEYTVJRUViZXVaMUhUVTFZSWNiXzRJSUZXRVVoYm0tcEk0WjJxS08wT2diRmNVM2FCQnNOWW1fVHVmMHlSWGRTSFRuVVNqN050TFYwWlEzeGpJOEVwVi1HSFV0SFVNMnZTMUJSV3U3ajNkenNkcWRWU21QMEQ2clFnTzlzX3NDMURla2xUXy1uQ1oyejlkQXZfUDdVV1BSVjNMcTlEVUtIRk0xTEUySk9VS3FuME54QjRyZDVjbmlNWUxuNkNtaTZJ0gGUAkFVX3lxTFAxQWU0M0daSzVYcHRXUWdWa3FNcDZHM1o0cE5kSjBhR1I1UU9kOGtXTjBsT1cwT1pUTEdsVUlfREIwejJkNmVYcG5OWXgzUGFoOVVBc1ptUUJ3cWUwVmR3V3FiZ0lDbTdabWpfYTFYdXFySkdMcGw2U1ZNNGhXMlY5eDZWOVAzQjlhMHFvWWFLMTdBa1NyM29JUGhfUHlLX0gzZHY3TmZhbndJYjlKUVhCeDRWSXRKLW14Y3RjUGQzMGFBd0VHM2lmVkJGTGZIREtpd1dHT19Hb0ZZR054YV9IZUhLMnd3VzhFdjY5S3kzcXpCUDN4M29CTVlicWhwM1AweUkzNDUxWFc1eF9vNXdyd2t6MA?oc=5",
+     "published": "2026-11-28 09:05 UTC"
+    },
+    {
+     "title": "Titan Company Share Price",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaEdJb1pERXM5Z3lpRHpvd0FueUNpN2V0VGsxc2p6bkhJVmpaaEFHUklFc1dOSUJiMkVBd1RkcmVXQW03aThSdktIMjgwaGtPUGRrWGJDMVN6c0tldTlSc09USm1sRjR0dFE1Ng?oc=5",
+     "published": "2026-11-28 07:05 UTC"
+    },
+    {
+     "title": "Titan to hold institutional meetings in Bengaluru on Dec 2-3",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNclVUaEYxbnVtUU13clJnVVJFNExwOW1PSWMtdGtBQ25YcVVMYVBKS0cxTXdmWTdIeE1jTFJfVl9Zdkt2ODZHR1F5YkZKcTBCSXc1YWJfOWk1b1RYUkxaWDZkLURtNFBrcVdOb3RNVWVteXlMVXdQRHdLUjBOeVVaSnpvak5zaks2SFJiMm80NGo2WWRTR3lVMks3N1NRTE56VWtEV21nNA?oc=5",
+     "published": "2026-11-28 01:07 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 476,
+     "base_rate_up": 0.534,
+     "accuracy": 0.5,
+     "brier": 0.2626,
+     "brier_baseline": 0.2489,
+     "z_vs_baseline_optimistic": -1.47,
+     "strategy_mean_per_period": 0.00039,
+     "buyhold_mean_per_period": 0.00415,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.495,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.219,
+    "items": [
+     {
+      "title": "Weekly Recap: Tamil Nadu investment pact and Motilal Oswal's preferred pick",
+      "compound": 0.0
+     },
+     {
+      "title": "Morgan Stanley Raises Titan Target to \u20b95,102 as Q4 Revenue Growth Hits 46%",
+      "compound": 0.3818
+     },
+     {
+      "title": "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
+      "compound": 0.6369
+     },
+     {
+      "title": "TBZ, PC Jewellers, Kalyan, Titan: Gold price down 30% from peak but these jewellery stocks soar up to 244% in 2026 YTD",
+      "compound": 0.0
+     },
+     {
+      "title": "Titan Company Share Price",
+      "compound": 0.296
+     },
+     {
+      "title": "Titan to hold institutional meetings in Bengaluru on Dec 2-3",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-11-30T09:02:21Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Titan Company"
+  }
+ ],
+ "unresolved": [],
+ "changes": [
+  "no earlier run today to compare"
+ ],
+ "upcoming_dividends": []
+}
