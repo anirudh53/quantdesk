@@ -1,0 +1,4220 @@
+{
+ "generated": "2026-12-03 15:16 UTC",
+ "market": "US",
+ "mode": "open",
+ "date": "2026-12-03",
+ "results": [
+  {
+   "symbol": "NVDA",
+   "flags": [
+    "intraday: day 12% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:36Z",
+   "asof": "2026-12-03",
+   "close": 148.335,
+   "ret_1d": -0.0223,
+   "move_vs_vol": -0.26,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     218.0116
+    ],
+    [
+     "2026-09-11",
+     217.9417
+    ],
+    [
+     "2026-09-14",
+     210.6234
+    ],
+    [
+     "2026-09-15",
+     211.8314
+    ],
+    [
+     "2026-09-16",
+     213.5587
+    ],
+    [
+     "2026-09-17",
+     218.99
+    ],
+    [
+     "2026-09-18",
+     221.9153
+    ],
+    [
+     "2026-09-21",
+     227.0172
+    ],
+    [
+     "2026-09-22",
+     228.5048
+    ],
+    [
+     "2026-09-23",
+     225.1501
+    ],
+    [
+     "2026-09-24",
+     224.2216
+    ],
+    [
+     "2026-09-25",
+     224.7109
+    ],
+    [
+     "2026-09-28",
+     228.4948
+    ],
+    [
+     "2026-09-29",
+     226.8474
+    ],
+    [
+     "2026-09-30",
+     228.0156
+    ],
+    [
+     "2026-10-01",
+     230.4916
+    ],
+    [
+     "2026-10-02",
+     233.5767
+    ],
+    [
+     "2026-10-05",
+     238.5188
+    ],
+    [
+     "2026-10-06",
+     238.8582
+    ],
+    [
+     "2026-10-07",
+     237.0911
+    ],
+    [
+     "2026-10-08",
+     230.1122
+    ],
+    [
+     "2026-10-09",
+     228.9141
+    ],
+    [
+     "2026-10-12",
+     225.9589
+    ],
+    [
+     "2026-10-13",
+     228.1553
+    ],
+    [
+     "2026-10-14",
+     220.9469
+    ],
+    [
+     "2026-10-15",
+     216.8833
+    ],
+    [
+     "2026-10-16",
+     213.7883
+    ],
+    [
+     "2026-10-19",
+     216.7436
+    ],
+    [
+     "2026-10-20",
+     216.1246
+    ],
+    [
+     "2026-10-21",
+     221.6158
+    ],
+    [
+     "2026-10-22",
+     211.8714
+    ],
+    [
+     "2026-10-23",
+     210.6234
+    ],
+    [
+     "2026-10-26",
+     215.6553
+    ],
+    [
+     "2026-10-27",
+     217.5922
+    ],
+    [
+     "2026-10-28",
+     215.0363
+    ],
+    [
+     "2026-10-29",
+     213.3191
+    ],
+    [
+     "2026-10-30",
+     204.3134
+    ],
+    [
+     "2026-11-02",
+     201.7376
+    ],
+    [
+     "2026-11-03",
+     206.3602
+    ],
+    [
+     "2026-11-04",
+     199.8107
+    ],
+    [
+     "2026-11-05",
+     181.3102
+    ],
+    [
+     "2026-11-06",
+     186.3422
+    ],
+    [
+     "2026-11-09",
+     178.3849
+    ],
+    [
+     "2026-11-10",
+     168.6205
+    ],
+    [
+     "2026-11-11",
+     173.4528
+    ],
+    [
+     "2026-11-12",
+     165.9248
+    ],
+    [
+     "2026-11-13",
+     162.5901
+    ],
+    [
+     "2026-11-16",
+     155.8908
+    ],
+    [
+     "2026-11-17",
+     155.2119
+    ],
+    [
+     "2026-11-18",
+     150.7191
+    ],
+    [
+     "2026-11-19",
+     145.7471
+    ],
+    [
+     "2026-11-20",
+     125.3297
+    ],
+    [
+     "2026-11-23",
+     164.7866
+    ],
+    [
+     "2026-11-24",
+     155.1321
+    ],
+    [
+     "2026-11-25",
+     149.0618
+    ],
+    [
+     "2026-11-27",
+     150.2499
+    ],
+    [
+     "2026-11-30",
+     152.3066
+    ],
+    [
+     "2026-12-01",
+     156.42
+    ],
+    [
+     "2026-12-02",
+     151.72
+    ],
+    [
+     "2026-12-03",
+     148.335
+    ]
+   ],
+   "volume_ratio_20d": 1.45,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.379,
+   "dividends": {
+    "symbol": "NVDA",
+    "trailing_12m": 0.77,
+    "last_amount": 0.25,
+    "last_ex_date": "2026-12-02",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:36Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 3581845176320.0,
+    "pe_trailing": 15.932868,
+    "pe_forward": 8.933002,
+    "price_to_book": 13.40942,
+    "ev_to_ebitda": 14.789,
+    "profit_margin": 0.62535,
+    "operating_margin": 0.66082,
+    "roe": 1.17364,
+    "revenue_growth": 1.032,
+    "earnings_growth": 1.077,
+    "debt_to_equity": 0.14306,
+    "current_ratio": 4.084,
+    "free_cashflow": 99241377792.0,
+    "payout_ratio": 0.0354,
+    "beta_yahoo": 2.247,
+    "yahoo_sector": "Technology",
+    "industry": "Semiconductors"
+   },
+   "dividend_record": {
+    "years_paid": 14,
+    "consecutive_increases": 2,
+    "cagr_5y": 0.2011,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": -0.2812,
+    "ret_3m": -0.3489,
+    "ret_6m": -0.3198,
+    "ret_12m": -0.1793,
+    "above_50d": false,
+    "above_200d": false,
+    "vol_annual": 0.5233,
+    "max_drawdown_1y": -0.4753,
+    "beta_1y": 2.44,
+    "rel_3m": -0.3001,
+    "rel_12m": -0.2584
+   },
+   "sector": {
+    "sector": "Information Technology",
+    "n_peers": 76,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 29.1,
+     "pct_rank": 0.18,
+     "n": 73
+    },
+    "pe_forward": {
+     "median": 16.84,
+     "pct_rank": 0.09,
+     "n": 76
+    },
+    "price_to_book": {
+     "median": 6.88,
+     "pct_rank": 0.71,
+     "n": 70
+    }
+   },
+   "next_earnings": "2027-02-24",
+   "news": [
+    {
+     "title": "Wedbush Has a Bullish Message for Nvidia Stock Fans",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONUpYUFFuUlQzVlg2YlFTem1EbnpMcVRjUno1ZG5pX010amUzd0tTZk5FWWhIeEo0QUFZOEZlSXlybUR5eUtBUzFYLWFWWG5ENFNHSWNITm5wMHJkNzZGSTF5YWVMb3hZT1FpekJEakhWYUdFS1pwZFFHX1JCcVJWTE5lWUFLNE03SE0xbU1wZmVDSW82WHdEV2lUSGFOVW90WVN0VzdwR2dLdlNkaEF5cg?oc=5",
+     "published": "2026-12-03 14:25 UTC"
+    },
+    {
+     "title": "Nvidia stock slide, Fed rate decisions analyzed by market expert",
+     "source": "Fox Business",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hRWxJVFhFbjYwaHU5aC01YVJZaWwtQzB5MUlucEp0aloycWUxM3I4SVZqRjZueWN2cFlndEUtRVJUeU1rVnpSVFZPZ0dxNnZTUEVqUTcwQVp3UDA?oc=5",
+     "published": "2026-12-03 14:20 UTC"
+    },
+    {
+     "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVmdHV2FGQ0M4SmRnaFo1b2p4NTlVdzE5Ym9pY0hGRU5oSzBIN2I3RXczWFNlb2tiYWVRZ3NvSi1QdS12aHlEa3h4Y1gwVm4xUnBmSWROWTlvWC03YWxYcmhRWVZ1b2ZsU3BTdlhKU2Z4Nkk3YTUzZWdMUnFKS3YtclZIWGpaOUxrYkZPVkM2U3ZFSG1WQXVmeGhUQVFkU0EzV29XeElPdFJWUzViSU9BVWlCSDRIMkprcUxESWhCRzJPTGFSS01TWFoyVXZrekMyLWtZYVZ0eVZQQUFWYU1R?oc=5",
+     "published": "2026-12-03 13:00 UTC"
+    },
+    {
+     "title": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock",
+     "source": "Fox Business",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNC1yb2tZTDRmWHdhdHoyLWpaTU5QdGs3RldHaENwYklRSnVMYkFmSFNBZk45aGNDR1hMNXFFbjQ1d2VsanMxMFJwMGd3NC00RnNXT2dqVDQycTA?oc=5",
+     "published": "2026-12-03 12:27 UTC"
+    },
+    {
+     "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHpwOWpjb0ZSRXlKUFA2cXhNSGxlRVBpdldvVjgzanRVM3lPOU1UblNFOVdWNHNOd1RaaklWQUhWYUNsSVdadzZWZ0FfZDdLQWViWkg2WkhRS1ZqQjVFQ2hWU0tXV1F2VThuaGJUX202NXFIeVdhaUttZFUybjhjcmlOTmRnckZwMVhDajdXS1YyeWZHRUNqdmFSOGo1ekxWX0pDUklyYUhuSWZVY29mM1g4TU84LWZOWUVNVWtEdDExRjZGeGxNU3hseXZBRlk?oc=5",
+     "published": "2026-12-03 11:55 UTC"
+    },
+    {
+     "title": "Buy, Sell Or Hold Nvidia Stock At $152?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSE8zZlV6TDNFX2NDbXpMR0JhMVVpUGQ0UWVuSkN5d0lqVHhyWG9NUF82cEpKcVJtenJZY1E4ekxBcVFwb0laSFFjbHNSeVpaSXRLSzFOaDZ4S2xVNThadHdJd2liZGpXVTVKeDdwSzRpS0xWM3J0QUhaN20xUExLYkNtUnlPR1drdlNYMlFMdzd1Sk9oZHZpWEk2bjFldw?oc=5",
+     "published": "2026-12-03 10:07 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.547,
+     "accuracy": 0.543,
+     "brier": 0.2555,
+     "brier_baseline": 0.2477,
+     "z_vs_baseline_optimistic": -0.18,
+     "strategy_mean_per_period": 0.00192,
+     "buyhold_mean_per_period": 0.00226,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.544,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": -0.072,
+    "items": [
+     {
+      "title": "Wedbush Has a Bullish Message for Nvidia Stock Fans",
+      "compound": 0.0
+     },
+     {
+      "title": "Nvidia stock slide, Fed rate decisions analyzed by market expert",
+      "compound": 0.0
+     },
+     {
+      "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+      "compound": -0.296
+     },
+     {
+      "title": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock",
+      "compound": -0.3612
+     },
+     {
+      "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029",
+      "compound": 0.2263
+     },
+     {
+      "title": "Buy, Sell Or Hold Nvidia Stock At $152?",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:37Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Nvidia"
+  },
+  {
+   "symbol": "AAPL",
+   "flags": [
+    "intraday: day 12% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:37Z",
+   "asof": "2026-12-03",
+   "close": 346.63,
+   "ret_1d": -0.0123,
+   "move_vs_vol": -0.73,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     326.3221
+    ],
+    [
+     "2026-09-11",
+     332.0177
+    ],
+    [
+     "2026-09-14",
+     332.8271
+    ],
+    [
+     "2026-09-15",
+     331.0884
+    ],
+    [
+     "2026-09-16",
+     332.1576
+    ],
+    [
+     "2026-09-17",
+     336.7441
+    ],
+    [
+     "2026-09-18",
+     335.8748
+    ],
+    [
+     "2026-09-21",
+     338.7227
+    ],
+    [
+     "2026-09-22",
+     339.492
+    ],
+    [
+     "2026-09-23",
+     336.7641
+    ],
+    [
+     "2026-09-24",
+     335.665
+    ],
+    [
+     "2026-09-25",
+     340.8111
+    ],
+    [
+     "2026-09-28",
+     338.1431
+    ],
+    [
+     "2026-09-29",
+     329.1499
+    ],
+    [
+     "2026-09-30",
+     332.7672
+    ],
+    [
+     "2026-10-01",
+     330.0692
+    ],
+    [
+     "2026-10-02",
+     333.4366
+    ],
+    [
+     "2026-10-05",
+     332.6373
+    ],
+    [
+     "2026-10-06",
+     333.3767
+    ],
+    [
+     "2026-10-07",
+     336.4144
+    ],
+    [
+     "2026-10-08",
+     340.1616
+    ],
+    [
+     "2026-10-09",
+     336.3844
+    ],
+    [
+     "2026-10-12",
+     340.7111
+    ],
+    [
+     "2026-10-13",
+     341.0109
+    ],
+    [
+     "2026-10-14",
+     342.6996
+    ],
+    [
+     "2026-10-15",
+     341.7403
+    ],
+    [
+     "2026-10-16",
+     343.1992
+    ],
+    [
+     "2026-10-19",
+     342.6796
+    ],
+    [
+     "2026-10-20",
+     339.2422
+    ],
+    [
+     "2026-10-21",
+     343.7288
+    ],
+    [
+     "2026-10-22",
+     347.9556
+    ],
+    [
+     "2026-10-23",
+     347.466
+    ],
+    [
+     "2026-10-26",
+     343.6489
+    ],
+    [
+     "2026-10-27",
+     346.8365
+    ],
+    [
+     "2026-10-28",
+     343.5689
+    ],
+    [
+     "2026-10-29",
+     348.6451
+    ],
+    [
+     "2026-10-30",
+     344.3683
+    ],
+    [
+     "2026-11-02",
+     338.0631
+    ],
+    [
+     "2026-11-03",
+     331.648
+    ],
+    [
+     "2026-11-04",
+     349.2447
+    ],
+    [
+     "2026-11-05",
+     343.9087
+    ],
+    [
+     "2026-11-06",
+     342.11
+    ],
+    [
+     "2026-11-09",
+     350.4237
+    ],
+    [
+     "2026-11-10",
+     348.2454
+    ],
+    [
+     "2026-11-11",
+     355.36
+    ],
+    [
+     "2026-11-12",
+     354.88
+    ],
+    [
+     "2026-11-13",
+     356.27
+    ],
+    [
+     "2026-11-16",
+     352.78
+    ],
+    [
+     "2026-11-17",
+     351.91
+    ],
+    [
+     "2026-11-18",
+     352.45
+    ],
+    [
+     "2026-11-19",
+     349.21
+    ],
+    [
+     "2026-11-20",
+     342.56
+    ],
+    [
+     "2026-11-23",
+     349.08
+    ],
+    [
+     "2026-11-24",
+     354.07
+    ],
+    [
+     "2026-11-25",
+     355.58
+    ],
+    [
+     "2026-11-27",
+     358.54
+    ],
+    [
+     "2026-11-30",
+     354.0
+    ],
+    [
+     "2026-12-01",
+     351.19
+    ],
+    [
+     "2026-12-02",
+     350.95
+    ],
+    [
+     "2026-12-03",
+     346.63
+    ]
+   ],
+   "volume_ratio_20d": 1.33,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.033,
+   "dividends": {
+    "symbol": "AAPL",
+    "trailing_12m": 1.07,
+    "last_amount": 0.27,
+    "last_ex_date": "2026-11-12",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:38Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 5037217546240.0,
+    "pe_trailing": 38.599667,
+    "pe_forward": 32.784817,
+    "price_to_book": 44.94036,
+    "ev_to_ebitda": 29.961,
+    "profit_margin": 0.27604,
+    "operating_margin": 0.33009997,
+    "roe": 1.42257,
+    "revenue_growth": 0.117,
+    "earnings_growth": 0.141,
+    "debt_to_equity": 0.84286,
+    "current_ratio": 1.023,
+    "free_cashflow": 105658376192.0,
+    "payout_ratio": 0.118,
+    "beta_yahoo": 1.089,
+    "yahoo_sector": "Technology",
+    "industry": "Consumer Electronics"
+   },
+   "dividend_record": {
+    "years_paid": 23,
+    "consecutive_increases": 14,
+    "cagr_5y": 0.0499,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": 0.0452,
+    "ret_3m": 0.0569,
+    "ret_6m": 0.1155,
+    "ret_12m": 0.2154,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.2494,
+    "max_drawdown_1y": -0.1318,
+    "beta_1y": 0.58,
+    "rel_3m": 0.1057,
+    "rel_12m": 0.1363
+   },
+   "sector": {
+    "sector": "Information Technology",
+    "n_peers": 76,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 29.1,
+     "pct_rank": 0.66,
+     "n": 73
+    },
+    "pe_forward": {
+     "median": 16.84,
+     "pct_rank": 0.89,
+     "n": 76
+    },
+    "price_to_book": {
+     "median": 6.88,
+     "pct_rank": 0.97,
+     "n": 70
+    }
+   },
+   "next_earnings": "2027-01-28",
+   "news": [
+    {
+     "title": "Apple stock price prediction: Mixed signals indicate limited volatility near resistance",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXAtMHlGM2ZzQjF0c3ZCSDJBR3A4ajFCdmhDSHhHNUFyRnBoVGswb1J6VDBOZWNwYS1GbjV1elQ4OUdycmI5UldmUjAyTGJPZlhjYTVlaXBJX2ZkLTBMcFVsSi1BeF9PQzhUdVVPZUxYVmxvazZQam1QTXcxMEVRM01QQ0N6YkNPWEE?oc=5",
+     "published": "2026-12-03 14:36 UTC"
+    },
+    {
+     "title": "Apple's six cultural impact winners include a story on dementia and caregiving",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3QyengwUVZleDJ3NHF4YS1XRUtNMWZGLVFWc0Y1dVctYzMyd09YbUh3Z2VjY1pfc25QOXozMm9kV0xIMWx2Wmw5S1RsSDE0Y3FqNXBUd2FGOHhIYlN2VjZtMkQzVC0tSGRvSGU2TVl4TS1zVmU5aXdtbGhpbWlSQXNscGc5Q3lWUEwtWkJ3QTQ0UEJxaDVDNlAzcFpDR2lGakRpMA?oc=5",
+     "published": "2026-12-03 14:00 UTC"
+    },
+    {
+     "title": "Podcasts battle it out for top spots of 2026 \u2014 with surprising results",
+     "source": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZklCVVkzRGNMUHVjRUlnbzNjTE1oaTAweDRHWUMwUElONnRmam5HQmtIU1YwbVNkYlFIYTZCalpBTXZiRTBfQmxOZlFOU0d4MUd1VTNCX0gwRWNwWTduSE5rQjJ6dGZVeUlzMXhqM3FqUzVMVGszT0VNS3NpX1VEaDVkUUIydnJ1OGNOTVhFYzBnWFV6Y0ljYzZLWFpKWThSWnA5emhrYVhQRUhZYXZTMUEzellvdnRrRHB4aUc0RG85U2Nq?oc=5",
+     "published": "2026-12-03 13:39 UTC"
+    },
+    {
+     "title": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2h5a18zYXNrZ2NhWVJmWUxoVW0zYWtCcmpueGxKVVdyNVhKWlg4SER1LXp1N2lXcnBLc2x4RkVqVkY1bzlUY0dXeVFfMmxfLTNhUmNpWUpnYnJZYk9WZ0REMzFPUUlnb0tneG1aZ0RjQVF2NHg0dFFscEg3SDVFZjJBR2U2U2lqcFE?oc=5",
+     "published": "2026-12-03 13:23 UTC"
+    },
+    {
+     "title": "What Is Apple No Longer Telling You?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDJqUzEtYUxNQU5IN3o1ejc3eldLcVY2aTU0MkVQcXg0WFV1eWQ0TEU2QmRkQmEwczRrVTBjMW83d0VsVE12azlWcnVRLS1MRVA1OExlZU16OXdaZllSMFotT25YcnRIcko3UzlwS2hJYWlsUFgzYlFtTFZaMzFlNEpuS3BwTFNyMHE1TVlIUWhUQlRmQ0VVd1VmVjI?oc=5",
+     "published": "2026-12-03 12:08 UTC"
+    },
+    {
+     "title": "How the UK Supreme Court's Optis Ruling Handed Apple (NASDAQ:AAPL) a Reprieve",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUxlR0E0LWpRQ2ZweEdISDM0V0xDVGFjRXB2NjVUcm1La3dfQmp2ZHhoMEZJcExaVnZvUllQaXo4MHhGcWduRVo2YVprS0dydFEwLXkzWnlUNnpqcnp3eEdWOWFBV0pvZ3BlZzBKMXF6NzZRRFloOVk1SkxmWnVxcFptVjlCb3BvdE1QVWM5akRyVXNTOC1palAzT0UwYllPYjlYckF6Mmk2NTVQaWc?oc=5",
+     "published": "2026-12-03 11:57 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.556,
+     "accuracy": 0.537,
+     "brier": 0.2568,
+     "brier_baseline": 0.2469,
+     "z_vs_baseline_optimistic": -0.81,
+     "strategy_mean_per_period": 0.00437,
+     "buyhold_mean_per_period": 0.00475,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.561,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.098,
+    "items": [
+     {
+      "title": "Apple stock price prediction: Mixed signals indicate limited volatility near resistance",
+      "compound": -0.2263
+     },
+     {
+      "title": "Apple's six cultural impact winners include a story on dementia and caregiving",
+      "compound": 0.4767
+     },
+     {
+      "title": "Podcasts battle it out for top spots of 2026 \u2014 with surprising results",
+      "compound": 0.0772
+     },
+     {
+      "title": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
+      "compound": 0.0
+     },
+     {
+      "title": "What Is Apple No Longer Telling You?",
+      "compound": -0.296
+     },
+     {
+      "title": "How the UK Supreme Court's Optis Ruling Handed Apple (NASDAQ:AAPL) a Reprieve",
+      "compound": 0.5574
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:38Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Apple"
+  },
+  {
+   "symbol": "GOOGL",
+   "flags": [
+    "intraday: day 12% done, move and volume so far",
+    "ex-dividend date 2026-12-07"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:38Z",
+   "asof": "2026-12-03",
+   "close": 290.49,
+   "ret_1d": -0.0039,
+   "move_vs_vol": -0.13,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     332.6
+    ],
+    [
+     "2026-09-11",
+     338.5
+    ],
+    [
+     "2026-09-14",
+     349.39
+    ],
+    [
+     "2026-09-15",
+     344.98
+    ],
+    [
+     "2026-09-16",
+     342.87
+    ],
+    [
+     "2026-09-17",
+     347.33
+    ],
+    [
+     "2026-09-18",
+     349.54
+    ],
+    [
+     "2026-09-21",
+     354.97
+    ],
+    [
+     "2026-09-22",
+     351.16
+    ],
+    [
+     "2026-09-23",
+     337.83
+    ],
+    [
+     "2026-09-24",
+     342.36
+    ],
+    [
+     "2026-09-25",
+     343.92
+    ],
+    [
+     "2026-09-28",
+     342.75
+    ],
+    [
+     "2026-09-29",
+     340.92
+    ],
+    [
+     "2026-09-30",
+     344.08
+    ],
+    [
+     "2026-10-01",
+     338.24
+    ],
+    [
+     "2026-10-02",
+     343.5
+    ],
+    [
+     "2026-10-05",
+     346.47
+    ],
+    [
+     "2026-10-06",
+     347.68
+    ],
+    [
+     "2026-10-07",
+     350.5
+    ],
+    [
+     "2026-10-08",
+     348.29
+    ],
+    [
+     "2026-10-09",
+     351.66
+    ],
+    [
+     "2026-10-12",
+     352.72
+    ],
+    [
+     "2026-10-13",
+     353.78
+    ],
+    [
+     "2026-10-14",
+     347.64
+    ],
+    [
+     "2026-10-15",
+     349.22
+    ],
+    [
+     "2026-10-16",
+     340.59
+    ],
+    [
+     "2026-10-19",
+     344.18
+    ],
+    [
+     "2026-10-20",
+     340.28
+    ],
+    [
+     "2026-10-21",
+     334.76
+    ],
+    [
+     "2026-10-22",
+     324.22
+    ],
+    [
+     "2026-10-23",
+     320.21
+    ],
+    [
+     "2026-10-26",
+     316.8
+    ],
+    [
+     "2026-10-27",
+     320.58
+    ],
+    [
+     "2026-10-28",
+     324.89
+    ],
+    [
+     "2026-10-29",
+     283.82
+    ],
+    [
+     "2026-10-30",
+     279.84
+    ],
+    [
+     "2026-11-02",
+     278.99
+    ],
+    [
+     "2026-11-03",
+     280.03
+    ],
+    [
+     "2026-11-04",
+     288.93
+    ],
+    [
+     "2026-11-05",
+     282.57
+    ],
+    [
+     "2026-11-06",
+     284.78
+    ],
+    [
+     "2026-11-09",
+     288.15
+    ],
+    [
+     "2026-11-10",
+     287.38
+    ],
+    [
+     "2026-11-11",
+     293.45
+    ],
+    [
+     "2026-11-12",
+     298.7
+    ],
+    [
+     "2026-11-13",
+     295.77
+    ],
+    [
+     "2026-11-16",
+     283.72
+    ],
+    [
+     "2026-11-17",
+     280.2
+    ],
+    [
+     "2026-11-18",
+     282.44
+    ],
+    [
+     "2026-11-19",
+     272.66
+    ],
+    [
+     "2026-11-20",
+     265.29
+    ],
+    [
+     "2026-11-23",
+     282.1
+    ],
+    [
+     "2026-11-24",
+     279.05
+    ],
+    [
+     "2026-11-25",
+     273.1
+    ],
+    [
+     "2026-11-27",
+     274.96
+    ],
+    [
+     "2026-11-30",
+     295.16
+    ],
+    [
+     "2026-12-01",
+     299.98
+    ],
+    [
+     "2026-12-02",
+     291.63
+    ],
+    [
+     "2026-12-03",
+     290.49
+    ]
+   ],
+   "volume_ratio_20d": 0.99,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.278,
+   "dividends": {
+    "symbol": "GOOGL",
+    "trailing_12m": 0.86,
+    "last_amount": 0.22,
+    "last_ex_date": "2026-09-04",
+    "next_ex_date": "2026-12-07",
+    "pay_date": "2026-12-14",
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:39Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 3571283918848.0,
+    "pe_trailing": 15.066908,
+    "pe_forward": 18.854183,
+    "price_to_book": 5.4149423,
+    "ev_to_ebitda": 18.805,
+    "profit_margin": 0.50031,
+    "operating_margin": 0.33321,
+    "roe": 0.44286,
+    "revenue_growth": 0.247,
+    "earnings_growth": -0.253,
+    "debt_to_equity": 0.22187,
+    "current_ratio": 2.786,
+    "free_cashflow": -1162499968.0,
+    "payout_ratio": 0.044899996,
+    "beta_yahoo": 1.226,
+    "yahoo_sector": "Communication Services",
+    "industry": "Internet Content & Information"
+   },
+   "dividend_record": {
+    "years_paid": 2,
+    "consecutive_increases": 1,
+    "cagr_5y": null,
+    "cut_in_5y": null
+   },
+   "trend": {
+    "ret_1m": 0.0374,
+    "ret_3m": -0.1513,
+    "ret_6m": -0.2185,
+    "ret_12m": -0.0778,
+    "above_50d": false,
+    "above_200d": false,
+    "vol_annual": 0.3447,
+    "max_drawdown_1y": -0.3403,
+    "beta_1y": 1.26,
+    "rel_3m": -0.1025,
+    "rel_12m": -0.1569
+   },
+   "sector": {
+    "sector": "Communication Services",
+    "n_peers": 22,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 16.42,
+     "pct_rank": 0.37,
+     "n": 19
+    },
+    "pe_forward": {
+     "median": 15.75,
+     "pct_rank": 0.68,
+     "n": 22
+    },
+    "price_to_book": {
+     "median": 2.4,
+     "pct_rank": 0.68,
+     "n": 22
+    }
+   },
+   "next_earnings": "2027-02-03",
+   "news": [
+    {
+     "title": "Duquesne sold its Alphabet shares, increased Am...",
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDUwWnVkRUE3V0hvZGJHMzhZU1NZSVI0NTBYMWcxWktuWXNEOEF2TVBBVENHUjVBRVFUUUUwZVo1bERYQUl5MGZTRjZLS1ozcDRnQ3J2SllUallBNm1uQjFnLUo4aWJiTlMtMnY2WTJVRmNhZVROaXpsNnBwVHNtbm5KM3lGdHBXUGRuRlRKN2NPWkJ5?oc=5",
+     "published": "2026-12-03 14:36 UTC"
+    },
+    {
+     "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share, Added 43% More Amazon, and Bought Another Trillion-Dollar AI Giant",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZlRMSnpkTDd5TlVsaHFxeVZiNWptaVluQmpmSTkyMEkzRHJFczZPa1psbUZadkFuMDZSU29qTFVVLURNTTVHbmo5LV9PU2ZEYmhoNU5xNF81dUhVYUZJWWdrOEtRS1BfdFcweVVzUjgxYTNDRG41TzV3QWE5MzZ2dXVZUEdLNFUtbmtaMVphOUFZM3RkSFFJTWF4Vy1namR1eEFwVW1WaHJlN2huVHA3VW5VM0lnNkE?oc=5",
+     "published": "2026-12-03 14:35 UTC"
+    },
+    {
+     "title": "If I Could Only Buy 1 Quantum Computing Stock for 2027, This Would be It (Hint: It's Not IonQ)",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU3l4U1FYZDd3a3g5aTZWR0ZLMGQwMWp0WjRtSGRBNGgtOXQ0TWpUNEdCem9XZlF5dDhib1h3cnFMWW1QRmk3UE9Ja3YyVWxGN2FDWGdsWEh0cWxBYjZ6WUtWZl96VXBuUU9qdlp3SC1pMEI4aGgwN1dNbHRjSjZ2aGViZ1N2RFlSMlRhb0ZxQ0Z0NHlCX3J4Z1UzT0JNc2cyUG10cXlueEZGU2FaV1BrVy1VRVJlZG03T1V4Q2JPVVo5S1ZyZlVBdWVxUGtqNk1UMF9weVg4LWxoS05xUmF0VTlFczZ5U3htaTZ3dGpiYk9WRjc0bHJheFo4N2dXTGJCaktSdg?oc=5",
+     "published": "2026-12-03 13:20 UTC"
+    },
+    {
+     "title": "Zacks Investment Ideas feature highlights: Anthropic, Alphabet and CoreWeave",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcldzeC1jMjVjOXBpSFNTSXZDcFo1cEFSM0FtcUNvcDJhMmRiTEx2VzJ6dHNFdjFWWW9fMTJmUzc3TUZDTUdUTnVBRERZVDJySk1NUHB6cW5hMXhFUXlYajR3Zm9jbWZTU09CM19lREdLQWFVMmxmeVFMU0FvQmhXalA0N2Z5VFNtZlRaMHF1a1dyR3c5NTJDV1k1TVRlUDNOU0FocHJYXzQ?oc=5",
+     "published": "2026-12-03 12:55 UTC"
+    },
+    {
+     "title": "Alphabet Stock Holds Key Support as Bulls Confront Short-Term Selling",
+     "source": "TradingPedia",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbS02c3Npc1FrUENYbkVaa1JiTVpPbXdyemsxTndqMDVzMnJ1cWMzcTY1X0Y2X3h1LUNKMS16aU5qRWRiUlpkb2ZYbnNrMzRxSFpsYTcwUzMteGlVa3NxbUNjZDJiblJ0WU5WMlNyVElKNVFPa1lka2xDcGtpRGc2d05jc01DUXpyRmRQU0NLYmgyUk1jWjJnUzdVRnBxNzg5ci1wSHRTYXhkeE0xZzlN?oc=5",
+     "published": "2026-12-03 10:16 UTC"
+    },
+    {
+     "title": "Google Just Said It Expects More Partners to Sell Its AI Chips. Here's What I Think of Alphabet Stock Now.",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjR4NWpjY1Z4NVhLUzJuQm4tWmU1QjAzWkV5M0QwaVUzaDExZm5rOU5KZC1DaEF3aGt6ZGNBaGI0N0lMVUhVWUFLWFV6TmlhU2xoRXRxeGdWY2FWbVhzbUc0TlVNZHU3NC1rQjY2RFZxUW02WExGMHZnR3g0UGJVVVN1ZDBvREROTGVfcDRKMzZoSmNTbndOTUJFS0xpZU11a05EcEN1MUdaYlFqLVp3Y3hqa0dnNGpBX3dj?oc=5",
+     "published": "2026-12-03 08:57 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.545,
+     "accuracy": 0.497,
+     "brier": 0.2641,
+     "brier_baseline": 0.2479,
+     "z_vs_baseline_optimistic": -2.17,
+     "strategy_mean_per_period": 0.00259,
+     "buyhold_mean_per_period": 0.0059,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.391,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.209,
+    "items": [
+     {
+      "title": "Duquesne sold its Alphabet shares, increased Am...",
+      "compound": 0.5106
+     },
+     {
+      "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share, Added 43% More Amazon, and Bought Another Trillion-Dollar AI Giant",
+      "compound": 0.4927
+     },
+     {
+      "title": "If I Could Only Buy 1 Quantum Computing Stock for 2027, This Would be It (Hint: It's Not IonQ)",
+      "compound": 0.0
+     },
+     {
+      "title": "Zacks Investment Ideas feature highlights: Anthropic, Alphabet and CoreWeave",
+      "compound": 0.0
+     },
+     {
+      "title": "Alphabet Stock Holds Key Support as Bulls Confront Short-Term Selling",
+      "compound": 0.25
+     },
+     {
+      "title": "Google Just Said It Expects More Partners to Sell Its AI Chips. Here's What I Think of Alphabet Stock Now.",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:39Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Alphabet"
+  },
+  {
+   "symbol": "MSFT",
+   "flags": [
+    "intraday: day 12% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:39Z",
+   "asof": "2026-12-03",
+   "close": 467.915,
+   "ret_1d": -0.0181,
+   "move_vs_vol": -0.78,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     491.4906
+    ],
+    [
+     "2026-09-11",
+     494.6744
+    ],
+    [
+     "2026-09-14",
+     504.4355
+    ],
+    [
+     "2026-09-15",
+     496.1615
+    ],
+    [
+     "2026-09-16",
+     489.3547
+    ],
+    [
+     "2026-09-17",
+     496.7903
+    ],
+    [
+     "2026-09-18",
+     492.828
+    ],
+    [
+     "2026-09-21",
+     500.6429
+    ],
+    [
+     "2026-09-22",
+     497.0398
+    ],
+    [
+     "2026-09-23",
+     499.6248
+    ],
+    [
+     "2026-09-24",
+     496.97
+    ],
+    [
+     "2026-09-25",
+     515.1748
+    ],
+    [
+     "2026-09-28",
+     508.2382
+    ],
+    [
+     "2026-09-29",
+     507.9787
+    ],
+    [
+     "2026-09-30",
+     511.9111
+    ],
+    [
+     "2026-10-01",
+     511.8113
+    ],
+    [
+     "2026-10-02",
+     516.5322
+    ],
+    [
+     "2026-10-05",
+     524.1674
+    ],
+    [
+     "2026-10-06",
+     528.2795
+    ],
+    [
+     "2026-10-07",
+     528.7386
+    ],
+    [
+     "2026-10-08",
+     521.6024
+    ],
+    [
+     "2026-10-09",
+     534.0384
+    ],
+    [
+     "2026-10-12",
+     540.1067
+    ],
+    [
+     "2026-10-13",
+     542.4022
+    ],
+    [
+     "2026-10-14",
+     532.661
+    ],
+    [
+     "2026-10-15",
+     538.4
+    ],
+    [
+     "2026-10-16",
+     528.03
+    ],
+    [
+     "2026-10-19",
+     532.4914
+    ],
+    [
+     "2026-10-20",
+     530.8445
+    ],
+    [
+     "2026-10-21",
+     531.9225
+    ],
+    [
+     "2026-10-22",
+     520.0754
+    ],
+    [
+     "2026-10-23",
+     523.4987
+    ],
+    [
+     "2026-10-26",
+     531.5731
+    ],
+    [
+     "2026-10-27",
+     530.3056
+    ],
+    [
+     "2026-10-28",
+     529.9862
+    ],
+    [
+     "2026-10-29",
+     529.1179
+    ],
+    [
+     "2026-10-30",
+     520.9037
+    ],
+    [
+     "2026-11-02",
+     506.1422
+    ],
+    [
+     "2026-11-03",
+     519.9855
+    ],
+    [
+     "2026-11-04",
+     554.7284
+    ],
+    [
+     "2026-11-05",
+     534.8967
+    ],
+    [
+     "2026-11-06",
+     529.587
+    ],
+    [
+     "2026-11-09",
+     544.1288
+    ],
+    [
+     "2026-11-10",
+     532.132
+    ],
+    [
+     "2026-11-11",
+     520.1252
+    ],
+    [
+     "2026-11-12",
+     521.9916
+    ],
+    [
+     "2026-11-13",
+     522.8699
+    ],
+    [
+     "2026-11-16",
+     516.9913
+    ],
+    [
+     "2026-11-17",
+     505.2639
+    ],
+    [
+     "2026-11-18",
+     507.31
+    ],
+    [
+     "2026-11-19",
+     498.3
+    ],
+    [
+     "2026-11-20",
+     484.52
+    ],
+    [
+     "2026-11-23",
+     492.5
+    ],
+    [
+     "2026-11-24",
+     496.13
+    ],
+    [
+     "2026-11-25",
+     489.93
+    ],
+    [
+     "2026-11-27",
+     492.85
+    ],
+    [
+     "2026-11-30",
+     487.2
+    ],
+    [
+     "2026-12-01",
+     475.46
+    ],
+    [
+     "2026-12-02",
+     476.54
+    ],
+    [
+     "2026-12-03",
+     467.915
+    ]
+   ],
+   "volume_ratio_20d": 1.1,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.156,
+   "dividends": {
+    "symbol": "MSFT",
+    "trailing_12m": 3.71,
+    "last_amount": 0.98,
+    "last_ex_date": "2026-11-19",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:40Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 3474827771904.0,
+    "pe_trailing": 24.421452,
+    "pe_forward": 19.332327,
+    "price_to_book": 7.386071,
+    "ev_to_ebitda": 17.542,
+    "profit_margin": 0.41169998,
+    "operating_margin": 0.47104,
+    "roe": 0.34221,
+    "revenue_growth": 0.188,
+    "earnings_growth": 0.323,
+    "debt_to_equity": 0.28465,
+    "current_ratio": 1.225,
+    "free_cashflow": 2994125056.0,
+    "payout_ratio": 0.19,
+    "beta_yahoo": 1.045,
+    "yahoo_sector": "Technology",
+    "industry": "Software - Infrastructure"
+   },
+   "dividend_record": {
+    "years_paid": 23,
+    "consecutive_increases": 20,
+    "cagr_5y": 0.1022,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": -0.1001,
+    "ret_3m": -0.081,
+    "ret_6m": 0.0973,
+    "ret_12m": -0.0372,
+    "above_50d": false,
+    "above_200d": true,
+    "vol_annual": 0.3407,
+    "max_drawdown_1y": -0.2797,
+    "beta_1y": 0.93,
+    "rel_3m": -0.0322,
+    "rel_12m": -0.1163
+   },
+   "sector": {
+    "sector": "Information Technology",
+    "n_peers": 76,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 29.1,
+     "pct_rank": 0.37,
+     "n": 73
+    },
+    "pe_forward": {
+     "median": 16.84,
+     "pct_rank": 0.61,
+     "n": 76
+    },
+    "price_to_book": {
+     "median": 6.88,
+     "pct_rank": 0.54,
+     "n": 70
+    }
+   },
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Microsoft stock consolidates as selling pressure persists below $484.27 resistance",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1ExNHZIV0xvY1FsMWFTc0kyT2dIdFpSZGk3R1llVlV1Nngxd2w0WlFyOUI5TXEtU0taQW5wQUlka3pyVWVDQVhQb28xRjhhUGhTRzVyUi1GQ1FmYk5NcW9GV0Y3R1dMTm5CcmZ2anIyMXhPM2E0UHJqd002U2VCNkU0aFc2eTBMYWs1Q0x6aWdhOEN6?oc=5",
+     "published": "2026-12-03 14:46 UTC"
+    },
+    {
+     "title": "Forget Microsoft: AMD Has More to Lose If OpenAI Can\u2019t Pay for 6 Gigawatts",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWJtYkptYWVaa3FuamYxVm5NVzFmbHB1QXgzaXJlc1c3ZFdNSDV6MUhjYnlYX3NiNUs5X1ExMVhLNWxFeFRmZzZRQk81UjVabjNjV3BCQnBhM0RoNHB0dWdGdDlGUmhIREtEWVFFd1E4N3lwNGJWdnUxWmtVUXFBVk8waFB1YjFJU2h4S0tMeGpIT1FBYlhBbVVvcGZQcl9XekhBWG4zMVoyY1Z6SjlpWA?oc=5",
+     "published": "2026-12-03 13:07 UTC"
+    },
+    {
+     "title": "Microsoft\u2019s Copilot Has \u201cLess Than 50 Million\u201d Users, per Karen Finerman. That\u2019s a Problem for Its Capex",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE93TVFmMENUZnZfOFVjYUE1NklXUnl1RF8yZTF2cGNWR25wQ1FJSEdwUVI1bDBUWGJlUGpsSG1YYU1DOXltZVF2TTNneGg2QVRPZTVpU1RTVDhqUUdFNHUxQkxLdC1tc3RtQkQ1QWlVSEItbVNGTEN5bjVPOUZveExtc3d6X2ZwS0x4OU8wUmYya0RDMk1vT0tFTU45bVRScWU0UWVaSjNzSVRKVVQxbUZSM056akNDMWNWWEg5bUdoQ0U1dlRGVFFXWHoyYjRhNElV?oc=5",
+     "published": "2026-12-03 13:07 UTC"
+    },
+    {
+     "title": "Microsoft outage could cost nearly half a billion in lost revenue",
+     "source": "Wealth Professional",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUGdzRTdLWWV4WUZOT08ya2syZ2RKREphTXExaTFKVUhnbVhUUUs5a2p2R1MxNXE1aFB2aUxLQUYyeG9oRFlFN2xrYWM5NVh2TzBwUHJIZzk3eUxUeU45OTVJUTlHSURYTDRUbVdKV1R3M1BQaFltR1JlSXoyWUJCTkJRVTZTeEhlX3VPN2RXZlpNTl9TdjVGVU43dUh2dUNUcllnMVhQY3BVbXlrTW5UNTZFckljaTVDVTFaVlhUQjJtd00?oc=5",
+     "published": "2026-12-03 12:31 UTC"
+    },
+    {
+     "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKekpjQmZrTkJIa2lfVjBZd2l2VFFnSktxT2lGUGRfRVM4MXNiYzlYdUhfc3g4ME5WaTBncmE3a0x4bFFaNV9wQ0tjNGZtZVV6d0ZlMTMwNlJYYmo0Z3R5cnlfLWRwVDlGdl9Ccm9jaVl0Zm93OVlFZnlVSnI?oc=5",
+     "published": "2026-12-03 10:47 UTC"
+    },
+    {
+     "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUS12dkY0U0c5WHJFYU43TkNsbUpkeV85SkxsN0R4TWdRU0dKX1JWUnVKSDBxb3U1Z2VKYk8yZTV1UjFQN0dZalZROGVtS3JzY0NNVkFQNktDVU9OdTZHd3pHQ2F1LVVvTDYzdVdJc2M1cXFiOGVIaVBmT1V5M2JDY3hwcmtfTG02TkNUdlNLdUpza1dLaGZEdzdHV0xWTHZzT0RNT3QzUXl6U3o0QzlCVnRLNVJYenJBQ28xeFM2OA?oc=5",
+     "published": "2026-12-03 10:37 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.531,
+     "accuracy": 0.499,
+     "brier": 0.2639,
+     "brier_baseline": 0.249,
+     "z_vs_baseline_optimistic": -1.44,
+     "strategy_mean_per_period": -0.00231,
+     "buyhold_mean_per_period": 0.00225,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.569,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": -0.198,
+    "items": [
+     {
+      "title": "Microsoft stock consolidates as selling pressure persists below $484.27 resistance",
+      "compound": -0.296
+     },
+     {
+      "title": "Forget Microsoft: AMD Has More to Lose If OpenAI Can\u2019t Pay for 6 Gigawatts",
+      "compound": -0.6461
+     },
+     {
+      "title": "Microsoft\u2019s Copilot Has \u201cLess Than 50 Million\u201d Users, per Karen Finerman. That\u2019s a Problem for Its Capex",
+      "compound": -0.4019
+     },
+     {
+      "title": "Microsoft outage could cost nearly half a billion in lost revenue",
+      "compound": -0.3182
+     },
+     {
+      "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+      "compound": 0.3182
+     },
+     {
+      "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+      "compound": 0.1531
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:40Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Microsoft"
+  },
+  {
+   "symbol": "AMZN",
+   "flags": [
+    "intraday: day 12% done, move and volume so far"
+   ],
+   "gaps": [
+    "dividend data unavailable"
+   ],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:41Z",
+   "asof": "2026-12-03",
+   "close": 257.45,
+   "ret_1d": -0.0191,
+   "move_vs_vol": -0.67,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     251.89
+    ],
+    [
+     "2026-09-11",
+     256.78
+    ],
+    [
+     "2026-09-14",
+     253.54
+    ],
+    [
+     "2026-09-15",
+     248.42
+    ],
+    [
+     "2026-09-16",
+     245.96
+    ],
+    [
+     "2026-09-17",
+     251.19
+    ],
+    [
+     "2026-09-18",
+     253.71
+    ],
+    [
+     "2026-09-21",
+     258.45
+    ],
+    [
+     "2026-09-22",
+     254.98
+    ],
+    [
+     "2026-09-23",
+     249.27
+    ],
+    [
+     "2026-09-24",
+     249.38
+    ],
+    [
+     "2026-09-25",
+     249.67
+    ],
+    [
+     "2026-09-28",
+     246.15
+    ],
+    [
+     "2026-09-29",
+     246.67
+    ],
+    [
+     "2026-09-30",
+     249.15
+    ],
+    [
+     "2026-10-01",
+     248.23
+    ],
+    [
+     "2026-10-02",
+     251.52
+    ],
+    [
+     "2026-10-05",
+     251.4
+    ],
+    [
+     "2026-10-06",
+     256.29
+    ],
+    [
+     "2026-10-07",
+     259.92
+    ],
+    [
+     "2026-10-08",
+     254.06
+    ],
+    [
+     "2026-10-09",
+     262.43
+    ],
+    [
+     "2026-10-12",
+     259.53
+    ],
+    [
+     "2026-10-13",
+     258.58
+    ],
+    [
+     "2026-10-14",
+     254.08
+    ],
+    [
+     "2026-10-15",
+     254.76
+    ],
+    [
+     "2026-10-16",
+     250.0
+    ],
+    [
+     "2026-10-19",
+     262.45
+    ],
+    [
+     "2026-10-20",
+     262.63
+    ],
+    [
+     "2026-10-21",
+     262.37
+    ],
+    [
+     "2026-10-22",
+     250.38
+    ],
+    [
+     "2026-10-23",
+     248.0
+    ],
+    [
+     "2026-10-26",
+     249.09
+    ],
+    [
+     "2026-10-27",
+     253.1
+    ],
+    [
+     "2026-10-28",
+     254.6
+    ],
+    [
+     "2026-10-29",
+     243.79
+    ],
+    [
+     "2026-10-30",
+     240.35
+    ],
+    [
+     "2026-11-02",
+     245.63
+    ],
+    [
+     "2026-11-03",
+     250.69
+    ],
+    [
+     "2026-11-04",
+     266.03
+    ],
+    [
+     "2026-11-05",
+     260.21
+    ],
+    [
+     "2026-11-06",
+     259.3
+    ],
+    [
+     "2026-11-09",
+     266.93
+    ],
+    [
+     "2026-11-10",
+     270.87
+    ],
+    [
+     "2026-11-11",
+     266.17
+    ],
+    [
+     "2026-11-12",
+     267.44
+    ],
+    [
+     "2026-11-13",
+     266.66
+    ],
+    [
+     "2026-11-16",
+     257.75
+    ],
+    [
+     "2026-11-17",
+     257.89
+    ],
+    [
+     "2026-11-18",
+     267.74
+    ],
+    [
+     "2026-11-19",
+     257.37
+    ],
+    [
+     "2026-11-20",
+     246.82
+    ],
+    [
+     "2026-11-23",
+     255.39
+    ],
+    [
+     "2026-11-24",
+     252.29
+    ],
+    [
+     "2026-11-25",
+     244.43
+    ],
+    [
+     "2026-11-27",
+     254.12
+    ],
+    [
+     "2026-11-30",
+     258.74
+    ],
+    [
+     "2026-12-01",
+     262.48
+    ],
+    [
+     "2026-12-02",
+     262.47
+    ],
+    [
+     "2026-12-03",
+     257.45
+    ]
+   ],
+   "volume_ratio_20d": 1.34,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.094,
+   "dividends": {
+    "symbol": "AMZN",
+    "trailing_12m": null,
+    "last_amount": null,
+    "last_ex_date": null,
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:41Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 2783842402304.0,
+    "pe_trailing": 20.81245,
+    "pe_forward": 23.56289,
+    "price_to_book": 4.5360045,
+    "ev_to_ebitda": 16.486,
+    "profit_margin": 0.16900998,
+    "operating_margin": 0.13087,
+    "roe": 0.27416,
+    "revenue_growth": 0.121,
+    "earnings_growth": -0.031,
+    "debt_to_equity": 0.49681,
+    "current_ratio": 0.989,
+    "free_cashflow": -34731749376.0,
+    "payout_ratio": 0.0,
+    "beta_yahoo": 1.503,
+    "yahoo_sector": "Consumer Cyclical",
+    "industry": "Internet Retail"
+   },
+   "dividend_record": {
+    "years_paid": 0,
+    "consecutive_increases": 0,
+    "cagr_5y": null,
+    "cut_in_5y": null
+   },
+   "trend": {
+    "ret_1m": 0.027,
+    "ret_3m": -0.0056,
+    "ret_6m": 0.0144,
+    "ret_12m": 0.0982,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.3474,
+    "max_drawdown_1y": -0.1964,
+    "beta_1y": 1.27,
+    "rel_3m": 0.0432,
+    "rel_12m": 0.0191
+   },
+   "sector": {
+    "sector": "Consumer Discretionary",
+    "n_peers": 47,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 20.31,
+     "pct_rank": 0.52,
+     "n": 46
+    },
+    "pe_forward": {
+     "median": 18.77,
+     "pct_rank": 0.68,
+     "n": 47
+    },
+    "price_to_book": {
+     "median": 6.88,
+     "pct_rank": 0.37,
+     "n": 35
+    }
+   },
+   "next_earnings": "2027-02-04",
+   "news": [
+    {
+     "title": "Endava Stock Surges on Amazon AI Deal. How You Should Play DAVA Now.",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkZWNlJlU1pSMlZJeHJNTWU2aDZ6Z3g1QjdLdExHUnYwSTQ4RUdjaTZqSzFoQUxETTF1Nzc0dTR5cXNhRURLeHlWTC10VS14R2lEVVlweFZ2Q01wSGdybnRiZV9qdkJ4cUJjRW1TWUt2bUpHam1LRXhKUnZLc3NIcHRaS3pYTVBwbHZCZXZTQ19oWlZ1VzI2amxWN2JmT0VuSVVuUUJqSGhuS1NqVVlj?oc=5",
+     "published": "2026-12-03 14:36 UTC"
+    },
+    {
+     "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share, Added 43% More Amazon, and Bought Another Trillion-Dollar AI Giant",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZlRMSnpkTDd5TlVsaHFxeVZiNWptaVluQmpmSTkyMEkzRHJFczZPa1psbUZadkFuMDZSU29qTFVVLURNTTVHbmo5LV9PU2ZEYmhoNU5xNF81dUhVYUZJWWdrOEtRS1BfdFcweVVzUjgxYTNDRG41TzV3QWE5MzZ2dXVZUEdLNFUtbmtaMVphOUFZM3RkSFFJTWF4Vy1namR1eEFwVW1WaHJlN2huVHA3VW5VM0lnNkE?oc=5",
+     "published": "2026-12-03 14:35 UTC"
+    },
+    {
+     "title": "2 Reasons Amazon Could Be a Much Bigger Company by 2030",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHBOMVgyRXJPcHlwSDJvMmhLRHNnenp2YmYyNzkyTFc2RXdndmJvWFJoQjFzOUU4TzBUTGV1cUNPQTNQd19Ccm1xcVlVNG40bUg2ODFtQlBPVE0tcHV6dUNiczVWZDM2SDNmdFlNNWxlX0JsOU9mNGtiMmdlLUotbV9fOHFLdFo0TVFONUJRV0d4UktFYkZSWHVERVA3TXlm?oc=5",
+     "published": "2026-12-03 14:04 UTC"
+    },
+    {
+     "title": "Amazon Deal Adds to Big Tech\u2019s $486 Billion Equity Raising Spree",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWNkZ0JobWZ2cE1uejVUMmx4MU5RSm1CeWpOLVJQdldzYU5HNHBMc2kweHM4OHpxN0ZkLTRVem1Zc0tvcEd3eFpGbkZFZFlMNTdvTXd4M0Vqb0FMbmpONjhCY1lVbndDSTZwcnpTdGwySTgtRHJFMXo1QlMweVRQaTRmeGNDSTl2UTlHX2VMdmRKRzA1NnZZNXludWNSQVkxZm9Wb2V5RkhVQm52X180NzBCUW8?oc=5",
+     "published": "2026-12-03 11:57 UTC"
+    },
+    {
+     "title": "Amazon (AMZN) Stock May Be A Bargain After $13B AI Notes Sale",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekNtVE9LbGxRaVJOajR0dkRDalpxOUVBXzVYSzZfOUVVTjEwZkVZVUNsSlM0aEVkcE0zQy11bi1HaVBUS3hKckxRZ1dEcEs1TWdYRUhPb0xTMFd5elkyNFJLNWo4TUVoQzNhN01STUpkM1dDeHdQZWMtaWRqOUEzcE4wbWFiZzVOSjVLeGhzaUt4MF83Wmo2YU1R?oc=5",
+     "published": "2026-12-03 10:10 UTC"
+    },
+    {
+     "title": "Blackstone: Breakout Dividend Signal On Raise For Amazon Data Centers (NYSE:BX)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjd4eldiR2FMVTNHOXZvZVV3Z2JFN05MLWxwVzZHVmx2bXRHSk9SSE1wX3diQmtxNGJoQi1MdHBOY0syb0dpSEZsZjd1bTVEWlpVMnVYaThNNnhLdjlvazk2TndzQjJwYzc5OFNDZWMxWl84X2M0MHRaSFRVbW55SmxIbWR5OGt0RERnNU10SnRNVWF4cjZfVTdVQVZ1M19PRkpoZ3RfbTRXNVJK?oc=5",
+     "published": "2026-12-03 09:32 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.515,
+     "accuracy": 0.477,
+     "brier": 0.2636,
+     "brier_baseline": 0.2498,
+     "z_vs_baseline_optimistic": -1.71,
+     "strategy_mean_per_period": 0.00141,
+     "buyhold_mean_per_period": 0.00247,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.49,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.311,
+    "items": [
+     {
+      "title": "Endava Stock Surges on Amazon AI Deal. How You Should Play DAVA Now.",
+      "compound": 0.4767
+     },
+     {
+      "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share, Added 43% More Amazon, and Bought Another Trillion-Dollar AI Giant",
+      "compound": 0.4927
+     },
+     {
+      "title": "2 Reasons Amazon Could Be a Much Bigger Company by 2030",
+      "compound": 0.1779
+     },
+     {
+      "title": "Amazon Deal Adds to Big Tech\u2019s $486 Billion Equity Raising Spree",
+      "compound": 0.1779
+     },
+     {
+      "title": "Amazon (AMZN) Stock May Be A Bargain After $13B AI Notes Sale",
+      "compound": 0.3612
+     },
+     {
+      "title": "Blackstone: Breakout Dividend Signal On Raise For Amazon Data Centers (NYSE:BX)",
+      "compound": 0.1779
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:42Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Amazon"
+  },
+  {
+   "symbol": "AVGO",
+   "flags": [
+    "intraday: day 12% done, move and volume so far",
+    "earnings in 6 days (2026-12-09)"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:42Z",
+   "asof": "2026-12-03",
+   "close": 340.485,
+   "ret_1d": 0.0004,
+   "move_vs_vol": 0.01,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     360.1741
+    ],
+    [
+     "2026-09-11",
+     361.332
+    ],
+    [
+     "2026-09-14",
+     344.0934
+    ],
+    [
+     "2026-09-15",
+     338.6533
+    ],
+    [
+     "2026-09-16",
+     338.8929
+    ],
+    [
+     "2026-09-17",
+     346.6687
+    ],
+    [
+     "2026-09-18",
+     356.96
+    ],
+    [
+     "2026-09-21",
+     362.66
+    ],
+    [
+     "2026-09-22",
+     364.54
+    ],
+    [
+     "2026-09-23",
+     354.99
+    ],
+    [
+     "2026-09-24",
+     350.36
+    ],
+    [
+     "2026-09-25",
+     352.81
+    ],
+    [
+     "2026-09-28",
+     349.57
+    ],
+    [
+     "2026-09-29",
+     355.1
+    ],
+    [
+     "2026-09-30",
+     351.19
+    ],
+    [
+     "2026-10-01",
+     343.64
+    ],
+    [
+     "2026-10-02",
+     355.14
+    ],
+    [
+     "2026-10-05",
+     362.51
+    ],
+    [
+     "2026-10-06",
+     375.81
+    ],
+    [
+     "2026-10-07",
+     376.51
+    ],
+    [
+     "2026-10-08",
+     360.14
+    ],
+    [
+     "2026-10-09",
+     361.54
+    ],
+    [
+     "2026-10-12",
+     354.73
+    ],
+    [
+     "2026-10-13",
+     357.31
+    ],
+    [
+     "2026-10-14",
+     346.25
+    ],
+    [
+     "2026-10-15",
+     344.33
+    ],
+    [
+     "2026-10-16",
+     328.75
+    ],
+    [
+     "2026-10-19",
+     334.59
+    ],
+    [
+     "2026-10-20",
+     334.37
+    ],
+    [
+     "2026-10-21",
+     337.8
+    ],
+    [
+     "2026-10-22",
+     323.24
+    ],
+    [
+     "2026-10-23",
+     321.68
+    ],
+    [
+     "2026-10-26",
+     329.17
+    ],
+    [
+     "2026-10-27",
+     342.33
+    ],
+    [
+     "2026-10-28",
+     351.81
+    ],
+    [
+     "2026-10-29",
+     345.0
+    ],
+    [
+     "2026-10-30",
+     326.08
+    ],
+    [
+     "2026-11-02",
+     322.23
+    ],
+    [
+     "2026-11-03",
+     332.13
+    ],
+    [
+     "2026-11-04",
+     325.48
+    ],
+    [
+     "2026-11-05",
+     291.53
+    ],
+    [
+     "2026-11-06",
+     293.69
+    ],
+    [
+     "2026-11-09",
+     319.48
+    ],
+    [
+     "2026-11-10",
+     331.98
+    ],
+    [
+     "2026-11-11",
+     345.22
+    ],
+    [
+     "2026-11-12",
+     364.36
+    ],
+    [
+     "2026-11-13",
+     347.01
+    ],
+    [
+     "2026-11-16",
+     333.4
+    ],
+    [
+     "2026-11-17",
+     341.6
+    ],
+    [
+     "2026-11-18",
+     354.05
+    ],
+    [
+     "2026-11-19",
+     346.65
+    ],
+    [
+     "2026-11-20",
+     304.41
+    ],
+    [
+     "2026-11-23",
+     313.55
+    ],
+    [
+     "2026-11-24",
+     301.08
+    ],
+    [
+     "2026-11-25",
+     300.86
+    ],
+    [
+     "2026-11-27",
+     312.34
+    ],
+    [
+     "2026-11-30",
+     324.3
+    ],
+    [
+     "2026-12-01",
+     341.86
+    ],
+    [
+     "2026-12-02",
+     340.36
+    ],
+    [
+     "2026-12-03",
+     340.485
+    ]
+   ],
+   "volume_ratio_20d": 0.8,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.291,
+   "dividends": {
+    "symbol": "AVGO",
+    "trailing_12m": 2.6,
+    "last_amount": 0.65,
+    "last_ex_date": "2026-09-21",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:42Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 1625349292032.0,
+    "pe_trailing": 43.484673,
+    "pe_forward": 17.612034,
+    "price_to_book": 16.305191,
+    "ev_to_ebitda": 31.768,
+    "profit_margin": 0.42944,
+    "operating_margin": 0.48815,
+    "roe": 0.44245,
+    "revenue_growth": 0.855,
+    "earnings_growth": 2.153,
+    "debt_to_equity": 0.59604,
+    "current_ratio": 2.504,
+    "free_cashflow": 30596499456.0,
+    "payout_ratio": 0.32439998,
+    "beta_yahoo": 1.508,
+    "yahoo_sector": "Technology",
+    "industry": "Semiconductors"
+   },
+   "dividend_record": {
+    "years_paid": 16,
+    "consecutive_increases": 6,
+    "cagr_5y": 0.1263,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": 0.0252,
+    "ret_3m": -0.045,
+    "ret_6m": -0.1844,
+    "ret_12m": -0.101,
+    "above_50d": true,
+    "above_200d": false,
+    "vol_annual": 0.4944,
+    "max_drawdown_1y": -0.3926,
+    "beta_1y": 2.08,
+    "rel_3m": 0.0038,
+    "rel_12m": -0.1801
+   },
+   "sector": {
+    "sector": "Information Technology",
+    "n_peers": 76,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 29.1,
+     "pct_rank": 0.68,
+     "n": 73
+    },
+    "pe_forward": {
+     "median": 16.84,
+     "pct_rank": 0.55,
+     "n": 76
+    },
+    "price_to_book": {
+     "median": 6.88,
+     "pct_rank": 0.81,
+     "n": 70
+    }
+   },
+   "next_earnings": "2026-12-09",
+   "news": [
+    {
+     "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVh3YXl1MktzSjJFZUJwMEREZXJJSmNKWkJxQ05ZNXV3SEd6WVp0alBHMnhKN3BMWGZoQ3I2WXNvczd0OEVab0wzNHRaTzRDbjFENzdMNHI2SEQ1UHRnZ2dyTTVRMUJiS2lKMXZXQVRXSlcteHpCQVRuNVpnUWJkRENnRy1rSkktZHFMNGQ5eWpGSmJ2YlpqdmdsQ2ptOE9nRzMxT0k0ZXNPbmhwNFBfbVlUZlFLNmhwSmsweHJVU0pBcDJvV05WYlVLMzVKWHM?oc=5",
+     "published": "2026-12-03 14:45 UTC"
+    },
+    {
+     "title": "NVIDIA Falls 3% Ahead of Jensen Huang's Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQjRqRTQwTjg1dXBva29nbEpEVl9aY29JYzE3bm1YYWwxMGVtdTdxajY2cFVEN2FFUVZDVG1MV2xMb3pPd0lMeUpUNXp0TTFnZ01yNUdaTjlIYnkxdGNvM3J2OWlHQUFEMEg1ZVNITGkzSVFlV19qX3RrUW9CN3BNVWxQNjM4MTA5b1JyWnh1Tm55c2E5M2ltNGNhY21VeTdXMzc5dWpwZTNoQXE1NWVRNzlHbGtnTEl3TUhzREE1S295QlBIZ2t1ZkRkc1ZsSENFTndNTzZxQzRsSnA2ZkRHcFVPS2swMEJjdG1rU1d5OXJDWlFiLXdB?oc=5",
+     "published": "2026-12-03 14:11 UTC"
+    },
+    {
+     "title": "Broadcom Stock Trades at a Discount as Wall Street Trims Targets but Keeps the Faith on AI Chips",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5reDViQTJEcDZLdzVTNEs1Z2xPOEZsMHp3QWgtWGF3RUN2UzlhQkd4d0tyQkFMZWxkRkxQeTRTVWowSF9PZHViQzZ3cnFQYVZGaE5fRTBxbzhlYWliT2Vad1lLOEVJNDBiUFUwNUxXb2M5TVFhZVE?oc=5",
+     "published": "2026-12-03 14:05 UTC"
+    },
+    {
+     "title": "Broadcom Results Preview: Can Explosive AI Growth Overcome Concerns Over the AI Boom?",
+     "source": "IG",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSS1LVTlkMUFmNTVjdHNlZVJXZGpRRjQ4cG9GbkJWdjhXSHBmN25MeWxkdjhPSlVkTjNiMmZybnRxN1g5d01wWnpmcmtPTVpReVJMU1o1dGpzUFBhallfQXJkdUMzZm9SX1lfNzh2ZlR1U3NKUEhNV2t5SF9iSlhaRHpWWWh2OUo1X2FmUFNlYUF3bHN6SzNtd0RIQnh0RjhwZS12U2t3YTFaOHB0Q0hvSTR5NmlYWU9BdERhNEJYOGlVM2RZOEx5MEJ4cllkZWhCeng4dHJGRzM?oc=5",
+     "published": "2026-12-03 13:45 UTC"
+    },
+    {
+     "title": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again\u2014Why Hedge Funds Favor Broadcom\u2019s Scale",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFhGUlBsREpSRm9tZmMwTkxpdXBVQkdPbHAwR0sxNTI5SW1aMGdfY0VwcVk2dG52QTR1d2xfem5yVmdxM0g1M3R1TTZlc08ySU1lYllZVEk3eG5MZjV4NzRpSFhNcmoySEd6OFM2a3BLb2Qta2xRSjNkSldBWDlfRDR0YnpSaUplSlhpa0MzMWdIZDBOd1NjbFhoOHIxWTlES3hlaVlyTmg5UU90Y2NVRGpaODRUTFBkOTNXcW0zLXN5Uk40MklMTkpnUnZ1ZU5JVGd5d1R5ZkdGbm8?oc=5",
+     "published": "2026-12-03 13:45 UTC"
+    },
+    {
+     "title": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report?",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNamhmQnlzSEVldHEtbE1sYUpkN1NPYWtBcm1IdVkxU2hIZWhER2cxdHlqVFk1V3UyS3IzSEZkT1M1dnJaYnZFZWVDWllqUHIwMWl5dDM1dlNqRkU2Z3R3TTRLQkdBcmpfVjY4N1BGd05mOWZGLXFrQjB6aXRhWFE1N3p3?oc=5",
+     "published": "2026-12-03 13:41 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.523,
+     "accuracy": 0.517,
+     "brier": 0.269,
+     "brier_baseline": 0.2495,
+     "z_vs_baseline_optimistic": -0.27,
+     "strategy_mean_per_period": 0.00956,
+     "buyhold_mean_per_period": 0.00908,
+     "beats_buyhold_after_costs": true
+    },
+    "p_up_5d": 0.436,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.314,
+    "items": [
+     {
+      "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now",
+      "compound": 0.7783
+     },
+     {
+      "title": "NVIDIA Falls 3% Ahead of Jensen Huang's Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed",
+      "compound": 0.0
+     },
+     {
+      "title": "Broadcom Stock Trades at a Discount as Wall Street Trims Targets but Keeps the Faith on AI Chips",
+      "compound": 0.5719
+     },
+     {
+      "title": "Broadcom Results Preview: Can Explosive AI Growth Overcome Concerns Over the AI Boom?",
+      "compound": 0.3818
+     },
+     {
+      "title": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again\u2014Why Hedge Funds Favor Broadcom\u2019s Scale",
+      "compound": 0.1531
+     },
+     {
+      "title": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report?",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:43Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Broadcom"
+  },
+  {
+   "symbol": "META",
+   "flags": [
+    "intraday: day 12% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:43Z",
+   "asof": "2026-12-03",
+   "close": 627.7001,
+   "ret_1d": -0.0288,
+   "move_vs_vol": -0.93,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     643.8719
+    ],
+    [
+     "2026-09-11",
+     647.519
+    ],
+    [
+     "2026-09-14",
+     665.0751
+    ],
+    [
+     "2026-09-15",
+     669.7115
+    ],
+    [
+     "2026-09-16",
+     672.7791
+    ],
+    [
+     "2026-09-17",
+     681.772
+    ],
+    [
+     "2026-09-18",
+     665.225
+    ],
+    [
+     "2026-09-21",
+     741.25
+    ],
+    [
+     "2026-09-22",
+     736.6
+    ],
+    [
+     "2026-09-23",
+     744.1
+    ],
+    [
+     "2026-09-24",
+     777.59
+    ],
+    [
+     "2026-09-25",
+     751.66
+    ],
+    [
+     "2026-09-28",
+     715.62
+    ],
+    [
+     "2026-09-29",
+     738.79
+    ],
+    [
+     "2026-09-30",
+     725.18
+    ],
+    [
+     "2026-10-01",
+     725.93
+    ],
+    [
+     "2026-10-02",
+     728.08
+    ],
+    [
+     "2026-10-05",
+     741.9
+    ],
+    [
+     "2026-10-06",
+     738.88
+    ],
+    [
+     "2026-10-07",
+     721.31
+    ],
+    [
+     "2026-10-08",
+     720.89
+    ],
+    [
+     "2026-10-09",
+     718.67
+    ],
+    [
+     "2026-10-12",
+     742.96
+    ],
+    [
+     "2026-10-13",
+     762.5
+    ],
+    [
+     "2026-10-14",
+     737.54
+    ],
+    [
+     "2026-10-15",
+     736.72
+    ],
+    [
+     "2026-10-16",
+     709.33
+    ],
+    [
+     "2026-10-19",
+     705.44
+    ],
+    [
+     "2026-10-20",
+     694.25
+    ],
+    [
+     "2026-10-21",
+     697.52
+    ],
+    [
+     "2026-10-22",
+     648.85
+    ],
+    [
+     "2026-10-23",
+     642.62
+    ],
+    [
+     "2026-10-26",
+     630.56
+    ],
+    [
+     "2026-10-27",
+     620.19
+    ],
+    [
+     "2026-10-28",
+     612.49
+    ],
+    [
+     "2026-10-29",
+     624.52
+    ],
+    [
+     "2026-10-30",
+     614.99
+    ],
+    [
+     "2026-11-02",
+     606.73
+    ],
+    [
+     "2026-11-03",
+     621.03
+    ],
+    [
+     "2026-11-04",
+     630.0
+    ],
+    [
+     "2026-11-05",
+     605.08
+    ],
+    [
+     "2026-11-06",
+     610.15
+    ],
+    [
+     "2026-11-09",
+     641.37
+    ],
+    [
+     "2026-11-10",
+     641.39
+    ],
+    [
+     "2026-11-11",
+     628.77
+    ],
+    [
+     "2026-11-12",
+     623.61
+    ],
+    [
+     "2026-11-13",
+     641.69
+    ],
+    [
+     "2026-11-16",
+     626.41
+    ],
+    [
+     "2026-11-17",
+     618.87
+    ],
+    [
+     "2026-11-18",
+     616.38
+    ],
+    [
+     "2026-11-19",
+     596.22
+    ],
+    [
+     "2026-11-20",
+     560.84
+    ],
+    [
+     "2026-11-23",
+     597.6
+    ],
+    [
+     "2026-11-24",
+     589.82
+    ],
+    [
+     "2026-11-25",
+     609.89
+    ],
+    [
+     "2026-11-27",
+     628.96
+    ],
+    [
+     "2026-11-30",
+     633.47
+    ],
+    [
+     "2026-12-01",
+     647.97
+    ],
+    [
+     "2026-12-02",
+     646.3
+    ],
+    [
+     "2026-12-03",
+     627.7001
+    ]
+   ],
+   "volume_ratio_20d": 1.08,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.193,
+   "dividends": {
+    "symbol": "META",
+    "trailing_12m": 2.1,
+    "last_amount": 0.525,
+    "last_ex_date": "2026-09-21",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:43Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 1604552753152.0,
+    "pe_trailing": 21.415901,
+    "pe_forward": 17.594877,
+    "price_to_book": 5.8901916,
+    "ev_to_ebitda": 14.498,
+    "profit_margin": 0.31145,
+    "operating_margin": 0.37777,
+    "roe": 0.32264,
+    "revenue_growth": 0.261,
+    "earnings_growth": 2.648,
+    "debt_to_equity": 0.42161000000000004,
+    "current_ratio": 1.903,
+    "free_cashflow": 16848499712.0,
+    "payout_ratio": 0.0716,
+    "beta_yahoo": 1.279,
+    "yahoo_sector": "Communication Services",
+    "industry": "Internet Content & Information"
+   },
+   "dividend_record": {
+    "years_paid": 2,
+    "consecutive_increases": 1,
+    "cagr_5y": null,
+    "cut_in_5y": null
+   },
+   "trend": {
+    "ret_1m": 0.0107,
+    "ret_3m": 0.0287,
+    "ret_6m": 0.0019,
+    "ret_12m": -0.0267,
+    "above_50d": false,
+    "above_200d": true,
+    "vol_annual": 0.4274,
+    "max_drawdown_1y": -0.2873,
+    "beta_1y": 1.41,
+    "rel_3m": 0.0775,
+    "rel_12m": -0.1058
+   },
+   "sector": {
+    "sector": "Communication Services",
+    "n_peers": 22,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 16.42,
+     "pct_rank": 0.68,
+     "n": 19
+    },
+    "pe_forward": {
+     "median": 15.75,
+     "pct_rank": 0.59,
+     "n": 22
+    },
+    "price_to_book": {
+     "median": 2.4,
+     "pct_rank": 0.77,
+     "n": 22
+    }
+   },
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Meta Platforms stock weekly forecast: Uptrend intact as key resistance looms near $655",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTHV3VHR1b29udDVSV1RPUkhYY2ZoWEZIZnA2eGdSaUhJVzZ4SklVUkUxa3lMUXRGMU1rcmtBQkMtb0JlMUhIZzM2NVNGcWFPc3VoSW1hX2xzcFRic0lNT1IzYXdCS3FqUGl1RHVYcnF4UWNCZkdSZkZyN0RhbTJvODlRbGFlWUtpeVU2TXBzcEtVdw?oc=5",
+     "published": "2026-12-03 14:19 UTC"
+    },
+    {
+     "title": "Needham Maintains Meta Platforms(META.US) With Hold Rating",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdVJiMzExYVQxYnlMVkNZWURfUUJfZG8xY01SVjFyMDA1bklqNUtiOWFYcG5RRmhiX001RXBvazVkSXJnMXBOS3dKVngwTDhRanlFR2pZU0ZjU2ZSM19ZSU9hNXUwRGNkZUxoMENQQjVzelA1VmJVQnR2SmpTVTdrcFQtaTV0VHlzVHBxTGR0MFJPN2hnaXpOTW9hbHRhalBaV2c?oc=5",
+     "published": "2026-12-03 13:35 UTC"
+    },
+    {
+     "title": "Will AI Compute Deals Change Meta Stock Narrative",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOWtuMGZWM0pTal91WmFfY2E0TmY4ZGZSaFNZQ1paTmd3UmxiZHpqbjhfTlpkOGpFSTVEWk5HNWhHaVdQUkk5a1BMc0FZRFlHZUdlZ2N1a1lBTzQyclFRMXp5Z1Rpa2xrTTlaSTE0RjZGeWR5RVFhVmVpNko5Nl81cWFxdXpsSzJQUUVqNkphaFBlVHh4dHJ4aUFRZ0h0bjhvZUxsZzUxc0Z0b1V2S1cwaDZyOUxLQlhHRXdr0gHAAUFVX3lxTE5PblJhb1Nib2VjRnpoSk1McS1MUlYwWHJ0ZExFUk5sVDBRSzBnbnZ0WDBKaXJZSVZ0Skd6WnRsSnM2WTFuNkNndmM4TEVSM3ByRlFKM0xTVkpjV09RS2NSSy1HR0lyd3EzZFZoVWhlOFhUbW5kcllqVGtZMVprUENDV3U0S1lrTkh4UHFNdmhNN0VXOUxDX2xnbDFfLTVRSmpwVDNvYnF3U1RrSzdBYWlET1UxTDJiZXRQTXk5NkNWeA?oc=5",
+     "published": "2026-12-03 09:14 UTC"
+    },
+    {
+     "title": "Meta Platforms (META) Stock Price Prediction: Scotiabank\u2019s $750 call meets resistance at $656.34",
+     "source": "Blockchain News",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaE1FamJpdWtLZm02MldULUNiUGlueEt0NmY0WDlDLU1xSVVZOUhENElmeVYzUl9ndmgyOWZNTUJfaDFjMnplanBRWkZ5ZFNOMjZBdEhocW9FYlJqSEhueW9nWFdlWjdTQm4zbl9MSG96TDVQRk55Sk0tcUxjb1JsRjJDZFlrVE0yajZLeE1IZTJIWWpmblloSWsxLXRsbUstLVE?oc=5",
+     "published": "2026-12-03 08:11 UTC"
+    },
+    {
+     "title": "Meta Platforms stock gains 0.90% to EUR 596.95 before Xetra",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVBOUnhrcDJEWUJIVkpHdjhBMWtRR21TQ2UwV3dId0xiaEY2M242SHVMVWxlbzJBbXJXeGVCNGpyZ1J4NUYtRlZiUFZuWjZhNlBMbjFKRkNzYTUzV2RkWkQ4ekVzZWRlLXIxYmtYUTVhbTJ3ZXkzazhzQ19XMjZfa0tReXFKMDZKMVJzVG9aeVJBOWt2WlJITWt1VXJNZnJrSnFjOFZ5ZUgtQ3BmU0NJYkpHYlpaYmc?oc=5",
+     "published": "2026-12-03 06:53 UTC"
+    },
+    {
+     "title": "Meta Platforms (NASDAQ:META) Stock: Insider Javier Olivan Sells 837 Shares",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaVlpbEctRFV3WGNfYWhPY3A4NzIyTXJzNWlQZDlxV3I1X1RGSDVfSF9yNXFQaWpqdW1HS2tuajMzM2VQbmVIT3RqRnJqX1hZd0s0NHV5bWx3VkRNVGNkWVFpeFRMdmR4OVpNT2pFbDY2QnpsRFRNRTFQaHFPcWN5U01tOHdmTHlvS2E4bmkydFQ2MHVSUWVtNFBLelBVdTJUZU1zR1RNQmlabkFQNmVBZXk4eGQ5Snd1bm9QVkFhcGVjVW52cmNoVEttS21YQQ?oc=5",
+     "published": "2026-12-03 02:13 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 488,
+     "base_rate_up": 0.516,
+     "accuracy": 0.508,
+     "brier": 0.2739,
+     "brier_baseline": 0.2497,
+     "z_vs_baseline_optimistic": -0.36,
+     "strategy_mean_per_period": 0.00285,
+     "buyhold_mean_per_period": 0.00316,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.609,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.115,
+    "items": [
+     {
+      "title": "Meta Platforms stock weekly forecast: Uptrend intact as key resistance looms near $655",
+      "compound": 0.0516
+     },
+     {
+      "title": "Needham Maintains Meta Platforms(META.US) With Hold Rating",
+      "compound": 0.0
+     },
+     {
+      "title": "Will AI Compute Deals Change Meta Stock Narrative",
+      "compound": 0.0
+     },
+     {
+      "title": "Meta Platforms (META) Stock Price Prediction: Scotiabank\u2019s $750 call meets resistance at $656.34",
+      "compound": 0.0
+     },
+     {
+      "title": "Meta Platforms stock gains 0.90% to EUR 596.95 before Xetra",
+      "compound": 0.34
+     },
+     {
+      "title": "Meta Platforms (NASDAQ:META) Stock: Insider Javier Olivan Sells 837 Shares",
+      "compound": 0.296
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:43Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Meta Platforms"
+  },
+  {
+   "symbol": "TSLA",
+   "flags": [
+    "intraday: day 12% done, move and volume so far"
+   ],
+   "gaps": [
+    "dividend data unavailable"
+   ],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:44Z",
+   "asof": "2026-12-03",
+   "close": 425.2201,
+   "ret_1d": 0.0015,
+   "move_vs_vol": 0.03,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     363.56
+    ],
+    [
+     "2026-09-11",
+     365.44
+    ],
+    [
+     "2026-09-14",
+     358.97
+    ],
+    [
+     "2026-09-15",
+     356.58
+    ],
+    [
+     "2026-09-16",
+     358.08
+    ],
+    [
+     "2026-09-17",
+     366.2
+    ],
+    [
+     "2026-09-18",
+     364.27
+    ],
+    [
+     "2026-09-21",
+     375.3
+    ],
+    [
+     "2026-09-22",
+     378.9
+    ],
+    [
+     "2026-09-23",
+     380.12
+    ],
+    [
+     "2026-09-24",
+     377.94
+    ],
+    [
+     "2026-09-25",
+     372.11
+    ],
+    [
+     "2026-09-28",
+     357.45
+    ],
+    [
+     "2026-09-29",
+     352.84
+    ],
+    [
+     "2026-09-30",
+     354.81
+    ],
+    [
+     "2026-10-01",
+     354.11
+    ],
+    [
+     "2026-10-02",
+     370.59
+    ],
+    [
+     "2026-10-05",
+     378.73
+    ],
+    [
+     "2026-10-06",
+     380.68
+    ],
+    [
+     "2026-10-07",
+     377.81
+    ],
+    [
+     "2026-10-08",
+     375.0
+    ],
+    [
+     "2026-10-09",
+     382.7
+    ],
+    [
+     "2026-10-12",
+     378.03
+    ],
+    [
+     "2026-10-13",
+     375.23
+    ],
+    [
+     "2026-10-14",
+     367.16
+    ],
+    [
+     "2026-10-15",
+     362.44
+    ],
+    [
+     "2026-10-16",
+     354.72
+    ],
+    [
+     "2026-10-19",
+     368.06
+    ],
+    [
+     "2026-10-20",
+     373.71
+    ],
+    [
+     "2026-10-21",
+     386.47
+    ],
+    [
+     "2026-10-22",
+     374.58
+    ],
+    [
+     "2026-10-23",
+     372.22
+    ],
+    [
+     "2026-10-26",
+     391.62
+    ],
+    [
+     "2026-10-27",
+     407.46
+    ],
+    [
+     "2026-10-28",
+     404.22
+    ],
+    [
+     "2026-10-29",
+     403.3
+    ],
+    [
+     "2026-10-30",
+     399.81
+    ],
+    [
+     "2026-11-02",
+     403.82
+    ],
+    [
+     "2026-11-03",
+     398.5
+    ],
+    [
+     "2026-11-04",
+     385.19
+    ],
+    [
+     "2026-11-05",
+     343.69
+    ],
+    [
+     "2026-11-06",
+     358.22
+    ],
+    [
+     "2026-11-09",
+     378.05
+    ],
+    [
+     "2026-11-10",
+     379.78
+    ],
+    [
+     "2026-11-11",
+     390.84
+    ],
+    [
+     "2026-11-12",
+     397.45
+    ],
+    [
+     "2026-11-13",
+     390.22
+    ],
+    [
+     "2026-11-16",
+     379.74
+    ],
+    [
+     "2026-11-17",
+     380.11
+    ],
+    [
+     "2026-11-18",
+     383.72
+    ],
+    [
+     "2026-11-19",
+     374.41
+    ],
+    [
+     "2026-11-20",
+     345.82
+    ],
+    [
+     "2026-11-23",
+     385.46
+    ],
+    [
+     "2026-11-24",
+     384.68
+    ],
+    [
+     "2026-11-25",
+     380.14
+    ],
+    [
+     "2026-11-27",
+     400.0
+    ],
+    [
+     "2026-11-30",
+     413.73
+    ],
+    [
+     "2026-12-01",
+     424.46
+    ],
+    [
+     "2026-12-02",
+     424.59
+    ],
+    [
+     "2026-12-03",
+     425.2201
+    ]
+   ],
+   "volume_ratio_20d": 1.54,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.132,
+   "dividends": {
+    "symbol": "TSLA",
+    "trailing_12m": null,
+    "last_amount": null,
+    "last_ex_date": null,
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:44Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 1681028546560.0,
+    "pe_trailing": 467.34055,
+    "pe_forward": 196.54489,
+    "price_to_book": 18.827692,
+    "ev_to_ebitda": 161.312,
+    "profit_margin": 0.031070001,
+    "operating_margin": 0.03403,
+    "roe": 0.03844,
+    "revenue_growth": -0.002,
+    "earnings_growth": -0.436,
+    "debt_to_equity": 0.18295000000000003,
+    "current_ratio": 1.739,
+    "free_cashflow": 5210999808.0,
+    "payout_ratio": 0.0,
+    "beta_yahoo": 1.743,
+    "yahoo_sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers"
+   },
+   "dividend_record": {
+    "years_paid": 0,
+    "consecutive_increases": 0,
+    "cagr_5y": null,
+    "cut_in_5y": null
+   },
+   "trend": {
+    "ret_1m": 0.0671,
+    "ret_3m": 0.1298,
+    "ret_6m": 0.0162,
+    "ret_12m": -0.0094,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.474,
+    "max_drawdown_1y": -0.391,
+    "beta_1y": 2.1,
+    "rel_3m": 0.1786,
+    "rel_12m": -0.0885
+   },
+   "sector": {
+    "sector": "Consumer Discretionary",
+    "n_peers": 47,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 20.31,
+     "pct_rank": 1.0,
+     "n": 46
+    },
+    "pe_forward": {
+     "median": 18.77,
+     "pct_rank": 0.98,
+     "n": 47
+    },
+    "price_to_book": {
+     "median": 6.88,
+     "pct_rank": 0.91,
+     "n": 35
+    }
+   },
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "How Much Should One Number Worry Tesla Stock Holders?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3BKUUp4NlRxNzVndmg4ZDVTdTJHZ2luMnR0MW1BMjNIWVpxbHYyc2xPSXpwZUttU0FBYTd1dkxoa3ZPWlV2OWZPZ0FTQjdVQ20wWG12Skx5cGtRR3dWai1iVnpkQkVLME85TUlROWNCQ3FtcEdONVRLZzNZdWU5ME1LdkpRWjZhLWpBU0RoVmFuYlplanNrYWdseVVyeWpXNUN6MGZLZUk1bFNIRmIwZW9rRQ?oc=5",
+     "published": "2026-12-03 13:33 UTC"
+    },
+    {
+     "title": "Why SpaceX Investors Don\u2019t Want a Tesla Merger",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSkpzQ3Zrd0ZkT05BdHU0aWl4TWYtRXRTeDRDNF8tWV9OcmZobVFQX3Zfbk1XdkVYMjhLeUtld0t5R09EVTNMT1k3TUVnR3BoNWt0Ri1Hc1NqNWozNXF1S0h2eXhiVWtpc2FzaXNkYWplQ092N2FsRWJpQy1ZUQ?oc=5",
+     "published": "2026-12-03 13:29 UTC"
+    },
+    {
+     "title": "Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It.",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalFiWXVGaFFOSzRWaHFkaTVpc1RPWWpjUHFFNDRqMl9LczRwOWlNZFE0RVNkQUFLaDZnQzNYWF9rWHJMZEYtUXVKTV9xVkhZT0FiaXFvVHBLU04tSjd6ZnVFOUV2b1NkYzZkWWs2VjI5dE52RGRReXZxZEVSMVpqS0g3MFlHY2NBR3RJY1VvNU50ay1vN2treThJNElRYWdxSTJSZXphYw?oc=5",
+     "published": "2026-12-03 13:15 UTC"
+    },
+    {
+     "title": "Tesla\u2019s Annual Meeting Is Here. Will a SpaceX Deal Be Announced?",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWhEN1VfVkR3bmd1bzhBbkI0ai16b2JYdG9VbUhKZm5pVC1kTExZY20zS3ZDTVR3dENoc3JRYUdYVEVvZk1fT29SVk1IajFFTkpQOUxCSHpFNVduc2hrb2Z4a25fUTJCNVN2N2pjTnk0cFpuazRDRkxkOWtIZ2hxTzNLT0tPYTRVZDlxMFF3N0taQQ?oc=5",
+     "published": "2026-12-03 12:10 UTC"
+    },
+    {
+     "title": "Tesla\u2019s Expensive Stock Means SpaceX Risks Overpaying in Merger",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDlwVTVpbmtaZ2RTZzYzamtLQmptQ0RwVmZ5YUdCRnpIeW8yRVJYRjl3UmRaS1g0TG4wX2tUVUJHZVlUYndPY1JBZV9YSGVicE1peFBsTHFiRE0wWHYxRWQ1Z0NTLThiSm0yXy1PNlZIdDJ2UWhGUndHeXpEWGFieWxTd2ROM2tGVXJob3JuYWNaYXJqb3M2N09rZGYwM0tDWWpVVHBOalFhYkxlTG50cXhDQVc?oc=5",
+     "published": "2026-12-03 11:15 UTC"
+    },
+    {
+     "title": "As Tesla-SpaceX merger talks advance, what are the biggest roadblocks?",
+     "source": "DW.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeVphYXZKUDY2dmFQTjNDaV9XWi1RbHpOOTgySDlzVjMzUHRBYzZWVXpBWUNxY3hPR0xfRm0tc014dTBzak9uQlFHbE8zdUtDbDkxc044ZEhzZU81ZmU3YTFWaVIyWUZuVFJJVUtjbzd5MmY1M3VsWDkzbXdzdF94R1ctWURzR1c2RzVkN0ZEU2Z2eUgzdU9oS0pHX3TSAZwBQVVfeXFMUHlaYWF2SlA2NnZhUE4zQ2lfV1otUWx6Tjk4Mkg5c1YzM1B0QWM2VlV6QVlDcWN4T0dMX0ZtLXNNeHUwc2pPbkJRR2xPM3VLQ2w5MXNOOGRIc2VPNWZlN2ExVmlSMllGblRSSVVLY283eTJmNTN1bFg5M213c3RfeEdXLVlEc0dXNkc1ZDdGRFNmdnlIM3VPaEtKR190?oc=5",
+     "published": "2026-12-03 10:53 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.487,
+     "accuracy": 0.523,
+     "brier": 0.2535,
+     "brier_baseline": 0.2498,
+     "z_vs_baseline_optimistic": 0.45,
+     "strategy_mean_per_period": 0.00081,
+     "buyhold_mean_per_period": 0.00336,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.523,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.023,
+    "items": [
+     {
+      "title": "How Much Should One Number Worry Tesla Stock Holders?",
+      "compound": -0.3818
+     },
+     {
+      "title": "Why SpaceX Investors Don\u2019t Want a Tesla Merger",
+      "compound": 0.0772
+     },
+     {
+      "title": "Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It.",
+      "compound": 0.7184
+     },
+     {
+      "title": "Tesla\u2019s Annual Meeting Is Here. Will a SpaceX Deal Be Announced?",
+      "compound": 0.0
+     },
+     {
+      "title": "Tesla\u2019s Expensive Stock Means SpaceX Risks Overpaying in Merger",
+      "compound": -0.2732
+     },
+     {
+      "title": "As Tesla-SpaceX merger talks advance, what are the biggest roadblocks?",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:45Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Tesla"
+  },
+  {
+   "symbol": "LLY",
+   "flags": [
+    "intraday: day 12% done, move and volume so far"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:45Z",
+   "asof": "2026-12-03",
+   "close": 1397.605,
+   "ret_1d": -0.0092,
+   "move_vs_vol": -0.48,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     1121.6388
+    ],
+    [
+     "2026-09-11",
+     1114.3475
+    ],
+    [
+     "2026-09-14",
+     1136.9003
+    ],
+    [
+     "2026-09-15",
+     1134.7329
+    ],
+    [
+     "2026-09-16",
+     1136.4408
+    ],
+    [
+     "2026-09-17",
+     1151.0431
+    ],
+    [
+     "2026-09-18",
+     1151.5326
+    ],
+    [
+     "2026-09-21",
+     1163.478
+    ],
+    [
+     "2026-09-22",
+     1168.7217
+    ],
+    [
+     "2026-09-23",
+     1149.5948
+    ],
+    [
+     "2026-09-24",
+     1180.4574
+    ],
+    [
+     "2026-09-25",
+     1182.0255
+    ],
+    [
+     "2026-09-28",
+     1183.344
+    ],
+    [
+     "2026-09-29",
+     1183.1941
+    ],
+    [
+     "2026-09-30",
+     1155.6775
+    ],
+    [
+     "2026-10-01",
+     1148.4562
+    ],
+    [
+     "2026-10-02",
+     1141.4647
+    ],
+    [
+     "2026-10-05",
+     1141.7344
+    ],
+    [
+     "2026-10-06",
+     1156.0869
+    ],
+    [
+     "2026-10-07",
+     1187.2791
+    ],
+    [
+     "2026-10-08",
+     1168.1823
+    ],
+    [
+     "2026-10-09",
+     1177.8406
+    ],
+    [
+     "2026-10-12",
+     1181.1865
+    ],
+    [
+     "2026-10-13",
+     1165.0961
+    ],
+    [
+     "2026-10-14",
+     1207.2749
+    ],
+    [
+     "2026-10-15",
+     1250.0929
+    ],
+    [
+     "2026-10-16",
+     1255.5063
+    ],
+    [
+     "2026-10-19",
+     1238.8365
+    ],
+    [
+     "2026-10-20",
+     1282.1041
+    ],
+    [
+     "2026-10-21",
+     1269.2097
+    ],
+    [
+     "2026-10-22",
+     1305.1061
+    ],
+    [
+     "2026-10-23",
+     1271.9164
+    ],
+    [
+     "2026-10-26",
+     1277.5896
+    ],
+    [
+     "2026-10-27",
+     1280.3562
+    ],
+    [
+     "2026-10-28",
+     1286.7385
+    ],
+    [
+     "2026-10-29",
+     1372.0349
+    ],
+    [
+     "2026-10-30",
+     1415.8218
+    ],
+    [
+     "2026-11-02",
+     1409.2797
+    ],
+    [
+     "2026-11-03",
+     1407.6716
+    ],
+    [
+     "2026-11-04",
+     1416.2712
+    ],
+    [
+     "2026-11-05",
+     1363.0758
+    ],
+    [
+     "2026-11-06",
+     1352.3588
+    ],
+    [
+     "2026-11-09",
+     1410.2385
+    ],
+    [
+     "2026-11-10",
+     1430.554
+    ],
+    [
+     "2026-11-11",
+     1435.5479
+    ],
+    [
+     "2026-11-12",
+     1425.55
+    ],
+    [
+     "2026-11-13",
+     1443.5
+    ],
+    [
+     "2026-11-16",
+     1431.67
+    ],
+    [
+     "2026-11-17",
+     1415.55
+    ],
+    [
+     "2026-11-18",
+     1382.75
+    ],
+    [
+     "2026-11-19",
+     1351.12
+    ],
+    [
+     "2026-11-20",
+     1347.11
+    ],
+    [
+     "2026-11-23",
+     1364.6
+    ],
+    [
+     "2026-11-24",
+     1407.59
+    ],
+    [
+     "2026-11-25",
+     1392.22
+    ],
+    [
+     "2026-11-27",
+     1392.38
+    ],
+    [
+     "2026-11-30",
+     1394.3199
+    ],
+    [
+     "2026-12-01",
+     1376.9399
+    ],
+    [
+     "2026-12-02",
+     1410.55
+    ],
+    [
+     "2026-12-03",
+     1397.605
+    ]
+   ],
+   "volume_ratio_20d": 1.2,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.032,
+   "dividends": {
+    "symbol": "LLY",
+    "trailing_12m": 6.92,
+    "last_amount": 1.73,
+    "last_ex_date": "2026-11-13",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:45Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 1244909666304.0,
+    "pe_trailing": 45.362057,
+    "pe_forward": 27.3624,
+    "price_to_book": 30.92936,
+    "ev_to_ebitda": 27.986,
+    "profit_margin": 0.31898,
+    "operating_margin": 0.51254004,
+    "roe": 0.86024004,
+    "revenue_growth": 0.386,
+    "earnings_growth": 0.163,
+    "debt_to_equity": 1.22925,
+    "current_ratio": 1.389,
+    "free_cashflow": 9343699968.0,
+    "payout_ratio": 0.2171,
+    "beta_yahoo": 0.389,
+    "yahoo_sector": "Healthcare",
+    "industry": "Drug Manufacturers - General"
+   },
+   "dividend_record": {
+    "years_paid": 54,
+    "consecutive_increases": 11,
+    "cagr_5y": 0.1518,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": -0.0072,
+    "ret_3m": 0.2067,
+    "ret_6m": 0.2453,
+    "ret_12m": 0.3441,
+    "above_50d": true,
+    "above_200d": true,
+    "vol_annual": 0.3521,
+    "max_drawdown_1y": -0.2305,
+    "beta_1y": 0.31,
+    "rel_3m": 0.2555,
+    "rel_12m": 0.265
+   },
+   "sector": {
+    "sector": "Health Care",
+    "n_peers": 60,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 33.35,
+     "pct_rank": 0.79,
+     "n": 56
+    },
+    "pe_forward": {
+     "median": 17.56,
+     "pct_rank": 0.86,
+     "n": 59
+    },
+    "price_to_book": {
+     "median": 3.8,
+     "pct_rank": 0.98,
+     "n": 55
+    }
+   },
+   "next_earnings": "2027-02-03",
+   "news": [
+    {
+     "title": "FDA Signs Off On Novo's New Pill, But Lilly's Lead Is Ironclad",
+     "source": "Investor's Business Daily",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkVxdmx5NWNDdkc5b2V1YlUySFJQcGliUjNKRC1tSnk1eURvRk9mNG1lbW8wMC1aWktrV0VyTDMyZ2trTWNwb2ZmaVNqYThBN0k3blZaelhubnJEcWFTTUhibVhzdWRyYjBHU09aTFl1b2ZYZEFMZk1tVkFPNkdpZHRB?oc=5",
+     "published": "2026-12-03 15:10 UTC"
+    },
+    {
+     "title": "Eli Lilly stock weekly forecast: Holds gains as buyers stay in control",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajJKZ0RSVk1xbzhyNjFkdFlEVXlxY0QxM2hkU0pQUGpUeTUyZHZOYktaQ2FrNEV2bENJTExReDVyUTJwTVBNc2lVb1I0dzc3VVZuS0gtQ0xfUllVUnpaa1ZNNFdFU2dJOTBfMFl2SVdfTHBTZlhWeUtLVkNScGNpRnJXRUZGSmhybVc4?oc=5",
+     "published": "2026-12-03 14:07 UTC"
+    },
+    {
+     "title": "Scott Galloway: Cut GLP-1 Prices 50% and You \u201cMore Than Double the Sales.\u201d Eli Lilly Is the Proof",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRFN3YzFJTFZwN19ibkZIME9qWHdxaTZLVUZQQ0FubVZGXzBxajNiNHJGajI4NW5NZHpkRXJuN3dkLUlHUDR4dXMteVdFc2xJNFc3NTVSeEZubkUwZFhacXhyTERlaXBCMmlzVjJaS3YyYUZyNVpiSnlVcHNucXFVdDAzRHJrWW85RDhBY29oeFFvV293RWRYQlVSMFhHU2RPN3NOczBTbHhxYkJpV2pxQ3lWRlB2TzRuNmMzZklCNFo1YW04UHNwVl9qWmpycHhKUkprY3o1QVI4T3VLeDJ0SmNhTm96VWIxSWZIem5QUFk?oc=5",
+     "published": "2026-12-03 13:52 UTC"
+    },
+    {
+     "title": "Celestica, Eli Lilly, Thermo Fisher And A Financial Stock: CNBC\u2019s \u2018Final Trades\u2019",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTldpS25ad0NQRlZKNU1FWFhzaDRfazUzNkE1RWdNRU02V1J6Sk1yNHE4a0VCd21VNEM0T1NYeGl0VEdNVUpxMmVzdDZSUi02Y2dGUFcwS3dPQldsN0gtbTJmYVJQd3ZHaHhDc1B2QWgyUzVXMnV1ZnlMUk9WbTkwTWFMSElDdWMyUXNkZkV4cV8zOXhYbzFnS3dzLVJDSk5USVhLaVZiZlJEX29GN1U5LS1STXp0VTQ?oc=5",
+     "published": "2026-12-03 13:14 UTC"
+    },
+    {
+     "title": "BMO: Eli Lilly's Innovation Day to Focus on Plans for Sustained Growth, Portfolio Diversification",
+     "source": "www.marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPXzlGR3hQUzB6YXZjRjd2b3BzaVZRcUZqak5FR3VVUjhXbW1xd0xaZHNKOWJEQjN5Z1E0a09uVmtVck9DSnJTakpYbDlHMHV0d28ydGpEa094ZG9jdHExSnItSlVGbTNxcUpET1Q5OFdCT2RuRWg4bUU3MTlYYWl3dlRqZ1E1SG80TXRwc19UM3k5NzU0Qk1WZV9SMmJnVDRBR2ZjMGRYN3VvX2NjUXdYRjdFaDNGZ0N0eTFIeDRoam9idERoNWxvME9RbWFacXBKRnVKZHo4aF9pcFVjRHNwdFdB?oc=5",
+     "published": "2026-12-03 12:47 UTC"
+    },
+    {
+     "title": "Eli Lilly stock expands hematology focus ahead of ASH 2026",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ0kzTXZVQ1lVUTdoSENZWlY0TnVtSEQ4ZU5VSVlwWlNmM1l3NC1taWpKR2lLd3VXN0tWX2k4a05IMUFJSFlpRVM4NXhIU0ZRdlVhWnVGeDNZMEo0VDIzZGNiLTNvOFMxOGpsOFdadVU2bkp6YmpWRkRBenpwZ1lHYmhEd1JvT09SZTNRSnZiRGxqOUhDWS01YmdkLWF2OXg3TC1IbmRMejRkUUc3N3NRaUlUZUlPQVdCdDlhZFJB?oc=5",
+     "published": "2026-12-03 12:22 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.572,
+     "accuracy": 0.576,
+     "brier": 0.2645,
+     "brier_baseline": 0.2449,
+     "z_vs_baseline_optimistic": 0.18,
+     "strategy_mean_per_period": 0.00656,
+     "buyhold_mean_per_period": 0.00676,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.455,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.134,
+    "items": [
+     {
+      "title": "FDA Signs Off On Novo's New Pill, But Lilly's Lead Is Ironclad",
+      "compound": 0.0
+     },
+     {
+      "title": "Eli Lilly stock weekly forecast: Holds gains as buyers stay in control",
+      "compound": 0.34
+     },
+     {
+      "title": "Scott Galloway: Cut GLP-1 Prices 50% and You \u201cMore Than Double the Sales.\u201d Eli Lilly Is the Proof",
+      "compound": -0.2732
+     },
+     {
+      "title": "Celestica, Eli Lilly, Thermo Fisher And A Financial Stock: CNBC\u2019s \u2018Final Trades\u2019",
+      "compound": 0.0
+     },
+     {
+      "title": "BMO: Eli Lilly's Innovation Day to Focus on Plans for Sustained Growth, Portfolio Diversification",
+      "compound": 0.6369
+     },
+     {
+      "title": "Eli Lilly stock expands hematology focus ahead of ASH 2026",
+      "compound": 0.1027
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:46Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Eli Lilly"
+  },
+  {
+   "symbol": "MU",
+   "flags": [
+    "intraday: day 12% done, move and volume so far",
+    "volume 2.09x 20-day average (anomaly; cause not identified)",
+    "earnings in 14 days (2026-12-17)"
+   ],
+   "gaps": [],
+   "status": "ok",
+   "source": "yfinance (delayed/EOD)",
+   "retrieved": "2026-12-03T15:16:46Z",
+   "asof": "2026-12-03",
+   "close": 750.585,
+   "ret_1d": 0.0432,
+   "move_vs_vol": 0.49,
+   "closes_60d": [
+    [
+     "2026-09-10",
+     977.2562
+    ],
+    [
+     "2026-09-11",
+     975.1066
+    ],
+    [
+     "2026-09-14",
+     923.8846
+    ],
+    [
+     "2026-09-15",
+     927.454
+    ],
+    [
+     "2026-09-16",
+     926.4042
+    ],
+    [
+     "2026-09-17",
+     977.3462
+    ],
+    [
+     "2026-09-18",
+     1015.6401
+    ],
+    [
+     "2026-09-21",
+     1043.7957
+    ],
+    [
+     "2026-09-22",
+     1095.9875
+    ],
+    [
+     "2026-09-23",
+     1071.7113
+    ],
+    [
+     "2026-09-24",
+     1080.36
+    ],
+    [
+     "2026-09-25",
+     1082.1097
+    ],
+    [
+     "2026-09-28",
+     1053.8141
+    ],
+    [
+     "2026-09-29",
+     1064.9124
+    ],
+    [
+     "2026-09-30",
+     1064.9424
+    ],
+    [
+     "2026-10-01",
+     1097.2173
+    ],
+    [
+     "2026-10-02",
+     1074.7208
+    ],
+    [
+     "2026-10-05",
+     1063.7925
+    ],
+    [
+     "2026-10-06",
+     1045.3955
+    ],
+    [
+     "2026-10-07",
+     1087.8289
+    ],
+    [
+     "2026-10-08",
+     1035.677
+    ],
+    [
+     "2026-10-09",
+     1028.8381
+    ],
+    [
+     "2026-10-12",
+     988.8843
+    ],
+    [
+     "2026-10-13",
+     953.04
+    ],
+    [
+     "2026-10-14",
+     914.13
+    ],
+    [
+     "2026-10-15",
+     931.24
+    ],
+    [
+     "2026-10-16",
+     878.84
+    ],
+    [
+     "2026-10-19",
+     904.9
+    ],
+    [
+     "2026-10-20",
+     896.07
+    ],
+    [
+     "2026-10-21",
+     913.67
+    ],
+    [
+     "2026-10-22",
+     856.49
+    ],
+    [
+     "2026-10-23",
+     877.55
+    ],
+    [
+     "2026-10-26",
+     903.7
+    ],
+    [
+     "2026-10-27",
+     928.76
+    ],
+    [
+     "2026-10-28",
+     983.23
+    ],
+    [
+     "2026-10-29",
+     934.27
+    ],
+    [
+     "2026-10-30",
+     884.74
+    ],
+    [
+     "2026-11-02",
+     833.59
+    ],
+    [
+     "2026-11-03",
+     855.1
+    ],
+    [
+     "2026-11-04",
+     795.23
+    ],
+    [
+     "2026-11-05",
+     656.39
+    ],
+    [
+     "2026-11-06",
+     690.0
+    ],
+    [
+     "2026-11-09",
+     733.15
+    ],
+    [
+     "2026-11-10",
+     725.11
+    ],
+    [
+     "2026-11-11",
+     811.3
+    ],
+    [
+     "2026-11-12",
+     798.44
+    ],
+    [
+     "2026-11-13",
+     778.31
+    ],
+    [
+     "2026-11-16",
+     719.02
+    ],
+    [
+     "2026-11-17",
+     712.42
+    ],
+    [
+     "2026-11-18",
+     705.27
+    ],
+    [
+     "2026-11-19",
+     690.44
+    ],
+    [
+     "2026-11-20",
+     594.51
+    ],
+    [
+     "2026-11-23",
+     707.7
+    ],
+    [
+     "2026-11-24",
+     629.79
+    ],
+    [
+     "2026-11-25",
+     601.25
+    ],
+    [
+     "2026-11-27",
+     646.95
+    ],
+    [
+     "2026-11-30",
+     690.46
+    ],
+    [
+     "2026-12-01",
+     731.58
+    ],
+    [
+     "2026-12-02",
+     719.51
+    ],
+    [
+     "2026-12-03",
+     750.585
+    ]
+   ],
+   "volume_ratio_20d": 2.09,
+   "bar": "partial (12% of session)",
+   "dist_52w_high": -0.381,
+   "dividends": {
+    "symbol": "MU",
+    "trailing_12m": 0.5650000000000001,
+    "last_amount": 0.15,
+    "last_ex_date": "2026-10-14",
+    "next_ex_date": null,
+    "pay_date": null,
+    "source": "yfinance",
+    "retrieved": "2026-12-03T15:16:46Z"
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance quote summary (secondary)",
+    "market_cap": 851864649728.0,
+    "pe_trailing": 10.098009,
+    "pe_forward": 3.6813788,
+    "price_to_book": 6.1347365,
+    "ev_to_ebitda": 7.128,
+    "profit_margin": 0.63796,
+    "operating_margin": 0.74586,
+    "roe": 0.8826,
+    "revenue_growth": 3.793,
+    "earnings_growth": 10.595,
+    "debt_to_equity": 0.03743,
+    "current_ratio": 3.314,
+    "free_cashflow": 29140250624.0,
+    "payout_ratio": 0.0070999996,
+    "beta_yahoo": 2.46,
+    "yahoo_sector": "Technology",
+    "industry": "Semiconductors"
+   },
+   "dividend_record": {
+    "years_paid": 11,
+    "consecutive_increases": 0,
+    "cagr_5y": 0.7905,
+    "cut_in_5y": false
+   },
+   "trend": {
+    "ret_1m": -0.1222,
+    "ret_3m": -0.2165,
+    "ret_6m": -0.2462,
+    "ret_12m": 2.1377,
+    "above_50d": false,
+    "above_200d": false,
+    "vol_annual": 0.8797,
+    "max_drawdown_1y": -0.51,
+    "beta_1y": 3.47,
+    "rel_3m": -0.1677,
+    "rel_12m": 2.0586
+   },
+   "sector": {
+    "sector": "Information Technology",
+    "n_peers": 76,
+    "scan_date": "2026-12-02",
+    "universe": "S&P 500",
+    "pe_trailing": {
+     "median": 29.1,
+     "pct_rank": 0.05,
+     "n": 73
+    },
+    "pe_forward": {
+     "median": 16.84,
+     "pct_rank": 0.03,
+     "n": 76
+    },
+    "price_to_book": {
+     "median": 6.88,
+     "pct_rank": 0.44,
+     "n": 70
+    }
+   },
+   "next_earnings": "2026-12-17",
+   "news": [
+    {
+     "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRnVuOHpaRVpDZk8wYk1aWVNZM1JtcUp4UHEzZ3VrRTJ1cEktWE9lRWhHNEZGYXlYVDhfazd0c3dDU01KU2tySGZQZV9TRzFKRFJnRDU3OFppWW9DUlVjWlJIYTVka3hJdFJMV1BaNkZsZWFfNVJtUU9CUElCemdRN21JY3BrZ1B3T0pOTVFBRG1RbF81M3hzdzkwd2V2VG5KTnRXcVNQUFJ2RnFTbk05MEdtRWlaeHRIOU1MTnp4VkMxdw?oc=5",
+     "published": "2026-12-03 15:04 UTC"
+    },
+    {
+     "title": "Jim Cramer Says Micron Trades at Just 4 Times Forward Earnings Despite a 156% Rally",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0t2NGdWaEdjODZfbTBhVlQ0NXBEaDRXWGdOaEFjOWlma3FKVVVzOFI3X0N2eHlIR0VMSS1raGZ5THc2bG5Ec0M1c0dvWTY1NnR0am16Q0txNDdxLXJkV0Q1dUNXU3lGZDduSzQyTEhBWVdxMEV5NkxBck5qQWpzei1PU2ZNNU5wMDAzSWJUcHhuNHhzT3lVbFNPbk0zQUQ1TGFTRGFoRjhya2ZKd1BFTkhWbzI0RWZoR1o2VmhFNHlYd2pZ?oc=5",
+     "published": "2026-12-03 14:47 UTC"
+    },
+    {
+     "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDZiaVpRQzlQYVFaV095RjBJMlY4YnN5andXektQSEVHUkVfczQ3SzlwbE5CQjg3cWhCZDgtNzN3SlV3WHQ1c0dkb0FrNnJyN29NZ215eUM2Z0dXNk81X1docGR2WHBvRkFINHJyQ0UwMWt0c3Q2UFY4c0l5YU0wREdtMExzODhBR1RPZ19QMm0xcmMxSjVzN1REY1RVX3R3eVRCZmhQOHdDZw?oc=5",
+     "published": "2026-12-03 14:37 UTC"
+    },
+    {
+     "title": "Micron's Stock Is Now a 'Buy' - and More of Goldman Sachs's New Calls on the Chip Sector",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNGQ5WG5uby01WmYzOUNuLXNJNVh1czVrdi1xTVdhdWFpNklGQ2dsUlhFVE10Tmc5VTZXQTNnV2daRGpZQzNlV2RQRU5HcHpYbUltRFNHMERVSU1sOWxMRG9RdTNrdm5yOXMtVHVrS1lWblRXMkFENFljTjhyVVh2UHI3SEJTeEhyOUNpVUg4UQ?oc=5",
+     "published": "2026-12-03 14:17 UTC"
+    },
+    {
+     "title": "Goldman upgrades Micron, Texas Instruments, MKS; NXP, Seagate, On Semi cut (MU:NASDAQ)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDhNSEZqQU9vN2ZUWGo4MFJ5dFR3bFlhWkpnbjF3ZUUwOFdOYS1VMjRmcGVMdlI4bGZpMmdYLV82X2RGYUFfUURJMkZvXzRfTkd2ZEw2UkdMeHJQa19mSGswaDB1SFFRU3dEUW9Jc01lQXZLWjJVQXZhc2FGc0pxSUVyOHpyVTdDWnFuM3N5NU9naGxLRER1dFhvS2FmeXZwdXhTWjlxZlFJS0k?oc=5",
+     "published": "2026-12-03 14:15 UTC"
+    },
+    {
+     "title": "Micron Stock Gets an Upgrade from Goldman. Why the Memory Boom Will Roll On.",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPUzJnU0RvMVhTSi1EeGZ4WE5aVmdfQy1XX2U1Q3Z6M2FDSGozUlc4NVctVWVNc3pGcVlhQlFXcWVuM252RTNqUDBUSXJEN3VGRlZhdUF4ZDhBb2FFTC1GeEVBeE5VRl9FOTBQR1pHUXI3ZUk0ZmxZ?oc=5",
+     "published": "2026-12-03 14:09 UTC"
+    }
+   ],
+   "model": {
+    "oos": {
+     "status": "ok",
+     "n_oos": 495,
+     "base_rate_up": 0.604,
+     "accuracy": 0.537,
+     "brier": 0.2652,
+     "brier_baseline": 0.2392,
+     "z_vs_baseline_optimistic": -3.03,
+     "strategy_mean_per_period": 0.01646,
+     "buyhold_mean_per_period": 0.02531,
+     "beats_buyhold_after_costs": false
+    },
+    "p_up_5d": 0.793,
+    "label": "hypothesis, not a signal",
+    "edge_evidence": "weak/none"
+   },
+   "sentiment": {
+    "status": "ok",
+    "n": 6,
+    "mean_compound": 0.052,
+    "items": [
+     {
+      "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
+      "compound": 0.3818
+     },
+     {
+      "title": "Jim Cramer Says Micron Trades at Just 4 Times Forward Earnings Despite a 156% Rally",
+      "compound": 0.0
+     },
+     {
+      "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+      "compound": 0.2023
+     },
+     {
+      "title": "Micron's Stock Is Now a 'Buy' - and More of Goldman Sachs's New Calls on the Chip Sector",
+      "compound": 0.0
+     },
+     {
+      "title": "Goldman upgrades Micron, Texas Instruments, MKS; NXP, Seagate, On Semi cut (MU:NASDAQ)",
+      "compound": -0.2732
+     },
+     {
+      "title": "Micron Stock Gets an Upgrade from Goldman. Why the Memory Boom Will Roll On.",
+      "compound": 0.0
+     }
+    ],
+    "retrieved": "2026-12-03T15:16:47Z",
+    "label": "hypothesis (press tone, not causation)"
+   },
+   "name": "Micron"
+  }
+ ],
+ "unresolved": [],
+ "changes": null,
+ "upcoming_dividends": [
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet",
+   "ex_date": "2026-12-07",
+   "last_buy_day": "2026-12-04",
+   "pay_date": "2026-12-14",
+   "last_amount": 0.22,
+   "payout_ratio": 0.044899996,
+   "yield_ttm": 0.003
+  }
+ ]
+}
