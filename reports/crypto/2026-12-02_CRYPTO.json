@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T01:30:04Z",
+ "generated": "2026-12-04T04:07:09Z",
  "source": "yfinance (daily, UTC close, delayed)",
  "asof": "2026-12-02",
  "cost_round_trip_bps": 30.0,
@@ -8,8 +8,8 @@
   "btc_above_200d": false,
   "btc_dd_from_high": -0.528,
   "btc_vol30_percentile_5y": 0.49,
-  "breadth_above_200d": 0.06,
-  "breadth_n": 18
+  "breadth_above_200d": 0.05,
+  "breadth_n": 19
  },
  "results": [
   {
@@ -4788,6 +4788,537 @@
     "time_in_market": 0.32,
     "signal_now": "out (downtrend)",
     "better_risk_adjusted": true,
+    "smaller_drawdown": true
+   }
+  },
+  {
+   "symbol": "LINK-USD",
+   "name": "Chainlink",
+   "status": "ok",
+   "close": 8.835316,
+   "history_days": 2190,
+   "ret_1d": -0.0077,
+   "ret_7d": -0.0235,
+   "ret_30d": -0.2049,
+   "ret_90d": -0.2535,
+   "ret_365d": -0.346,
+   "move_vs_vol": -0.23,
+   "volume_ratio_30d": 0.91,
+   "vol_ann_30d": 0.617,
+   "vol_ann_1y": 0.645,
+   "sharpe_1y": -0.34,
+   "cvar5_daily_1y": -0.0691,
+   "dd_from_high": -0.831,
+   "maxdd_3y": -0.755,
+   "beta_btc_90d": 1.22,
+   "corr_btc_90d": 0.67,
+   "above_ma": {
+    "20": false,
+    "50": false,
+    "100": false,
+    "200": false
+   },
+   "trend_score": 0.0,
+   "closes_120d": [
+    [
+     "2026-08-05",
+     8.149438
+    ],
+    [
+     "2026-08-06",
+     8.179027
+    ],
+    [
+     "2026-08-07",
+     8.180773
+    ],
+    [
+     "2026-08-08",
+     8.30067
+    ],
+    [
+     "2026-08-09",
+     8.179047
+    ],
+    [
+     "2026-08-10",
+     8.289069
+    ],
+    [
+     "2026-08-11",
+     8.769977
+    ],
+    [
+     "2026-08-12",
+     8.670757
+    ],
+    [
+     "2026-08-13",
+     8.868176
+    ],
+    [
+     "2026-08-14",
+     8.966767
+    ],
+    [
+     "2026-08-15",
+     9.463849
+    ],
+    [
+     "2026-08-16",
+     9.384518
+    ],
+    [
+     "2026-08-17",
+     9.538204
+    ],
+    [
+     "2026-08-18",
+     9.535988
+    ],
+    [
+     "2026-08-19",
+     10.544009
+    ],
+    [
+     "2026-08-20",
+     10.686914
+    ],
+    [
+     "2026-08-21",
+     11.99742
+    ],
+    [
+     "2026-08-22",
+     11.657118
+    ],
+    [
+     "2026-08-23",
+     11.531239
+    ],
+    [
+     "2026-08-24",
+     11.619157
+    ],
+    [
+     "2026-08-25",
+     11.281881
+    ],
+    [
+     "2026-08-26",
+     11.616966
+    ],
+    [
+     "2026-08-27",
+     11.945157
+    ],
+    [
+     "2026-08-28",
+     11.433359
+    ],
+    [
+     "2026-08-29",
+     11.459595
+    ],
+    [
+     "2026-08-30",
+     11.157139
+    ],
+    [
+     "2026-08-31",
+     11.315424
+    ],
+    [
+     "2026-09-01",
+     11.223751
+    ],
+    [
+     "2026-09-02",
+     11.104596
+    ],
+    [
+     "2026-09-03",
+     11.835029
+    ],
+    [
+     "2026-09-04",
+     11.638563
+    ],
+    [
+     "2026-09-05",
+     12.049007
+    ],
+    [
+     "2026-09-06",
+     13.22381
+    ],
+    [
+     "2026-09-07",
+     12.757635
+    ],
+    [
+     "2026-09-08",
+     12.516329
+    ],
+    [
+     "2026-09-09",
+     11.803999
+    ],
+    [
+     "2026-09-10",
+     11.459658
+    ],
+    [
+     "2026-09-11",
+     11.53927
+    ],
+    [
+     "2026-09-12",
+     11.504168
+    ],
+    [
+     "2026-09-13",
+     11.201868
+    ],
+    [
+     "2026-09-14",
+     11.510757
+    ],
+    [
+     "2026-09-15",
+     10.891036
+    ],
+    [
+     "2026-09-16",
+     11.047363
+    ],
+    [
+     "2026-09-17",
+     11.390056
+    ],
+    [
+     "2026-09-18",
+     12.228726
+    ],
+    [
+     "2026-09-19",
+     12.428622
+    ],
+    [
+     "2026-09-20",
+     12.512976
+    ],
+    [
+     "2026-09-21",
+     13.13433
+    ],
+    [
+     "2026-09-22",
+     13.032178
+    ],
+    [
+     "2026-09-23",
+     12.353864
+    ],
+    [
+     "2026-09-24",
+     13.206987
+    ],
+    [
+     "2026-09-25",
+     13.918909
+    ],
+    [
+     "2026-09-26",
+     14.154918
+    ],
+    [
+     "2026-09-27",
+     14.037887
+    ],
+    [
+     "2026-09-28",
+     15.442647
+    ],
+    [
+     "2026-09-29",
+     14.597478
+    ],
+    [
+     "2026-09-30",
+     14.358115
+    ],
+    [
+     "2026-10-01",
+     14.382877
+    ],
+    [
+     "2026-10-02",
+     13.798003
+    ],
+    [
+     "2026-10-03",
+     14.115564
+    ],
+    [
+     "2026-10-04",
+     14.274962
+    ],
+    [
+     "2026-10-05",
+     13.861174
+    ],
+    [
+     "2026-10-06",
+     13.959114
+    ],
+    [
+     "2026-10-07",
+     13.328969
+    ],
+    [
+     "2026-10-08",
+     12.695835
+    ],
+    [
+     "2026-10-09",
+     12.806872
+    ],
+    [
+     "2026-10-10",
+     13.010017
+    ],
+    [
+     "2026-10-11",
+     13.33803
+    ],
+    [
+     "2026-10-12",
+     12.61996
+    ],
+    [
+     "2026-10-13",
+     12.87481
+    ],
+    [
+     "2026-10-14",
+     12.418885
+    ],
+    [
+     "2026-10-15",
+     12.451734
+    ],
+    [
+     "2026-10-16",
+     12.33411
+    ],
+    [
+     "2026-10-17",
+     11.971059
+    ],
+    [
+     "2026-10-18",
+     12.024983
+    ],
+    [
+     "2026-10-19",
+     12.043903
+    ],
+    [
+     "2026-10-20",
+     12.320927
+    ],
+    [
+     "2026-10-21",
+     12.484719
+    ],
+    [
+     "2026-10-22",
+     11.943166
+    ],
+    [
+     "2026-10-23",
+     11.814298
+    ],
+    [
+     "2026-10-24",
+     11.615339
+    ],
+    [
+     "2026-10-25",
+     11.434389
+    ],
+    [
+     "2026-10-26",
+     11.378974
+    ],
+    [
+     "2026-10-27",
+     11.567368
+    ],
+    [
+     "2026-10-28",
+     11.794448
+    ],
+    [
+     "2026-10-29",
+     10.593948
+    ],
+    [
+     "2026-10-30",
+     11.437139
+    ],
+    [
+     "2026-10-31",
+     11.652036
+    ],
+    [
+     "2026-11-01",
+     11.383881
+    ],
+    [
+     "2026-11-02",
+     11.111664
+    ],
+    [
+     "2026-11-03",
+     11.035171
+    ],
+    [
+     "2026-11-04",
+     11.44248
+    ],
+    [
+     "2026-11-05",
+     10.650962
+    ],
+    [
+     "2026-11-06",
+     10.844606
+    ],
+    [
+     "2026-11-07",
+     10.81949
+    ],
+    [
+     "2026-11-08",
+     10.385355
+    ],
+    [
+     "2026-11-09",
+     10.635284
+    ],
+    [
+     "2026-11-10",
+     10.27707
+    ],
+    [
+     "2026-11-11",
+     10.193165
+    ],
+    [
+     "2026-11-12",
+     10.131871
+    ],
+    [
+     "2026-11-13",
+     9.831423
+    ],
+    [
+     "2026-11-14",
+     8.872722
+    ],
+    [
+     "2026-11-15",
+     9.283299
+    ],
+    [
+     "2026-11-16",
+     9.123193
+    ],
+    [
+     "2026-11-17",
+     9.308447
+    ],
+    [
+     "2026-11-18",
+     9.09082
+    ],
+    [
+     "2026-11-19",
+     8.989904
+    ],
+    [
+     "2026-11-20",
+     8.530905
+    ],
+    [
+     "2026-11-21",
+     8.596372
+    ],
+    [
+     "2026-11-22",
+     8.808973
+    ],
+    [
+     "2026-11-23",
+     8.999415
+    ],
+    [
+     "2026-11-24",
+     8.837908
+    ],
+    [
+     "2026-11-25",
+     9.047487
+    ],
+    [
+     "2026-11-26",
+     9.270196
+    ],
+    [
+     "2026-11-27",
+     9.356254
+    ],
+    [
+     "2026-11-28",
+     9.038032
+    ],
+    [
+     "2026-11-29",
+     9.146226
+    ],
+    [
+     "2026-11-30",
+     9.218341
+    ],
+    [
+     "2026-12-01",
+     8.90347
+    ],
+    [
+     "2026-12-02",
+     8.835316
+    ]
+   ],
+   "trend": {
+    "buy_hold": {
+     "cagr": -0.117,
+     "vol": 0.877,
+     "sharpe": 0.3,
+     "maxdd": -0.853,
+     "years": 5.5
+    },
+    "trend_rule": {
+     "cagr": -0.108,
+     "vol": 0.542,
+     "sharpe": 0.06,
+     "maxdd": -0.834,
+     "years": 5.5
+    },
+    "time_in_market": 0.34,
+    "signal_now": "out (downtrend)",
+    "better_risk_adjusted": false,
     "smaller_drawdown": true
    }
   },
@@ -9577,79 +10108,79 @@
   "oos": {
    "momentum_28d (no model)": {
     "weeks": 208,
-    "mean_ic": 0.0079,
-    "ic_t_stat": 0.39,
-    "ic_positive_share": 0.5,
-    "ic_last_52w": -0.0463,
+    "mean_ic": 0.006,
+    "ic_t_stat": 0.3,
+    "ic_positive_share": 0.51,
+    "ic_last_52w": -0.0479,
     "ic_by_year": {
-     "2022": -0.111,
-     "2023": 0.045,
-     "2024": 0.003,
-     "2025": 0.048,
-     "2026": -0.063
+     "2022": -0.108,
+     "2023": 0.051,
+     "2024": -0.001,
+     "2025": 0.039,
+     "2026": -0.064
     },
-    "top_third_excess_ann": 0.072,
-    "top_third_excess_sharpe": 0.33,
-    "top_third_hit_rate": 0.5,
+    "top_third_excess_ann": 0.054,
+    "top_third_excess_sharpe": 0.26,
+    "top_third_hit_rate": 0.53,
     "edge_evidence": "weak/none"
    },
    "ridge": {
     "weeks": 208,
     "mean_ic": 0.085,
-    "ic_t_stat": 3.55,
-    "ic_positive_share": 0.59,
-    "ic_last_52w": 0.0829,
+    "ic_t_stat": 3.69,
+    "ic_positive_share": 0.61,
+    "ic_last_52w": 0.0857,
     "ic_by_year": {
-     "2022": 0.124,
-     "2023": 0.079,
-     "2024": 0.05,
-     "2025": 0.134,
-     "2026": 0.072
+     "2022": 0.17,
+     "2023": 0.072,
+     "2024": 0.047,
+     "2025": 0.139,
+     "2026": 0.073
     },
-    "top_third_excess_ann": 0.011,
-    "top_third_excess_sharpe": 0.05,
+    "top_third_excess_ann": 0.031,
+    "top_third_excess_sharpe": 0.15,
     "top_third_hit_rate": 0.58,
     "edge_evidence": "candidate (still unvalidated)"
    },
    "boosting": {
     "weeks": 208,
-    "mean_ic": 0.0646,
-    "ic_t_stat": 3.03,
-    "ic_positive_share": 0.57,
-    "ic_last_52w": 0.046,
+    "mean_ic": 0.051,
+    "ic_t_stat": 2.49,
+    "ic_positive_share": 0.56,
+    "ic_last_52w": 0.0442,
     "ic_by_year": {
-     "2022": 0.092,
-     "2023": 0.038,
-     "2024": 0.089,
-     "2025": 0.081,
-     "2026": 0.046
+     "2022": 0.174,
+     "2023": 0.052,
+     "2024": 0.041,
+     "2025": 0.059,
+     "2026": 0.042
     },
-    "top_third_excess_ann": 0.043,
-    "top_third_excess_sharpe": 0.22,
-    "top_third_hit_rate": 0.54,
-    "edge_evidence": "candidate (still unvalidated)"
+    "top_third_excess_ann": -0.033,
+    "top_third_excess_sharpe": -0.16,
+    "top_third_hit_rate": 0.53,
+    "edge_evidence": "weak/none"
    }
   },
   "latest_rank": {
    "BTC-USD": {
     "ridge": 1,
     "boosting": 1,
-    "momentum_28d (no model)": 8
+    "momentum_28d (no model)": 9
    },
    "ETH-USD": {
     "ridge": 4,
-    "boosting": 4,
-    "momentum_28d (no model)": 17
+    "boosting": 15,
+    "momentum_28d (no model)": 18
    },
    "SOL-USD": {
     "ridge": 6,
-    "boosting": 11,
-    "momentum_28d (no model)": 7
+    "boosting": 7,
+    "momentum_28d (no model)": 8
    },
    "XRP-USD": {
     "ridge": 9,
-    "boosting": 3,
-    "momentum_28d (no model)": 13
+    "boosting": 4,
+    "momentum_28d (no model)": 14
    },
    "BNB-USD": {
     "ridge": 3,
@@ -9657,97 +10188,100 @@
     "momentum_28d (no model)": 3
    },
    "DOGE-USD": {
-    "ridge": 12,
-    "boosting": 16,
-    "momentum_28d (no model)": 5
+    "ridge": 13,
+    "boosting": 17,
+    "momentum_28d (no model)": 6
    },
    "ADA-USD": {
-    "ridge": 15,
-    "boosting": 10,
-    "momentum_28d (no model)": 10
+    "ridge": 16,
+    "boosting": 13,
+    "momentum_28d (no model)": 11
    },
    "TRX-USD": {
     "ridge": 2,
-    "boosting": 7,
+    "boosting": 3,
     "momentum_28d (no model)": 1
    },
    "AVAX-USD": {
-    "ridge": 14,
-    "boosting": 15,
-    "momentum_28d (no model)": 9
+    "ridge": 15,
+    "boosting": 16,
+    "momentum_28d (no model)": 10
    },
-   "DOT-USD": {
-    "ridge": 13,
-    "boosting": 9,
-    "momentum_28d (no model)": 15
-   },
-   "LTC-USD": {
+   "LINK-USD": {
     "ridge": 5,
-    "boosting": 13,
-    "momentum_28d (no model)": 6
-   },
-   "BCH-USD": {
-    "ridge": 8,
-    "boosting": 18,
+    "boosting": 10,
     "momentum_28d (no model)": 4
    },
-   "XLM-USD": {
+   "DOT-USD": {
+    "ridge": 14,
+    "boosting": 9,
+    "momentum_28d (no model)": 16
+   },
+   "LTC-USD": {
     "ridge": 7,
-    "boosting": 5,
-    "momentum_28d (no model)": 11
+    "boosting": 8,
+    "momentum_28d (no model)": 7
+   },
+   "BCH-USD": {
+    "ridge": 11,
+    "boosting": 19,
+    "momentum_28d (no model)": 5
+   },
+   "XLM-USD": {
+    "ridge": 8,
+    "boosting": 14,
+    "momentum_28d (no model)": 12
    },
    "HBAR-USD": {
     "ridge": 10,
     "boosting": 12,
-    "momentum_28d (no model)": 16
+    "momentum_28d (no model)": 17
    },
    "SUI20947-USD": {
-    "ridge": 18,
-    "boosting": 14,
-    "momentum_28d (no model)": 14
+    "ridge": 19,
+    "boosting": 11,
+    "momentum_28d (no model)": 15
    },
    "NEAR-USD": {
-    "ridge": 16,
-    "boosting": 6,
+    "ridge": 18,
+    "boosting": 5,
     "momentum_28d (no model)": 2
    },
    "UNI7083-USD": {
     "ridge": 17,
-    "boosting": 17,
-    "momentum_28d (no model)": 18
+    "boosting": 18,
+    "momentum_28d (no model)": 19
    },
    "AAVE-USD": {
-    "ridge": 11,
-    "boosting": 8,
-    "momentum_28d (no model)": 12
+    "ridge": 12,
+    "boosting": 6,
+    "momentum_28d (no model)": 13
    }
   },
   "consensus_order": [
+   "TRX-USD",
    "BNB-USD",
    "BTC-USD",
-   "TRX-USD",
-   "XLM-USD",
+   "LINK-USD",
+   "SOL-USD",
    "LTC-USD",
    "NEAR-USD",
-   "SOL-USD",
    "XRP-USD",
-   "ETH-USD",
-   "BCH-USD",
    "AAVE-USD",
+   "XLM-USD",
+   "BCH-USD",
    "DOGE-USD",
-   "ADA-USD",
-   "DOT-USD",
+   "ETH-USD",
    "HBAR-USD",
+   "DOT-USD",
+   "ADA-USD",
    "AVAX-USD",
    "SUI20947-USD",
    "UNI7083-USD"
   ]
  },
- "unresolved": [
-  "LINK-USD"
- ],
+ "unresolved": [],
  "alerts": [
-  "Model 'ridge' edge evidence: weak/none -> candidate (still unvalidated)",
-  "Model 'boosting' edge evidence: weak/none -> candidate (still unvalidated)"
+  "Model 'ridge' edge evidence: weak/none -> candidate (still unvalidated)"
  ]
 }
