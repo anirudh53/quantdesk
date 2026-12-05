@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:00:09Z",
+ "generated": "2026-12-05T03:02:00Z",
  "source": "yfinance (daily, UTC close, delayed)",
  "asof": "2026-12-03",
  "cost_round_trip_bps": 30.0,
@@ -17,7 +17,7 @@
    "name": "Bitcoin",
    "status": "ok",
    "close": 52760.890625,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.1037,
    "ret_7d": -0.1278,
    "ret_30d": -0.3179,
@@ -524,9 +524,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.098,
+     "cagr": 0.093,
      "vol": 0.522,
-     "sharpe": 0.44,
+     "sharpe": 0.43,
      "maxdd": -0.766,
      "years": 5.5
     },
@@ -548,7 +548,7 @@
    "name": "Ethereum",
    "status": "ok",
    "close": 1610.954956,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0207,
    "ret_7d": -0.0455,
    "ret_30d": -0.2912,
@@ -1055,8 +1055,8 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.029,
-     "vol": 0.696,
+     "cagr": -0.027,
+     "vol": 0.697,
      "sharpe": 0.31,
      "maxdd": -0.794,
      "years": 5.5
@@ -1079,7 +1079,7 @@
    "name": "Solana",
    "status": "ok",
    "close": 68.79464,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0234,
    "ret_7d": -0.0301,
    "ret_30d": -0.2596,
@@ -1586,7 +1586,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.19,
+     "cagr": 0.189,
      "vol": 0.954,
      "sharpe": 0.66,
      "maxdd": -0.963,
@@ -1610,7 +1610,7 @@
    "name": "XRP",
    "status": "ok",
    "close": 0.850717,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0814,
    "ret_7d": -0.0978,
    "ret_30d": -0.334,
@@ -2117,9 +2117,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.063,
-     "vol": 0.846,
-     "sharpe": 0.47,
+     "cagr": 0.085,
+     "vol": 0.845,
+     "sharpe": 0.49,
      "maxdd": -0.778,
      "years": 5.5
     },
@@ -2141,7 +2141,7 @@
    "name": "BNB",
    "status": "ok",
    "close": 519.538696,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0694,
    "ret_7d": -0.0608,
    "ret_30d": -0.2562,
@@ -2648,9 +2648,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.127,
+     "cagr": 0.134,
      "vol": 0.585,
-     "sharpe": 0.5,
+     "sharpe": 0.51,
      "maxdd": -0.699,
      "years": 5.5
     },
@@ -2672,7 +2672,7 @@
    "name": "Dogecoin",
    "status": "ok",
    "close": 0.056452,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0215,
    "ret_7d": 0.0012,
    "ret_30d": -0.2501,
@@ -3179,9 +3179,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.19,
-     "vol": 0.907,
-     "sharpe": 0.21,
+     "cagr": -0.2,
+     "vol": 0.906,
+     "sharpe": 0.2,
      "maxdd": -0.884,
      "years": 5.5
     },
@@ -3203,7 +3203,7 @@
    "name": "Cardano",
    "status": "ok",
    "close": 0.141041,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0179,
    "ret_7d": -0.0495,
    "ret_30d": -0.259,
@@ -3710,7 +3710,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.322,
+     "cagr": -0.32,
      "vol": 0.878,
      "sharpe": -0.02,
      "maxdd": -0.952,
@@ -3734,7 +3734,7 @@
    "name": "Tron",
    "status": "ok",
    "close": 0.282677,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0287,
    "ret_7d": -0.0691,
    "ret_30d": -0.1205,
@@ -4241,9 +4241,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.356,
+     "cagr": 0.369,
      "vol": 0.66,
-     "sharpe": 0.75,
+     "sharpe": 0.76,
      "maxdd": -0.595,
      "years": 5.5
     },
@@ -4265,7 +4265,7 @@
    "name": "Avalanche",
    "status": "ok",
    "close": 6.246645,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0199,
    "ret_7d": -0.0512,
    "ret_30d": -0.2671,
@@ -4772,14 +4772,14 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.102,
+     "cagr": -0.091,
      "vol": 0.986,
-     "sharpe": 0.38,
+     "sharpe": 0.39,
      "maxdd": -0.956,
      "years": 5.5
     },
     "trend_rule": {
-     "cagr": 0.373,
+     "cagr": 0.374,
      "vol": 0.663,
      "sharpe": 0.8,
      "maxdd": -0.728,
@@ -4796,7 +4796,7 @@
    "name": "Chainlink",
    "status": "ok",
    "close": 8.602862,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0263,
    "ret_7d": -0.072,
    "ret_30d": -0.2204,
@@ -5303,9 +5303,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.121,
+     "cagr": -0.116,
      "vol": 0.877,
-     "sharpe": 0.29,
+     "sharpe": 0.3,
      "maxdd": -0.853,
      "years": 5.5
     },
@@ -5327,7 +5327,7 @@
    "name": "Polkadot",
    "status": "ok",
    "close": 0.642207,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0249,
    "ret_7d": -0.0441,
    "ret_30d": -0.3171,
@@ -5834,9 +5834,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.444,
+     "cagr": -0.437,
      "vol": 0.858,
-     "sharpe": -0.26,
+     "sharpe": -0.24,
      "maxdd": -0.988,
      "years": 5.5
     },
@@ -5858,7 +5858,7 @@
    "name": "Litecoin",
    "status": "ok",
    "close": 40.1717,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0352,
    "ret_7d": -0.0833,
    "ret_30d": -0.2608,
@@ -6365,9 +6365,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.188,
+     "cagr": -0.181,
      "vol": 0.749,
-     "sharpe": 0.1,
+     "sharpe": 0.11,
      "maxdd": -0.857,
      "years": 5.5
     },
@@ -6389,7 +6389,7 @@
    "name": "Bitcoin Cash",
    "status": "ok",
    "close": 208.119766,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0253,
    "ret_7d": -0.007,
    "ret_30d": -0.242,
@@ -6896,7 +6896,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.134,
+     "cagr": -0.13,
      "vol": 0.835,
      "sharpe": 0.23,
      "maxdd": -0.886,
@@ -6920,7 +6920,7 @@
    "name": "Stellar",
    "status": "ok",
    "close": 0.117091,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.031,
    "ret_7d": -0.0758,
    "ret_30d": -0.2786,
@@ -7427,7 +7427,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.121,
+     "cagr": -0.12,
      "vol": 0.871,
      "sharpe": 0.26,
      "maxdd": -0.832,
@@ -7451,7 +7451,7 @@
    "name": "Hedera",
    "status": "ok",
    "close": 0.050036,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": 0.0026,
    "ret_7d": -0.0717,
    "ret_30d": -0.2822,
@@ -7958,15 +7958,15 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.205,
+     "cagr": -0.197,
      "vol": 1.002,
-     "sharpe": 0.24,
+     "sharpe": 0.25,
      "maxdd": -0.928,
      "years": 5.5
     },
     "trend_rule": {
-     "cagr": 0.161,
-     "vol": 0.688,
+     "cagr": 0.162,
+     "vol": 0.689,
      "sharpe": 0.53,
      "maxdd": -0.703,
      "years": 5.5
@@ -8513,7 +8513,7 @@
    "name": "Near",
    "status": "ok",
    "close": 3.490148,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": 0.1112,
    "ret_7d": 0.1464,
    "ret_30d": -0.0931,
@@ -9020,9 +9020,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.084,
+     "cagr": 0.096,
      "vol": 1.137,
-     "sharpe": 0.63,
+     "sharpe": 0.64,
      "maxdd": -0.952,
      "years": 5.5
     },
@@ -9044,7 +9044,7 @@
    "name": "Uniswap",
    "status": "ok",
    "close": 4.540213,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0406,
    "ret_7d": -0.0242,
    "ret_30d": -0.3732,
@@ -9551,15 +9551,15 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.205,
+     "cagr": -0.21,
      "vol": 1.007,
-     "sharpe": 0.26,
+     "sharpe": 0.25,
      "maxdd": -0.923,
      "years": 5.5
     },
     "trend_rule": {
      "cagr": -0.163,
-     "vol": 0.595,
+     "vol": 0.596,
      "sharpe": -0.02,
      "maxdd": -0.819,
      "years": 5.5
@@ -9575,7 +9575,7 @@
    "name": "Aave",
    "status": "ok",
    "close": 93.157738,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0116,
    "ret_7d": -0.0138,
    "ret_30d": -0.2685,
@@ -10082,9 +10082,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.141,
+     "cagr": -0.135,
      "vol": 0.977,
-     "sharpe": 0.33,
+     "sharpe": 0.34,
      "maxdd": -0.884,
      "years": 5.5
     },
