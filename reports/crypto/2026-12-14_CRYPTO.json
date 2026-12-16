@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:52:08Z",
+ "generated": "2026-12-16T06:05:38Z",
  "source": "yfinance (daily, UTC close, delayed)",
  "asof": "2026-12-14",
  "cost_round_trip_bps": 30.0,
@@ -9,7 +9,7 @@
   "btc_dd_from_high": -0.634,
   "btc_vol30_percentile_5y": 0.96,
   "breadth_above_200d": 0.0,
-  "breadth_n": 18
+  "breadth_n": 19
  },
  "results": [
   {
@@ -17,7 +17,7 @@
    "name": "Bitcoin",
    "status": "ok",
    "close": 45696.640625,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0397,
    "ret_7d": -0.036,
    "ret_30d": -0.2874,
@@ -524,9 +524,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.056,
+     "cagr": 0.052,
      "vol": 0.526,
-     "sharpe": 0.37,
+     "sharpe": 0.36,
      "maxdd": -0.766,
      "years": 5.5
     },
@@ -548,7 +548,7 @@
    "name": "Ethereum",
    "status": "ok",
    "close": 1383.436768,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0586,
    "ret_7d": -0.0407,
    "ret_30d": -0.218,
@@ -1055,9 +1055,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.078,
+     "cagr": -0.084,
      "vol": 0.697,
-     "sharpe": 0.23,
+     "sharpe": 0.22,
      "maxdd": -0.794,
      "years": 5.5
     },
@@ -1079,7 +1079,7 @@
    "name": "Solana",
    "status": "ok",
    "close": 55.793648,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0292,
    "ret_7d": -0.0583,
    "ret_30d": -0.205,
@@ -1586,14 +1586,14 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.095,
-     "vol": 0.954,
+     "cagr": 0.092,
+     "vol": 0.955,
      "sharpe": 0.57,
      "maxdd": -0.963,
      "years": 5.5
     },
     "trend_rule": {
-     "cagr": 0.531,
+     "cagr": 0.532,
      "vol": 0.6,
      "sharpe": 1.0,
      "maxdd": -0.725,
@@ -1610,7 +1610,7 @@
    "name": "XRP",
    "status": "ok",
    "close": 0.744956,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0521,
    "ret_7d": -0.0545,
    "ret_30d": -0.1841,
@@ -2117,7 +2117,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.023,
+     "cagr": 0.019,
      "vol": 0.842,
      "sharpe": 0.42,
      "maxdd": -0.794,
@@ -2141,7 +2141,7 @@
    "name": "BNB",
    "status": "ok",
    "close": 434.72757,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0329,
    "ret_7d": -0.0352,
    "ret_30d": -0.2522,
@@ -2648,9 +2648,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.079,
+     "cagr": 0.072,
      "vol": 0.587,
-     "sharpe": 0.42,
+     "sharpe": 0.41,
      "maxdd": -0.699,
      "years": 5.5
     },
@@ -2672,7 +2672,7 @@
    "name": "Dogecoin",
    "status": "ok",
    "close": 0.045745,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0447,
    "ret_7d": -0.0594,
    "ret_30d": -0.201,
@@ -3179,8 +3179,8 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.265,
-     "vol": 0.902,
+     "cagr": -0.266,
+     "vol": 0.903,
      "sharpe": 0.1,
      "maxdd": -0.905,
      "years": 5.5
@@ -3199,11 +3199,542 @@
    }
   },
   {
+   "symbol": "ADA-USD",
+   "name": "Cardano",
+   "status": "ok",
+   "close": 0.1176,
+   "history_days": 2190,
+   "ret_1d": -0.0497,
+   "ret_7d": -0.0906,
+   "ret_30d": -0.2028,
+   "ret_90d": -0.3982,
+   "ret_365d": -0.7035,
+   "move_vs_vol": -1.27,
+   "volume_ratio_30d": 0.67,
+   "vol_ann_30d": 0.705,
+   "vol_ann_1y": 0.744,
+   "sharpe_1y": -1.26,
+   "cvar5_daily_1y": -0.085,
+   "dd_from_high": -0.96,
+   "maxdd_3y": -0.904,
+   "beta_btc_90d": 0.95,
+   "corr_btc_90d": 0.75,
+   "above_ma": {
+    "20": false,
+    "50": false,
+    "100": false,
+    "200": false
+   },
+   "trend_score": 0.0,
+   "closes_120d": [
+    [
+     "2026-08-17",
+     0.174011
+    ],
+    [
+     "2026-08-18",
+     0.174264
+    ],
+    [
+     "2026-08-19",
+     0.186875
+    ],
+    [
+     "2026-08-20",
+     0.199049
+    ],
+    [
+     "2026-08-21",
+     0.229211
+    ],
+    [
+     "2026-08-22",
+     0.226257
+    ],
+    [
+     "2026-08-23",
+     0.226862
+    ],
+    [
+     "2026-08-24",
+     0.22116
+    ],
+    [
+     "2026-08-25",
+     0.209102
+    ],
+    [
+     "2026-08-26",
+     0.212613
+    ],
+    [
+     "2026-08-27",
+     0.213815
+    ],
+    [
+     "2026-08-28",
+     0.203063
+    ],
+    [
+     "2026-08-29",
+     0.201571
+    ],
+    [
+     "2026-08-30",
+     0.192707
+    ],
+    [
+     "2026-08-31",
+     0.197763
+    ],
+    [
+     "2026-09-01",
+     0.196518
+    ],
+    [
+     "2026-09-02",
+     0.200664
+    ],
+    [
+     "2026-09-03",
+     0.221227
+    ],
+    [
+     "2026-09-04",
+     0.211275
+    ],
+    [
+     "2026-09-05",
+     0.218532
+    ],
+    [
+     "2026-09-06",
+     0.22312
+    ],
+    [
+     "2026-09-07",
+     0.220622
+    ],
+    [
+     "2026-09-08",
+     0.219309
+    ],
+    [
+     "2026-09-09",
+     0.211945
+    ],
+    [
+     "2026-09-10",
+     0.204717
+    ],
+    [
+     "2026-09-11",
+     0.206164
+    ],
+    [
+     "2026-09-12",
+     0.207418
+    ],
+    [
+     "2026-09-13",
+     0.203602
+    ],
+    [
+     "2026-09-14",
+     0.208578
+    ],
+    [
+     "2026-09-15",
+     0.195423
+    ],
+    [
+     "2026-09-16",
+     0.19608
+    ],
+    [
+     "2026-09-17",
+     0.202604
+    ],
+    [
+     "2026-09-18",
+     0.22454
+    ],
+    [
+     "2026-09-19",
+     0.227764
+    ],
+    [
+     "2026-09-20",
+     0.227967
+    ],
+    [
+     "2026-09-21",
+     0.244812
+    ],
+    [
+     "2026-09-22",
+     0.254126
+    ],
+    [
+     "2026-09-23",
+     0.238348
+    ],
+    [
+     "2026-09-24",
+     0.248015
+    ],
+    [
+     "2026-09-25",
+     0.258472
+    ],
+    [
+     "2026-09-26",
+     0.254308
+    ],
+    [
+     "2026-09-27",
+     0.255515
+    ],
+    [
+     "2026-09-28",
+     0.247124
+    ],
+    [
+     "2026-09-29",
+     0.244299
+    ],
+    [
+     "2026-09-30",
+     0.246593
+    ],
+    [
+     "2026-10-01",
+     0.246267
+    ],
+    [
+     "2026-10-02",
+     0.244375
+    ],
+    [
+     "2026-10-03",
+     0.244208
+    ],
+    [
+     "2026-10-04",
+     0.25925
+    ],
+    [
+     "2026-10-05",
+     0.270537
+    ],
+    [
+     "2026-10-06",
+     0.267487
+    ],
+    [
+     "2026-10-07",
+     0.255415
+    ],
+    [
+     "2026-10-08",
+     0.231945
+    ],
+    [
+     "2026-10-09",
+     0.242917
+    ],
+    [
+     "2026-10-10",
+     0.249306
+    ],
+    [
+     "2026-10-11",
+     0.251971
+    ],
+    [
+     "2026-10-12",
+     0.23313
+    ],
+    [
+     "2026-10-13",
+     0.235586
+    ],
+    [
+     "2026-10-14",
+     0.229806
+    ],
+    [
+     "2026-10-15",
+     0.229718
+    ],
+    [
+     "2026-10-16",
+     0.225534
+    ],
+    [
+     "2026-10-17",
+     0.219421
+    ],
+    [
+     "2026-10-18",
+     0.220939
+    ],
+    [
+     "2026-10-19",
+     0.217995
+    ],
+    [
+     "2026-10-20",
+     0.223782
+    ],
+    [
+     "2026-10-21",
+     0.224979
+    ],
+    [
+     "2026-10-22",
+     0.212025
+    ],
+    [
+     "2026-10-23",
+     0.210451
+    ],
+    [
+     "2026-10-24",
+     0.207899
+    ],
+    [
+     "2026-10-25",
+     0.203915
+    ],
+    [
+     "2026-10-26",
+     0.206231
+    ],
+    [
+     "2026-10-27",
+     0.205767
+    ],
+    [
+     "2026-10-28",
+     0.205784
+    ],
+    [
+     "2026-10-29",
+     0.190171
+    ],
+    [
+     "2026-10-30",
+     0.195105
+    ],
+    [
+     "2026-10-31",
+     0.192754
+    ],
+    [
+     "2026-11-01",
+     0.192851
+    ],
+    [
+     "2026-11-02",
+     0.188213
+    ],
+    [
+     "2026-11-03",
+     0.19034
+    ],
+    [
+     "2026-11-04",
+     0.19746
+    ],
+    [
+     "2026-11-05",
+     0.180548
+    ],
+    [
+     "2026-11-06",
+     0.183889
+    ],
+    [
+     "2026-11-07",
+     0.181581
+    ],
+    [
+     "2026-11-08",
+     0.174783
+    ],
+    [
+     "2026-11-09",
+     0.177002
+    ],
+    [
+     "2026-11-10",
+     0.173791
+    ],
+    [
+     "2026-11-11",
+     0.174401
+    ],
+    [
+     "2026-11-12",
+     0.174135
+    ],
+    [
+     "2026-11-13",
+     0.168162
+    ],
+    [
+     "2026-11-14",
+     0.147525
+    ],
+    [
+     "2026-11-15",
+     0.155245
+    ],
+    [
+     "2026-11-16",
+     0.152903
+    ],
+    [
+     "2026-11-17",
+     0.1552
+    ],
+    [
+     "2026-11-18",
+     0.15144
+    ],
+    [
+     "2026-11-19",
+     0.15165
+    ],
+    [
+     "2026-11-20",
+     0.142911
+    ],
+    [
+     "2026-11-21",
+     0.144259
+    ],
+    [
+     "2026-11-22",
+     0.14459
+    ],
+    [
+     "2026-11-23",
+     0.148284
+    ],
+    [
+     "2026-11-24",
+     0.144353
+    ],
+    [
+     "2026-11-25",
+     0.145761
+    ],
+    [
+     "2026-11-26",
+     0.148392
+    ],
+    [
+     "2026-11-27",
+     0.148264
+    ],
+    [
+     "2026-11-28",
+     0.145568
+    ],
+    [
+     "2026-11-29",
+     0.144215
+    ],
+    [
+     "2026-11-30",
+     0.147253
+    ],
+    [
+     "2026-12-01",
+     0.148327
+    ],
+    [
+     "2026-12-02",
+     0.143613
+    ],
+    [
+     "2026-12-03",
+     0.141041
+    ],
+    [
+     "2026-12-04",
+     0.120952
+    ],
+    [
+     "2026-12-05",
+     0.122028
+    ],
+    [
+     "2026-12-06",
+     0.129024
+    ],
+    [
+     "2026-12-07",
+     0.129323
+    ],
+    [
+     "2026-12-08",
+     0.127564
+    ],
+    [
+     "2026-12-09",
+     0.130714
+    ],
+    [
+     "2026-12-10",
+     0.124167
+    ],
+    [
+     "2026-12-11",
+     0.125209
+    ],
+    [
+     "2026-12-12",
+     0.123448
+    ],
+    [
+     "2026-12-13",
+     0.123749
+    ],
+    [
+     "2026-12-14",
+     0.1176
+    ]
+   ],
+   "trend": {
+    "buy_hold": {
+     "cagr": -0.366,
+     "vol": 0.878,
+     "sharpe": -0.1,
+     "maxdd": -0.96,
+     "years": 5.5
+    },
+    "trend_rule": {
+     "cagr": 0.004,
+     "vol": 0.477,
+     "sharpe": 0.24,
+     "maxdd": -0.68,
+     "years": 5.5
+    },
+    "time_in_market": 0.27,
+    "signal_now": "out (downtrend)",
+    "better_risk_adjusted": true,
+    "smaller_drawdown": true
+   }
+  },
+  {
    "symbol": "TRX-USD",
    "name": "Tron",
    "status": "ok",
    "close": 0.278334,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": 0.0072,
    "ret_7d": 0.047,
    "ret_30d": -0.0923,
@@ -3710,9 +4241,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.3,
+     "cagr": 0.299,
      "vol": 0.653,
-     "sharpe": 0.69,
+     "sharpe": 0.68,
      "maxdd": -0.595,
      "years": 5.5
     },
@@ -3734,7 +4265,7 @@
    "name": "Avalanche",
    "status": "ok",
    "close": 5.558542,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0329,
    "ret_7d": -0.004,
    "ret_30d": -0.2161,
@@ -4241,14 +4772,14 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.12,
+     "cagr": -0.125,
      "vol": 0.986,
      "sharpe": 0.36,
      "maxdd": -0.96,
      "years": 5.5
     },
     "trend_rule": {
-     "cagr": 0.373,
+     "cagr": 0.374,
      "vol": 0.663,
      "sharpe": 0.8,
      "maxdd": -0.728,
@@ -4265,7 +4796,7 @@
    "name": "Chainlink",
    "status": "ok",
    "close": 6.883624,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0453,
    "ret_7d": -0.0729,
    "ret_30d": -0.2242,
@@ -4772,7 +5303,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.164,
+     "cagr": -0.166,
      "vol": 0.876,
      "sharpe": 0.23,
      "maxdd": -0.853,
@@ -4796,7 +5327,7 @@
    "name": "Polkadot",
    "status": "ok",
    "close": 0.537121,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0349,
    "ret_7d": 0.0171,
    "ret_30d": -0.239,
@@ -5303,7 +5834,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.459,
+     "cagr": -0.461,
      "vol": 0.859,
      "sharpe": -0.29,
      "maxdd": -0.991,
@@ -5327,7 +5858,7 @@
    "name": "Litecoin",
    "status": "ok",
    "close": 39.577305,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0103,
    "ret_7d": 0.1282,
    "ret_30d": -0.1083,
@@ -5834,7 +6365,7 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.204,
+     "cagr": -0.207,
      "vol": 0.751,
      "sharpe": 0.07,
      "maxdd": -0.884,
@@ -5858,7 +6389,7 @@
    "name": "Bitcoin Cash",
    "status": "ok",
    "close": 181.228928,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0284,
    "ret_7d": -0.025,
    "ret_30d": -0.098,
@@ -6365,8 +6896,8 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.169,
-     "vol": 0.839,
+     "cagr": -0.171,
+     "vol": 0.84,
      "sharpe": 0.18,
      "maxdd": -0.886,
      "years": 5.5
@@ -6389,7 +6920,7 @@
    "name": "Stellar",
    "status": "ok",
    "close": 0.118855,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0366,
    "ret_7d": -0.0389,
    "ret_30d": -0.1199,
@@ -6897,7 +7428,7 @@
    "trend": {
     "buy_hold": {
      "cagr": -0.136,
-     "vol": 0.872,
+     "vol": 0.873,
      "sharpe": 0.24,
      "maxdd": -0.832,
      "years": 5.5
@@ -6920,7 +7451,7 @@
    "name": "Hedera",
    "status": "ok",
    "close": 0.045676,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0329,
    "ret_7d": -0.069,
    "ret_30d": -0.1866,
@@ -7434,8 +7965,8 @@
      "years": 5.5
     },
     "trend_rule": {
-     "cagr": 0.161,
-     "vol": 0.688,
+     "cagr": 0.162,
+     "vol": 0.689,
      "sharpe": 0.53,
      "maxdd": -0.703,
      "years": 5.5
@@ -7982,7 +8513,7 @@
    "name": "Near",
    "status": "ok",
    "close": 2.293553,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0858,
    "ret_7d": -0.2191,
    "ret_30d": -0.2414,
@@ -8489,9 +9020,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": 0.016,
-     "vol": 1.139,
-     "sharpe": 0.57,
+     "cagr": 0.003,
+     "vol": 1.138,
+     "sharpe": 0.56,
      "maxdd": -0.952,
      "years": 5.5
     },
@@ -8513,7 +9044,7 @@
    "name": "Uniswap",
    "status": "ok",
    "close": 3.793841,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.043,
    "ret_7d": -0.03,
    "ret_30d": -0.2233,
@@ -9020,15 +9551,15 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.25,
+     "cagr": -0.26,
      "vol": 1.008,
-     "sharpe": 0.2,
+     "sharpe": 0.19,
      "maxdd": -0.923,
      "years": 5.5
     },
     "trend_rule": {
      "cagr": -0.163,
-     "vol": 0.595,
+     "vol": 0.596,
      "sharpe": -0.02,
      "maxdd": -0.819,
      "years": 5.5
@@ -9044,7 +9575,7 @@
    "name": "Aave",
    "status": "ok",
    "close": 86.489502,
-   "history_days": 2191,
+   "history_days": 2190,
    "ret_1d": -0.0394,
    "ret_7d": 0.0168,
    "ret_30d": -0.1395,
@@ -9551,9 +10082,9 @@
    ],
    "trend": {
     "buy_hold": {
-     "cagr": -0.167,
-     "vol": 0.977,
-     "sharpe": 0.3,
+     "cagr": -0.183,
+     "vol": 0.976,
+     "sharpe": 0.28,
      "maxdd": -0.884,
      "years": 5.5
     },
@@ -9577,118 +10108,123 @@
   "oos": {
    "momentum_28d (no model)": {
     "weeks": 208,
-    "mean_ic": -0.0126,
-    "ic_t_stat": -0.54,
+    "mean_ic": -0.0151,
+    "ic_t_stat": -0.67,
     "ic_positive_share": 0.49,
-    "ic_last_52w": -0.0903,
+    "ic_last_52w": -0.0955,
     "ic_by_year": {
-     "2022": 0.112,
-     "2023": 0.04,
+     "2022": 0.09,
+     "2023": 0.043,
      "2024": -0.056,
-     "2025": 0.042,
-     "2026": -0.085
+     "2025": 0.038,
+     "2026": -0.093
     },
-    "top_third_excess_ann": -0.099,
-    "top_third_excess_sharpe": -0.37,
-    "top_third_hit_rate": 0.47,
+    "top_third_excess_ann": -0.093,
+    "top_third_excess_sharpe": -0.38,
+    "top_third_hit_rate": 0.49,
     "edge_evidence": "weak/none"
    },
    "ridge": {
     "weeks": 208,
-    "mean_ic": 0.091,
-    "ic_t_stat": 3.53,
-    "ic_positive_share": 0.6,
-    "ic_last_52w": 0.0848,
+    "mean_ic": 0.0987,
+    "ic_t_stat": 3.91,
+    "ic_positive_share": 0.62,
+    "ic_last_52w": 0.0925,
     "ic_by_year": {
-     "2022": -0.028,
-     "2023": 0.041,
-     "2024": 0.062,
-     "2025": 0.175,
-     "2026": 0.091
+     "2022": -0.098,
+     "2023": 0.053,
+     "2024": 0.075,
+     "2025": 0.178,
+     "2026": 0.097
     },
-    "top_third_excess_ann": -0.153,
-    "top_third_excess_sharpe": -0.57,
-    "top_third_hit_rate": 0.54,
+    "top_third_excess_ann": -0.055,
+    "top_third_excess_sharpe": -0.22,
+    "top_third_hit_rate": 0.57,
     "edge_evidence": "weak/none"
    },
    "boosting": {
     "weeks": 208,
-    "mean_ic": 0.0406,
-    "ic_t_stat": 1.94,
-    "ic_positive_share": 0.56,
-    "ic_last_52w": 0.0479,
+    "mean_ic": 0.0582,
+    "ic_t_stat": 2.95,
+    "ic_positive_share": 0.6,
+    "ic_last_52w": 0.0843,
     "ic_by_year": {
-     "2022": -0.184,
-     "2023": 0.002,
-     "2024": 0.042,
-     "2025": 0.073,
-     "2026": 0.055
+     "2022": -0.283,
+     "2023": 0.032,
+     "2024": 0.044,
+     "2025": 0.078,
+     "2026": 0.094
     },
-    "top_third_excess_ann": -0.105,
-    "top_third_excess_sharpe": -0.51,
-    "top_third_hit_rate": 0.51,
+    "top_third_excess_ann": -0.121,
+    "top_third_excess_sharpe": -0.6,
+    "top_third_hit_rate": 0.54,
     "edge_evidence": "weak/none"
    }
   },
   "latest_rank": {
    "BTC-USD": {
-    "ridge": 4,
-    "boosting": 16,
-    "momentum_28d (no model)": 18
+    "ridge": 5,
+    "boosting": 15,
+    "momentum_28d (no model)": 19
    },
    "ETH-USD": {
     "ridge": 3,
-    "boosting": 5,
-    "momentum_28d (no model)": 12
+    "boosting": 3,
+    "momentum_28d (no model)": 13
    },
    "SOL-USD": {
     "ridge": 8,
-    "boosting": 6,
+    "boosting": 12,
     "momentum_28d (no model)": 9
    },
    "XRP-USD": {
-    "ridge": 10,
-    "boosting": 10,
+    "ridge": 11,
+    "boosting": 7,
     "momentum_28d (no model)": 8
    },
    "BNB-USD": {
-    "ridge": 5,
-    "boosting": 3,
-    "momentum_28d (no model)": 14
+    "ridge": 4,
+    "boosting": 6,
+    "momentum_28d (no model)": 15
    },
    "DOGE-USD": {
-    "ridge": 11,
-    "boosting": 12,
+    "ridge": 14,
+    "boosting": 10,
     "momentum_28d (no model)": 10
+   },
+   "ADA-USD": {
+    "ridge": 10,
+    "boosting": 5,
+    "momentum_28d (no model)": 11
    },
    "TRX-USD": {
     "ridge": 2,
-    "boosting": 2,
+    "boosting": 1,
     "momentum_28d (no model)": 1
    },
    "AVAX-USD": {
     "ridge": 6,
-    "boosting": 7,
+    "boosting": 4,
     "momentum_28d (no model)": 7
    },
    "LINK-USD": {
     "ridge": 1,
-    "boosting": 1,
-    "momentum_28d (no model)": 13
+    "boosting": 2,
+    "momentum_28d (no model)": 14
    },
    "DOT-USD": {
     "ridge": 13,
-    "boosting": 9,
-    "momentum_28d (no model)": 16
+    "boosting": 14,
+    "momentum_28d (no model)": 17
    },
    "LTC-USD": {
     "ridge": 9,
-    "boosting": 4,
+    "boosting": 9,
     "momentum_28d (no model)": 2
    },
    "BCH-USD": {
-    "ridge": 18,
-    "boosting": 18,
+    "ridge": 19,
+    "boosting": 19,
     "momentum_28d (no model)": 3
    },
    "XLM-USD": {
@@ -9697,54 +10233,53 @@
     "momentum_28d (no model)": 4
    },
    "HBAR-USD": {
-    "ridge": 15,
-    "boosting": 14,
+    "ridge": 16,
+    "boosting": 17,
     "momentum_28d (no model)": 6
    },
    "SUI20947-USD": {
     "ridge": 12,
-    "boosting": 15,
-    "momentum_28d (no model)": 11
+    "boosting": 13,
+    "momentum_28d (no model)": 12
    },
    "NEAR-USD": {
-    "ridge": 16,
-    "boosting": 17,
-    "momentum_28d (no model)": 17
+    "ridge": 15,
+    "boosting": 18,
+    "momentum_28d (no model)": 18
    },
    "UNI7083-USD": {
-    "ridge": 17,
+    "ridge": 18,
     "boosting": 8,
-    "momentum_28d (no model)": 15
+    "momentum_28d (no model)": 16
    },
    "AAVE-USD": {
-    "ridge": 14,
-    "boosting": 13,
+    "ridge": 17,
+    "boosting": 16,
     "momentum_28d (no model)": 5
    }
   },
   "consensus_order": [
    "TRX-USD",
-   "LINK-USD",
-   "LTC-USD",
-   "ETH-USD",
    "AVAX-USD",
+   "LINK-USD",
+   "ETH-USD",
+   "LTC-USD",
    "XLM-USD",
    "BNB-USD",
-   "SOL-USD",
    "XRP-USD",
-   "AAVE-USD",
+   "ADA-USD",
+   "SOL-USD",
    "DOGE-USD",
-   "HBAR-USD",
    "SUI20947-USD",
-   "DOT-USD",
+   "AAVE-USD",
    "BTC-USD",
+   "HBAR-USD",
    "BCH-USD",
    "UNI7083-USD",
+   "DOT-USD",
    "NEAR-USD"
   ]
  },
- "unresolved": [
-  "ADA-USD"
- ],
+ "unresolved": [],
  "alerts": []
 }
